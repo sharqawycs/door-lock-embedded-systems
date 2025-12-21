@@ -12,7 +12,7 @@
 
 #include "lcd_4bit.h"
 #include "../MCAL/dio.h"
-#include "../MCAL/systick.h"
+#include "../MCAL/timer.h"
 
 /******************************************************************************
  *                            Pin Definitions                                  *

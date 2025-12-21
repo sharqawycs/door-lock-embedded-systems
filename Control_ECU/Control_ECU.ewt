@@ -2874,16 +2874,16 @@
     <group>
         <name>MCAL</name>
         <file>
+            <name>$PROJ_DIR$\MCAL\dio.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\MCAL\dio.h</name>
+        </file>
+        <file>
             <name>$PROJ_DIR$\MCAL\eeprom.c</name>
         </file>
         <file>
             <name>$PROJ_DIR$\MCAL\eeprom.h</name>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\MCAL\systick.c</name>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\MCAL\systick.h</name>
         </file>
         <file>
             <name>$PROJ_DIR$\MCAL\uart1.c</name>

@@ -49,10 +49,10 @@ build C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MC
   flags = C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\eeprom.c -D NDEBUG -o C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -Oh --predef_macros C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\eeprom.tmp
   rspfile_name = C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\eeprom.xcl.rsp
 
-build C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\systick.xcl : COMPILER_XCL 
-  xclcommand = -source_file C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\systick.c -xcl_file C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\systick.xcl -macro_file C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\systick.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
-  flags = C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\systick.c -D NDEBUG -o C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -Oh --predef_macros C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\systick.tmp
-  rspfile_name = C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\systick.xcl.rsp
+build C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\timer.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\timer.c -xcl_file C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\timer.xcl -macro_file C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\timer.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\timer.c -D NDEBUG -o C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -Oh --predef_macros C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\timer.tmp
+  rspfile_name = C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\timer.xcl.rsp
 
 build C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart1.xcl : COMPILER_XCL 
   xclcommand = -source_file C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\uart1.c -xcl_file C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart1.xcl -macro_file C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart1.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
@@ -79,9 +79,9 @@ build C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MC
 C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\eeprom.c
   flags = -out=C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\eeprom.pbi -f C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\eeprom.xcl
 
-build C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\systick.pbi : INDEXER C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\systick.xcl |  $
-C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\systick.c
-  flags = -out=C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\systick.pbi -f C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\systick.xcl
+build C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\timer.pbi : INDEXER C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\timer.xcl |  $
+C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\timer.c
+  flags = -out=C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\timer.pbi -f C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\timer.xcl
 
 build C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart1.pbi : INDEXER C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart1.xcl |  $
 C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\uart1.c
@@ -97,8 +97,8 @@ C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\HAL\moto
 
 build C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\Control_ECU_part1.pbi : PDBLINK C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\dio.pbi |  $
 C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\eeprom.pbi $
-C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\systick.pbi
-  flags = -M C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\Control_ECU_part1.pbi C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\dio.pbi C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\eeprom.pbi C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\systick.pbi
+C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\timer.pbi
+  flags = -M C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\Control_ECU_part1.pbi C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\dio.pbi C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\eeprom.pbi C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\timer.pbi
 
 build C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\Control_ECU_part2.pbi : PDBLINK C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart1.pbi
   flags = -M C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\Control_ECU_part2.pbi C$:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart1.pbi

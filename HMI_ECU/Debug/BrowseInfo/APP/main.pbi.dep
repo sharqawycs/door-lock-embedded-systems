@@ -12,7 +12,7 @@ C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\APP\main.pbi: \
   C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\APP/../CORE/password.h \
   C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\APP/../MCAL/uart1.h \
   C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\APP/../HAL/leds.h \
-  C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\APP/../MCAL/systick.h \
+  C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\APP/../MCAL/timer.h \
   C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\APP/../HAL/adc.h \
   C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\stdio.h \
   C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\ysizet.h

@@ -64,10 +64,10 @@ build C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\dio
   flags = C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL\dio.c -D PART_TM4C123GH6PM -o C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\MCAL --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On --predef_macros C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\dio.tmp
   rspfile_name = C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\dio.xcl.rsp
 
-build C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\systick.xcl : COMPILER_XCL 
-  xclcommand = -source_file C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL\systick.c -xcl_file C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\systick.xcl -macro_file C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\systick.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
-  flags = C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL\systick.c -D PART_TM4C123GH6PM -o C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\MCAL --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On --predef_macros C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\systick.tmp
-  rspfile_name = C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\systick.xcl.rsp
+build C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\timer.xcl : COMPILER_XCL 
+  xclcommand = -source_file C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL\timer.c -xcl_file C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\timer.xcl -macro_file C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\timer.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL\timer.c -D PART_TM4C123GH6PM -o C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\MCAL --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On --predef_macros C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\timer.tmp
+  rspfile_name = C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\timer.xcl.rsp
 
 build C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\uart1.xcl : COMPILER_XCL 
   xclcommand = -source_file C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL\uart1.c -xcl_file C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\uart1.xcl -macro_file C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\uart1.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
@@ -106,9 +106,9 @@ build C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\dio
 C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL\dio.c
   flags = -out=C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\dio.pbi -f C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\dio.xcl
 
-build C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\systick.pbi : INDEXER C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\systick.xcl |  $
-C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL\systick.c
-  flags = -out=C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\systick.pbi -f C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\systick.xcl
+build C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\timer.pbi : INDEXER C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\timer.xcl |  $
+C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL\timer.c
+  flags = -out=C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\timer.pbi -f C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\timer.xcl
 
 build C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\uart1.pbi : INDEXER C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\uart1.xcl |  $
 C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL\uart1.c
@@ -129,8 +129,8 @@ C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HAL\lcd_4bit.p
 
 build C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HMI_ECU_part2.pbi : PDBLINK C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HAL\leds.pbi |  $
 C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\dio.pbi $
-C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\systick.pbi
-  flags = -M C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HMI_ECU_part2.pbi C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HAL\leds.pbi C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\dio.pbi C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\systick.pbi
+C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\timer.pbi
+  flags = -M C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HMI_ECU_part2.pbi C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HAL\leds.pbi C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\dio.pbi C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\timer.pbi
 
 build C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HMI_ECU_part3.pbi : PDBLINK C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\uart1.pbi
   flags = -M C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HMI_ECU_part3.pbi C$:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\uart1.pbi

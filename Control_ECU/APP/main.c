@@ -3,7 +3,7 @@
 #include "../MCAL/eeprom.h"
 #include "../HAL/motor.h"
 #include "../HAL/buzzer.h"
-#include "../MCAL/systick.h"
+#include "../MCAL/timer.h"
 #include <stdint.h>
 
 /* =====================================================
@@ -66,7 +66,7 @@ int main(void)
     uint32_t tmp;
 
     /* -------- Init hardware -------- */
-    SysTick_Init(16000, SYSTICK_NOINT);
+    Timer_Init();
     UART1_init();
     EEPROM_Init();
     Motor_Init();

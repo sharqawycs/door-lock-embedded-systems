@@ -11,4 +11,4 @@ C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\APP\main.
   C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\APP/../MCAL/eeprom.h \
   C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\APP/../HAL/motor.h \
   C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\APP/../HAL/buzzer.h \
-  C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\APP/../MCAL/systick.h
+  C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\APP/../MCAL/timer.h

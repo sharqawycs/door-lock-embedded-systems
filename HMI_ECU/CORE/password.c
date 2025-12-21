@@ -4,7 +4,7 @@
 #include "../HAL/i2c_lcd.h"
 #include "../HAL/leds.h"
 #include "../MCAL/uart1.h"
-#include "../MCAL/systick.h"
+#include "../MCAL/timer.h"
 #include <string.h>
 
 /* ===== Helper: get password input ===== */

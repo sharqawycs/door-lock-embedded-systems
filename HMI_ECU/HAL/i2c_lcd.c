@@ -7,7 +7,7 @@
 
 #include "../HAL/i2c_lcd.h"
 #include "../HAL/lcd_4bit.h"
-#include "../MCAL/systick.h"
+#include "../MCAL/timer.h"
 #include <stdint.h>
 
 // Dummy I2C address for compatibility

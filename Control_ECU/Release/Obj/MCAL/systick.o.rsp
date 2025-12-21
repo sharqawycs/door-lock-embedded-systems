@@ -1,0 +1,1 @@
+﻿C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\systick.c -D NDEBUG -o C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C:\Program Files\IAR Systems\Embedded Workbench 9.0\arm\inc\c\DLib_Config_Normal.h" -Oh

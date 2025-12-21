@@ -94351,20 +94351,6 @@
     "scope": null
   },
   {
-    "ID": "c:stdint.h@T@__data_intptr_t",
-    "What": "Typedef",
-    "defdec": "Def",
-    "display": "int",
-    "location": {
-      "column": "1",
-      "line": "89",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\stdint.h"
-    },
-    "name": "__data_intptr_t",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
     "ID": "c:stdint.h@T@__data_uintptr_t",
     "What": "Typedef",
     "defdec": "Def",
@@ -94375,6 +94361,20 @@
       "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\stdint.h"
     },
     "name": "__data_uintptr_t",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:stdint.h@T@__data_intptr_t",
+    "What": "Typedef",
+    "defdec": "Def",
+    "display": "int",
+    "location": {
+      "column": "1",
+      "line": "89",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\stdint.h"
+    },
+    "name": "__data_intptr_t",
     "origin": "system_include",
     "scope": null
   },
@@ -95233,972 +95233,6 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@345@macro@EEPROM_FLAG_BLOCK",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_FLAG_BLOCK",
-    "location": {
-      "column": "9",
-      "line": "12",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "EEPROM_FLAG_BLOCK",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@379@macro@EEPROM_FLAG_OFFSET",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_FLAG_OFFSET",
-    "location": {
-      "column": "9",
-      "line": "13",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "EEPROM_FLAG_OFFSET",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@415@macro@EEPROM_PW_BLOCK",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_PW_BLOCK",
-    "location": {
-      "column": "9",
-      "line": "15",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "EEPROM_PW_BLOCK",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@449@macro@EEPROM_PW_OFFSET",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_PW_OFFSET",
-    "location": {
-      "column": "9",
-      "line": "16",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "EEPROM_PW_OFFSET",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@485@macro@EEPROM_TIMEOUT_BLOCK",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_TIMEOUT_BLOCK",
-    "location": {
-      "column": "9",
-      "line": "18",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "EEPROM_TIMEOUT_BLOCK",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@519@macro@EEPROM_TIMEOUT_OFFSET",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_TIMEOUT_OFFSET",
-    "location": {
-      "column": "9",
-      "line": "19",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "EEPROM_TIMEOUT_OFFSET",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@555@macro@PASSWORD_FLAG",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "PASSWORD_FLAG",
-    "location": {
-      "column": "9",
-      "line": "21",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "PASSWORD_FLAG",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@592@macro@DEFAULT_TIMEOUT",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "DEFAULT_TIMEOUT",
-    "location": {
-      "column": "9",
-      "line": "22",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "DEFAULT_TIMEOUT",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@629@macro@MAX_PW_LEN",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "MAX_PW_LEN",
-    "location": {
-      "column": "9",
-      "line": "24",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "MAX_PW_LEN",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@auto_lock_time",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "auto_lock_time",
-    "location": {
-      "column": "16",
-      "line": "27",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "auto_lock_time",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@F@password_exists",
-    "What": "Function",
-    "defdec": "Def",
-    "display": "uint8_t password_exists(void)",
-    "location": {
-      "column": "16",
-      "line": "33",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "password_exists",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@948@F@password_exists@flag",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "flag",
-    "location": {
-      "column": "14",
-      "line": "35",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "flag",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@F@mark_password_saved",
-    "What": "Function",
-    "defdec": "Def",
-    "display": "void mark_password_saved(void)",
-    "location": {
-      "column": "13",
-      "line": "40",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "mark_password_saved",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@F@check_password",
-    "What": "Function",
-    "defdec": "Def",
-    "display": "uint8_t check_password(uint8_t *)",
-    "location": {
-      "column": "16",
-      "line": "45",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "check_password",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@1249@F@check_password@stored_pw",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "stored_pw",
-    "location": {
-      "column": "13",
-      "line": "47",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "stored_pw",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@1356@F@check_password@i",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "i",
-    "location": {
-      "column": "18",
-      "line": "50",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "i",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@main",
-    "What": "Function",
-    "defdec": "Def",
-    "display": "int main(void)",
-    "location": {
-      "column": "5",
-      "line": "61",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "main",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@1637@F@main@cmd",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "cmd",
-    "location": {
-      "column": "13",
-      "line": "63",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "cmd",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@1655@F@main@pw_buf",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "pw_buf",
-    "location": {
-      "column": "13",
-      "line": "64",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "pw_buf",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@1685@F@main@i",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "i",
-    "location": {
-      "column": "13",
-      "line": "65",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "i",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@1701@F@main@tmp",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "tmp",
-    "location": {
-      "column": "14",
-      "line": "66",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "tmp",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:main.c@4556@F@main@beep",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "beep",
-    "location": {
-      "column": "26",
-      "line": "171",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
-    },
-    "name": "beep",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:uart1.h@25@macro@UART1_H_",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "UART1_H_",
-    "location": {
-      "column": "9",
-      "line": "2",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_H_",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:uart1.h@100@macro@CMD_REQ_STATUS",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "CMD_REQ_STATUS",
-    "location": {
-      "column": "9",
-      "line": "7",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "CMD_REQ_STATUS",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:uart1.h@129@macro@CMD_SAVE_PW",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "CMD_SAVE_PW",
-    "location": {
-      "column": "9",
-      "line": "8",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "CMD_SAVE_PW",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:uart1.h@158@macro@CMD_VERIFY_PW",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "CMD_VERIFY_PW",
-    "location": {
-      "column": "9",
-      "line": "9",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "CMD_VERIFY_PW",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:uart1.h@187@macro@CMD_OPEN_DOOR",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "CMD_OPEN_DOOR",
-    "location": {
-      "column": "9",
-      "line": "10",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "CMD_OPEN_DOOR",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:uart1.h@216@macro@CMD_SET_TIMEOUT",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "CMD_SET_TIMEOUT",
-    "location": {
-      "column": "9",
-      "line": "11",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "CMD_SET_TIMEOUT",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:uart1.h@245@macro@CMD_BUZZER",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "CMD_BUZZER",
-    "location": {
-      "column": "9",
-      "line": "12",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "CMD_BUZZER",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:uart1.h@275@macro@RESP_OK",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "RESP_OK",
-    "location": {
-      "column": "9",
-      "line": "14",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "RESP_OK",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:uart1.h@304@macro@RESP_FAIL",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "RESP_FAIL",
-    "location": {
-      "column": "9",
-      "line": "15",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "RESP_FAIL",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART1_init",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART1_init(void)",
-    "location": {
-      "column": "6",
-      "line": "17",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_init",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART1_init",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART1_init(void)",
-    "location": {
-      "column": "6",
-      "line": "17",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_init",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART1_sendByte",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART1_sendByte(uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "19",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_sendByte",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART1_sendByte",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART1_sendByte(uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "19",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_sendByte",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART1_receiveByte",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t UART1_receiveByte(void)",
-    "location": {
-      "column": "9",
-      "line": "20",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_receiveByte",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART1_receiveByte",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t UART1_receiveByte(void)",
-    "location": {
-      "column": "9",
-      "line": "20",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_receiveByte",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART1_sendString",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART1_sendString(const char *)",
-    "location": {
-      "column": "6",
-      "line": "22",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_sendString",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART1_sendString",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART1_sendString(const char *)",
-    "location": {
-      "column": "6",
-      "line": "22",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_sendString",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART1_receiveString",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART1_receiveString(char *, uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "23",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_receiveString",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART1_receiveString",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART1_receiveString(char *, uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "23",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_receiveString",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART1_dataAvailable",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t UART1_dataAvailable(void)",
-    "location": {
-      "column": "9",
-      "line": "24",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_dataAvailable",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART1_dataAvailable",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t UART1_dataAvailable(void)",
-    "location": {
-      "column": "9",
-      "line": "24",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
-    },
-    "name": "UART1_dataAvailable",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@27@macro@EEPROM_H_",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_H_",
-    "location": {
-      "column": "9",
-      "line": "3",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_H_",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@336@macro@EEPROM_SUCCESS",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_SUCCESS",
-    "location": {
-      "column": "9",
-      "line": "12",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_SUCCESS",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@370@macro@EEPROM_ERROR",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_ERROR",
-    "location": {
-      "column": "9",
-      "line": "13",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_ERROR",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@404@macro@EEPROM_TIMEOUT",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_TIMEOUT",
-    "location": {
-      "column": "9",
-      "line": "14",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_TIMEOUT",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@466@macro@EEPROM_BLOCK_SIZE",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_BLOCK_SIZE",
-    "location": {
-      "column": "9",
-      "line": "17",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_BLOCK_SIZE",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@531@macro@EEPROM_WORD_SIZE",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_WORD_SIZE",
-    "location": {
-      "column": "9",
-      "line": "18",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_WORD_SIZE",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@594@macro@EEPROM_TOTAL_BLOCKS",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_TOTAL_BLOCKS",
-    "location": {
-      "column": "9",
-      "line": "19",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_TOTAL_BLOCKS",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@656@macro@EEPROM_TOTAL_SIZE",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_TOTAL_SIZE",
-    "location": {
-      "column": "9",
-      "line": "20",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_TOTAL_SIZE",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@747@macro@EEPROM_EEDONE_WORKING",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_EEDONE_WORKING",
-    "location": {
-      "column": "9",
-      "line": "23",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_EEDONE_WORKING",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@812@macro@EEPROM_EEDONE_INVPL",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_EEDONE_INVPL",
-    "location": {
-      "column": "9",
-      "line": "24",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_EEDONE_INVPL",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@898@macro@EEPROM_EEDONE_WRBUSY",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_EEDONE_WRBUSY",
-    "location": {
-      "column": "9",
-      "line": "25",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_EEDONE_WRBUSY",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@959@macro@EEPROM_EEDONE_NOPERM",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_EEDONE_NOPERM",
-    "location": {
-      "column": "9",
-      "line": "26",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_EEDONE_NOPERM",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@1034@macro@EEPROM_EEDONE_WKCOPY",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_EEDONE_WKCOPY",
-    "location": {
-      "column": "9",
-      "line": "27",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_EEDONE_WKCOPY",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:eeprom.h@1102@macro@EEPROM_EEDONE_WKERASE",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "EEPROM_EEDONE_WKERASE",
-    "location": {
-      "column": "9",
-      "line": "28",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_EEDONE_WKERASE",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@EEPROM_Init",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t EEPROM_Init(void)",
-    "location": {
-      "column": "9",
-      "line": "30",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_Init",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@EEPROM_Init",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t EEPROM_Init(void)",
-    "location": {
-      "column": "9",
-      "line": "30",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_Init",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@EEPROM_WriteWord",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t EEPROM_WriteWord(uint32_t, uint32_t, uint32_t)",
-    "location": {
-      "column": "9",
-      "line": "31",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_WriteWord",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@EEPROM_WriteWord",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t EEPROM_WriteWord(uint32_t, uint32_t, uint32_t)",
-    "location": {
-      "column": "9",
-      "line": "31",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_WriteWord",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@EEPROM_ReadWord",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t EEPROM_ReadWord(uint32_t, uint32_t, uint32_t *)",
-    "location": {
-      "column": "9",
-      "line": "32",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_ReadWord",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@EEPROM_ReadWord",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t EEPROM_ReadWord(uint32_t, uint32_t, uint32_t *)",
-    "location": {
-      "column": "9",
-      "line": "32",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_ReadWord",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@EEPROM_WriteBuffer",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t EEPROM_WriteBuffer(uint32_t, uint32_t, const uint8_t *, uint32_t)",
-    "location": {
-      "column": "9",
-      "line": "33",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_WriteBuffer",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@EEPROM_WriteBuffer",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t EEPROM_WriteBuffer(uint32_t, uint32_t, const uint8_t *, uint32_t)",
-    "location": {
-      "column": "9",
-      "line": "33",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_WriteBuffer",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@EEPROM_ReadBuffer",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t EEPROM_ReadBuffer(uint32_t, uint32_t, uint8_t *, uint32_t)",
-    "location": {
-      "column": "9",
-      "line": "34",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_ReadBuffer",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@EEPROM_ReadBuffer",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t EEPROM_ReadBuffer(uint32_t, uint32_t, uint8_t *, uint32_t)",
-    "location": {
-      "column": "9",
-      "line": "34",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_ReadBuffer",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@EEPROM_MassErase",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t EEPROM_MassErase(void)",
-    "location": {
-      "column": "9",
-      "line": "35",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_MassErase",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@EEPROM_MassErase",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t EEPROM_MassErase(void)",
-    "location": {
-      "column": "9",
-      "line": "35",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
-    },
-    "name": "EEPROM_MassErase",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
     "ID": "c:DLib_Defaults.h@1169@macro@_DLIB_DEFAULTS_H",
     "What": "MacroDef",
     "defdec": "Def",
@@ -96577,100 +95611,1346 @@
     "scope": null
   },
   {
-    "ID": "c:buzzer.h@26@macro@BUZZER_H_",
+    "ID": "c:DLib_Product.h@75@macro@_DLIB_PRODUCTS_H_",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "BUZZER_H_",
+    "display": "_DLIB_PRODUCTS_H_",
+    "location": {
+      "column": "9",
+      "line": "4",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_PRODUCTS_H_",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@524@macro@_DLIB_WIDE_CHARACTERS",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_WIDE_CHARACTERS",
+    "location": {
+      "column": "9",
+      "line": "21",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_WIDE_CHARACTERS",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@680@macro@_DLIB_PRODUCT_STRING",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_PRODUCT_STRING",
+    "location": {
+      "column": "9",
+      "line": "25",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_PRODUCT_STRING",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@831@macro@_DLIB_PRODUCT_FENV",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_PRODUCT_FENV",
+    "location": {
+      "column": "9",
+      "line": "29",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_PRODUCT_FENV",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@984@macro@_DLIB_PRODUCT_STDLIB",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_PRODUCT_STDLIB",
+    "location": {
+      "column": "9",
+      "line": "33",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_PRODUCT_STDLIB",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@1095@macro@_DLIB_QSORT_BUF_SIZE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_QSORT_BUF_SIZE",
+    "location": {
+      "column": "9",
+      "line": "37",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_QSORT_BUF_SIZE",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@1270@macro@_DLIB_SUPPORT_FOR_AEABI",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_SUPPORT_FOR_AEABI",
+    "location": {
+      "column": "9",
+      "line": "46",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_SUPPORT_FOR_AEABI",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@1353@macro@_DLIB_USE_RTMODEL_JMP_BUF_NUM_ELEMENTS",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_USE_RTMODEL_JMP_BUF_NUM_ELEMENTS",
+    "location": {
+      "column": "9",
+      "line": "49",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_USE_RTMODEL_JMP_BUF_NUM_ELEMENTS",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@1479@macro@_DLIB_STRTOD_HEX_FLOAT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_STRTOD_HEX_FLOAT",
+    "location": {
+      "column": "9",
+      "line": "53",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_STRTOD_HEX_FLOAT",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@1833@macro@_USE_ATOMIC_OPS",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_USE_ATOMIC_OPS",
+    "location": {
+      "column": "11",
+      "line": "65",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_USE_ATOMIC_OPS",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@1958@macro@__SOFTFP",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__SOFTFP",
+    "location": {
+      "column": "11",
+      "line": "70",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "__SOFTFP",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@2082@macro@__NO_SCRATCH",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__NO_SCRATCH",
+    "location": {
+      "column": "9",
+      "line": "74",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "__NO_SCRATCH",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@2206@macro@_DLIB_SPEEDY_FLOATS",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_SPEEDY_FLOATS",
+    "location": {
+      "column": "9",
+      "line": "77",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_SPEEDY_FLOATS",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@2267@macro@_DLIB_TIME_USES_64_DEFAULT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_TIME_USES_64_DEFAULT",
+    "location": {
+      "column": "9",
+      "line": "80",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_TIME_USES_64_DEFAULT",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@2380@macro@_DLIB_ELF_INIT_STATIC_BASE_DECLARATION",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_ELF_INIT_STATIC_BASE_DECLARATION",
+    "location": {
+      "column": "11",
+      "line": "84",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_ELF_INIT_STATIC_BASE_DECLARATION",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@2464@macro@_DLIB_ELF_INIT_STATIC_BASE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_ELF_INIT_STATIC_BASE",
+    "location": {
+      "column": "11",
+      "line": "85",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_ELF_INIT_STATIC_BASE",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@2511@macro@_DLIB_ELF_INIT_FUNCTION_ATTRIBUTES",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_ELF_INIT_FUNCTION_ATTRIBUTES",
+    "location": {
+      "column": "11",
+      "line": "86",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_ELF_INIT_FUNCTION_ATTRIBUTES",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@2871@macro@_DLIB_ELF_INIT_TABLE_MEMORY",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_ELF_INIT_TABLE_MEMORY",
+    "location": {
+      "column": "9",
+      "line": "96",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_ELF_INIT_TABLE_MEMORY",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@2921@macro@_DLIB_ELF_INIT_SOURCE_MEMORY",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_ELF_INIT_SOURCE_MEMORY",
+    "location": {
+      "column": "9",
+      "line": "97",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_ELF_INIT_SOURCE_MEMORY",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@2971@macro@_DLIB_ELF_INIT_DESTINATION_MEMORY",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_ELF_INIT_DESTINATION_MEMORY",
+    "location": {
+      "column": "9",
+      "line": "98",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_ELF_INIT_DESTINATION_MEMORY",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@3119@macro@_DLIB_ELF_INIT_USE_RELATIVE_ROM_ADDRESSES",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_ELF_INIT_USE_RELATIVE_ROM_ADDRESSES",
+    "location": {
+      "column": "11",
+      "line": "103",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_ELF_INIT_USE_RELATIVE_ROM_ADDRESSES",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@3180@macro@_DLIB_ELF_INIT_REGION_COUNT_TYPE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_ELF_INIT_REGION_COUNT_TYPE",
+    "location": {
+      "column": "9",
+      "line": "105",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_ELF_INIT_REGION_COUNT_TYPE",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@3609@macro@_DLIB_ELF_INIT_MODULE_ATTRIBUTES",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_ELF_INIT_MODULE_ATTRIBUTES",
+    "location": {
+      "column": "9",
+      "line": "115",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_ELF_INIT_MODULE_ATTRIBUTES",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@4021@macro@_DLIB_ELF_INIT_INTERFACE_VERSION",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_ELF_INIT_INTERFACE_VERSION",
+    "location": {
+      "column": "9",
+      "line": "124",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_ELF_INIT_INTERFACE_VERSION",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@4067@macro@_DLIB_USE_RTMODEL_JMP_BUF_NUM_ELEMENTS",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_USE_RTMODEL_JMP_BUF_NUM_ELEMENTS",
+    "location": {
+      "column": "9",
+      "line": "126",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_DLIB_USE_RTMODEL_JMP_BUF_NUM_ELEMENTS",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@4119@macro@_XMATHWRAPPERS_DEF",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_XMATHWRAPPERS_DEF",
+    "location": {
+      "column": "9",
+      "line": "128",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_XMATHWRAPPERS_DEF",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product.h@4168@macro@_CPPINIT_ATTR",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_CPPINIT_ATTR",
+    "location": {
+      "column": "9",
+      "line": "130",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+    },
+    "name": "_CPPINIT_ATTR",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@343@macro@EEPROM_FLAG_BLOCK",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_FLAG_BLOCK",
+    "location": {
+      "column": "9",
+      "line": "12",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "EEPROM_FLAG_BLOCK",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@377@macro@EEPROM_FLAG_OFFSET",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_FLAG_OFFSET",
+    "location": {
+      "column": "9",
+      "line": "13",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "EEPROM_FLAG_OFFSET",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@413@macro@EEPROM_PW_BLOCK",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_PW_BLOCK",
+    "location": {
+      "column": "9",
+      "line": "15",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "EEPROM_PW_BLOCK",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@447@macro@EEPROM_PW_OFFSET",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_PW_OFFSET",
+    "location": {
+      "column": "9",
+      "line": "16",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "EEPROM_PW_OFFSET",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@483@macro@EEPROM_TIMEOUT_BLOCK",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_TIMEOUT_BLOCK",
+    "location": {
+      "column": "9",
+      "line": "18",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "EEPROM_TIMEOUT_BLOCK",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@517@macro@EEPROM_TIMEOUT_OFFSET",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_TIMEOUT_OFFSET",
+    "location": {
+      "column": "9",
+      "line": "19",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "EEPROM_TIMEOUT_OFFSET",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@553@macro@PASSWORD_FLAG",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "PASSWORD_FLAG",
+    "location": {
+      "column": "9",
+      "line": "21",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "PASSWORD_FLAG",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@590@macro@DEFAULT_TIMEOUT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "DEFAULT_TIMEOUT",
+    "location": {
+      "column": "9",
+      "line": "22",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "DEFAULT_TIMEOUT",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@627@macro@MAX_PW_LEN",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "MAX_PW_LEN",
+    "location": {
+      "column": "9",
+      "line": "24",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "MAX_PW_LEN",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@auto_lock_time",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "auto_lock_time",
+    "location": {
+      "column": "16",
+      "line": "27",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "auto_lock_time",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@F@password_exists",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "uint8_t password_exists(void)",
+    "location": {
+      "column": "16",
+      "line": "33",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "password_exists",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@946@F@password_exists@flag",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "flag",
+    "location": {
+      "column": "14",
+      "line": "35",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "flag",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@F@mark_password_saved",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void mark_password_saved(void)",
+    "location": {
+      "column": "13",
+      "line": "40",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "mark_password_saved",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@F@check_password",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "uint8_t check_password(uint8_t *)",
+    "location": {
+      "column": "16",
+      "line": "45",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "check_password",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@1247@F@check_password@stored_pw",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "stored_pw",
+    "location": {
+      "column": "13",
+      "line": "47",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "stored_pw",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@1354@F@check_password@i",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "i",
+    "location": {
+      "column": "18",
+      "line": "50",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "i",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@main",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "int main(void)",
+    "location": {
+      "column": "5",
+      "line": "61",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "main",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@1635@F@main@cmd",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "cmd",
+    "location": {
+      "column": "13",
+      "line": "63",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "cmd",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@1653@F@main@pw_buf",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "pw_buf",
+    "location": {
+      "column": "13",
+      "line": "64",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "pw_buf",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@1683@F@main@i",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "i",
+    "location": {
+      "column": "13",
+      "line": "65",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "i",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@1699@F@main@tmp",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "tmp",
+    "location": {
+      "column": "14",
+      "line": "66",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "tmp",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:main.c@4530@F@main@beep",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "beep",
+    "location": {
+      "column": "26",
+      "line": "170",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\APP\\main.c"
+    },
+    "name": "beep",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@27@macro@EEPROM_H_",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_H_",
+    "location": {
+      "column": "9",
+      "line": "3",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_H_",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@336@macro@EEPROM_SUCCESS",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_SUCCESS",
+    "location": {
+      "column": "9",
+      "line": "12",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_SUCCESS",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@370@macro@EEPROM_ERROR",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_ERROR",
+    "location": {
+      "column": "9",
+      "line": "13",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_ERROR",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@404@macro@EEPROM_TIMEOUT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_TIMEOUT",
+    "location": {
+      "column": "9",
+      "line": "14",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_TIMEOUT",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@466@macro@EEPROM_BLOCK_SIZE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_BLOCK_SIZE",
+    "location": {
+      "column": "9",
+      "line": "17",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_BLOCK_SIZE",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@531@macro@EEPROM_WORD_SIZE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_WORD_SIZE",
+    "location": {
+      "column": "9",
+      "line": "18",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_WORD_SIZE",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@594@macro@EEPROM_TOTAL_BLOCKS",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_TOTAL_BLOCKS",
+    "location": {
+      "column": "9",
+      "line": "19",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_TOTAL_BLOCKS",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@656@macro@EEPROM_TOTAL_SIZE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_TOTAL_SIZE",
+    "location": {
+      "column": "9",
+      "line": "20",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_TOTAL_SIZE",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@747@macro@EEPROM_EEDONE_WORKING",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_EEDONE_WORKING",
+    "location": {
+      "column": "9",
+      "line": "23",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_EEDONE_WORKING",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@812@macro@EEPROM_EEDONE_INVPL",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_EEDONE_INVPL",
+    "location": {
+      "column": "9",
+      "line": "24",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_EEDONE_INVPL",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@898@macro@EEPROM_EEDONE_WRBUSY",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_EEDONE_WRBUSY",
+    "location": {
+      "column": "9",
+      "line": "25",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_EEDONE_WRBUSY",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@959@macro@EEPROM_EEDONE_NOPERM",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_EEDONE_NOPERM",
+    "location": {
+      "column": "9",
+      "line": "26",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_EEDONE_NOPERM",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@1034@macro@EEPROM_EEDONE_WKCOPY",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_EEDONE_WKCOPY",
+    "location": {
+      "column": "9",
+      "line": "27",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_EEDONE_WKCOPY",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:eeprom.h@1102@macro@EEPROM_EEDONE_WKERASE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "EEPROM_EEDONE_WKERASE",
+    "location": {
+      "column": "9",
+      "line": "28",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_EEDONE_WKERASE",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@EEPROM_Init",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t EEPROM_Init(void)",
+    "location": {
+      "column": "9",
+      "line": "30",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_Init",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@EEPROM_Init",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t EEPROM_Init(void)",
+    "location": {
+      "column": "9",
+      "line": "30",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_Init",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@EEPROM_WriteWord",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t EEPROM_WriteWord(uint32_t, uint32_t, uint32_t)",
+    "location": {
+      "column": "9",
+      "line": "31",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_WriteWord",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@EEPROM_WriteWord",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t EEPROM_WriteWord(uint32_t, uint32_t, uint32_t)",
+    "location": {
+      "column": "9",
+      "line": "31",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_WriteWord",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@EEPROM_ReadWord",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t EEPROM_ReadWord(uint32_t, uint32_t, uint32_t *)",
+    "location": {
+      "column": "9",
+      "line": "32",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_ReadWord",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@EEPROM_ReadWord",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t EEPROM_ReadWord(uint32_t, uint32_t, uint32_t *)",
+    "location": {
+      "column": "9",
+      "line": "32",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_ReadWord",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@EEPROM_WriteBuffer",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t EEPROM_WriteBuffer(uint32_t, uint32_t, const uint8_t *, uint32_t)",
+    "location": {
+      "column": "9",
+      "line": "33",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_WriteBuffer",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@EEPROM_WriteBuffer",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t EEPROM_WriteBuffer(uint32_t, uint32_t, const uint8_t *, uint32_t)",
+    "location": {
+      "column": "9",
+      "line": "33",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_WriteBuffer",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@EEPROM_ReadBuffer",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t EEPROM_ReadBuffer(uint32_t, uint32_t, uint8_t *, uint32_t)",
+    "location": {
+      "column": "9",
+      "line": "34",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_ReadBuffer",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@EEPROM_ReadBuffer",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t EEPROM_ReadBuffer(uint32_t, uint32_t, uint8_t *, uint32_t)",
+    "location": {
+      "column": "9",
+      "line": "34",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_ReadBuffer",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@EEPROM_MassErase",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t EEPROM_MassErase(void)",
+    "location": {
+      "column": "9",
+      "line": "35",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_MassErase",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@EEPROM_MassErase",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t EEPROM_MassErase(void)",
+    "location": {
+      "column": "9",
+      "line": "35",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\eeprom.h"
+    },
+    "name": "EEPROM_MassErase",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:uart1.h@26@macro@UART1_H_",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "UART1_H_",
     "location": {
       "column": "9",
       "line": "2",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
     },
-    "name": "BUZZER_H_",
+    "name": "UART1_H_",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:@F@Buzzer_Init",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Buzzer_Init(void)",
+    "ID": "c:uart1.h@106@macro@CMD_REQ_STATUS",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "CMD_REQ_STATUS",
     "location": {
-      "column": "6",
-      "line": "4",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+      "column": "9",
+      "line": "7",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
     },
-    "name": "Buzzer_Init",
+    "name": "CMD_REQ_STATUS",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:@F@Buzzer_Init",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Buzzer_Init(void)",
+    "ID": "c:uart1.h@136@macro@CMD_SAVE_PW",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "CMD_SAVE_PW",
     "location": {
-      "column": "6",
-      "line": "4",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+      "column": "9",
+      "line": "8",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
     },
-    "name": "Buzzer_Init",
+    "name": "CMD_SAVE_PW",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:@F@Buzzer_On",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Buzzer_On(void)",
+    "ID": "c:uart1.h@166@macro@CMD_VERIFY_PW",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "CMD_VERIFY_PW",
     "location": {
-      "column": "6",
-      "line": "5",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+      "column": "9",
+      "line": "9",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
     },
-    "name": "Buzzer_On",
+    "name": "CMD_VERIFY_PW",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:@F@Buzzer_On",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Buzzer_On(void)",
+    "ID": "c:uart1.h@196@macro@CMD_OPEN_DOOR",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "CMD_OPEN_DOOR",
     "location": {
-      "column": "6",
-      "line": "5",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+      "column": "9",
+      "line": "10",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
     },
-    "name": "Buzzer_On",
+    "name": "CMD_OPEN_DOOR",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:@F@Buzzer_Off",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Buzzer_Off(void)",
+    "ID": "c:uart1.h@226@macro@CMD_SET_TIMEOUT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "CMD_SET_TIMEOUT",
     "location": {
-      "column": "6",
-      "line": "6",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+      "column": "9",
+      "line": "11",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
     },
-    "name": "Buzzer_Off",
+    "name": "CMD_SET_TIMEOUT",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:@F@Buzzer_Off",
+    "ID": "c:uart1.h@256@macro@CMD_BUZZER",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "CMD_BUZZER",
+    "location": {
+      "column": "9",
+      "line": "12",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "CMD_BUZZER",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:uart1.h@288@macro@RESP_OK",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "RESP_OK",
+    "location": {
+      "column": "9",
+      "line": "14",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "RESP_OK",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:uart1.h@318@macro@RESP_FAIL",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "RESP_FAIL",
+    "location": {
+      "column": "9",
+      "line": "15",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "RESP_FAIL",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART1_init",
     "What": "Function",
     "defdec": "Dec",
-    "display": "void Buzzer_Off(void)",
+    "display": "void UART1_init(void)",
     "location": {
       "column": "6",
-      "line": "6",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+      "line": "17",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
     },
-    "name": "Buzzer_Off",
+    "name": "UART1_init",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART1_init",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART1_init(void)",
+    "location": {
+      "column": "6",
+      "line": "17",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "UART1_init",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART1_sendByte",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART1_sendByte(uint8_t)",
+    "location": {
+      "column": "6",
+      "line": "19",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "UART1_sendByte",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART1_sendByte",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART1_sendByte(uint8_t)",
+    "location": {
+      "column": "6",
+      "line": "19",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "UART1_sendByte",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART1_receiveByte",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t UART1_receiveByte(void)",
+    "location": {
+      "column": "9",
+      "line": "20",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "UART1_receiveByte",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART1_receiveByte",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t UART1_receiveByte(void)",
+    "location": {
+      "column": "9",
+      "line": "20",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "UART1_receiveByte",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART1_sendString",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART1_sendString(const char *)",
+    "location": {
+      "column": "6",
+      "line": "22",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "UART1_sendString",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART1_sendString",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART1_sendString(const char *)",
+    "location": {
+      "column": "6",
+      "line": "22",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "UART1_sendString",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART1_receiveString",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART1_receiveString(char *, uint8_t)",
+    "location": {
+      "column": "6",
+      "line": "23",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "UART1_receiveString",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART1_receiveString",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART1_receiveString(char *, uint8_t)",
+    "location": {
+      "column": "6",
+      "line": "23",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "UART1_receiveString",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART1_dataAvailable",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t UART1_dataAvailable(void)",
+    "location": {
+      "column": "9",
+      "line": "24",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "UART1_dataAvailable",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART1_dataAvailable",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t UART1_dataAvailable(void)",
+    "location": {
+      "column": "9",
+      "line": "24",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\uart1.h"
+    },
+    "name": "UART1_dataAvailable",
     "origin": "user_include",
     "scope": null
   },
@@ -97137,462 +97417,312 @@
     "scope": null
   },
   {
-    "ID": "c:DLib_Product.h@75@macro@_DLIB_PRODUCTS_H_",
+    "ID": "c:timer.h@343@macro@TIMER_H",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "_DLIB_PRODUCTS_H_",
+    "display": "TIMER_H",
     "location": {
       "column": "9",
-      "line": "4",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+      "line": "14",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
-    "name": "_DLIB_PRODUCTS_H_",
-    "origin": "system_include",
+    "name": "TIMER_H",
+    "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:DLib_Product.h@524@macro@_DLIB_WIDE_CHARACTERS",
-    "What": "MacroDef",
+    "ID": "c:@EA@Timer_IdType",
+    "What": "Enum",
     "defdec": "Def",
-    "display": "_DLIB_WIDE_CHARACTERS",
-    "location": {
-      "column": "9",
-      "line": "21",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_DLIB_WIDE_CHARACTERS",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@680@macro@_DLIB_PRODUCT_STRING",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_PRODUCT_STRING",
+    "display": "",
+    "fields": [
+      {
+        "ID": "c:@EA@Timer_IdType@TIMER_0",
+        "What": "Enumerator",
+        "defdec": "Def",
+        "display": "TIMER_0",
+        "location": {
+          "column": "5",
+          "line": "27",
+          "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
+        },
+        "name": "TIMER_0",
+        "origin": "user_include",
+        "scope": null
+      },
+      {
+        "ID": "c:@EA@Timer_IdType@TIMER_1",
+        "What": "Enumerator",
+        "defdec": "Def",
+        "display": "TIMER_1",
+        "location": {
+          "column": "5",
+          "line": "28",
+          "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
+        },
+        "name": "TIMER_1",
+        "origin": "user_include",
+        "scope": null
+      },
+      {
+        "ID": "c:@EA@Timer_IdType@TIMER_2",
+        "What": "Enumerator",
+        "defdec": "Def",
+        "display": "TIMER_2",
+        "location": {
+          "column": "5",
+          "line": "29",
+          "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
+        },
+        "name": "TIMER_2",
+        "origin": "user_include",
+        "scope": null
+      },
+      {
+        "ID": "c:@EA@Timer_IdType@TIMER_3",
+        "What": "Enumerator",
+        "defdec": "Def",
+        "display": "TIMER_3",
+        "location": {
+          "column": "5",
+          "line": "30",
+          "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
+        },
+        "name": "TIMER_3",
+        "origin": "user_include",
+        "scope": null
+      },
+      {
+        "ID": "c:@EA@Timer_IdType@TIMER_4",
+        "What": "Enumerator",
+        "defdec": "Def",
+        "display": "TIMER_4",
+        "location": {
+          "column": "5",
+          "line": "31",
+          "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
+        },
+        "name": "TIMER_4",
+        "origin": "user_include",
+        "scope": null
+      },
+      {
+        "ID": "c:@EA@Timer_IdType@TIMER_5",
+        "What": "Enumerator",
+        "defdec": "Def",
+        "display": "TIMER_5",
+        "location": {
+          "column": "5",
+          "line": "32",
+          "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
+        },
+        "name": "TIMER_5",
+        "origin": "user_include",
+        "scope": null
+      },
+      {
+        "ID": "c:@EA@Timer_IdType@TIMER_NUM",
+        "What": "Enumerator",
+        "defdec": "Def",
+        "display": "TIMER_NUM",
+        "location": {
+          "column": "5",
+          "line": "33",
+          "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
+        },
+        "name": "TIMER_NUM",
+        "origin": "user_include",
+        "scope": null
+      }
+    ],
     "location": {
       "column": "9",
       "line": "25",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
-    "name": "_DLIB_PRODUCT_STRING",
-    "origin": "system_include",
+    "name": "",
+    "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:DLib_Product.h@831@macro@_DLIB_PRODUCT_FENV",
-    "What": "MacroDef",
+    "ID": "c:@T@Timer_IdType",
+    "What": "Typedef",
     "defdec": "Def",
-    "display": "_DLIB_PRODUCT_FENV",
+    "display": "enum Timer_IdType",
+    "location": {
+      "column": "3",
+      "line": "34",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
+    },
+    "name": "Timer_IdType",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@EA@Timer_ModeType",
+    "What": "Enum",
+    "defdec": "Def",
+    "display": "",
+    "fields": [
+      {
+        "ID": "c:@EA@Timer_ModeType@TIMER_MODE_ONE_SHOT",
+        "What": "Enumerator",
+        "defdec": "Def",
+        "display": "TIMER_MODE_ONE_SHOT",
+        "location": {
+          "column": "5",
+          "line": "41",
+          "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
+        },
+        "name": "TIMER_MODE_ONE_SHOT",
+        "origin": "user_include",
+        "scope": null
+      },
+      {
+        "ID": "c:@EA@Timer_ModeType@TIMER_MODE_PERIODIC",
+        "What": "Enumerator",
+        "defdec": "Def",
+        "display": "TIMER_MODE_PERIODIC",
+        "location": {
+          "column": "5",
+          "line": "42",
+          "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
+        },
+        "name": "TIMER_MODE_PERIODIC",
+        "origin": "user_include",
+        "scope": null
+      }
+    ],
     "location": {
       "column": "9",
-      "line": "29",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+      "line": "39",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
-    "name": "_DLIB_PRODUCT_FENV",
-    "origin": "system_include",
+    "name": "",
+    "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:DLib_Product.h@984@macro@_DLIB_PRODUCT_STDLIB",
-    "What": "MacroDef",
+    "ID": "c:@T@Timer_ModeType",
+    "What": "Typedef",
     "defdec": "Def",
-    "display": "_DLIB_PRODUCT_STDLIB",
+    "display": "enum Timer_ModeType",
     "location": {
-      "column": "9",
-      "line": "33",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+      "column": "3",
+      "line": "43",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
-    "name": "_DLIB_PRODUCT_STDLIB",
-    "origin": "system_include",
+    "name": "Timer_ModeType",
+    "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:DLib_Product.h@1095@macro@_DLIB_QSORT_BUF_SIZE",
-    "What": "MacroDef",
+    "ID": "c:timer.h@T@Timer_CallbackType",
+    "What": "Typedef",
     "defdec": "Def",
-    "display": "_DLIB_QSORT_BUF_SIZE",
+    "display": "void (*)(void)",
     "location": {
-      "column": "9",
-      "line": "37",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+      "column": "16",
+      "line": "48",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
-    "name": "_DLIB_QSORT_BUF_SIZE",
-    "origin": "system_include",
+    "name": "Timer_CallbackType",
+    "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:DLib_Product.h@1270@macro@_DLIB_SUPPORT_FOR_AEABI",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_SUPPORT_FOR_AEABI",
+    "ID": "c:@F@Timer_Init",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer_Init(void)",
     "location": {
-      "column": "9",
-      "line": "46",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+      "column": "6",
+      "line": "57",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
-    "name": "_DLIB_SUPPORT_FOR_AEABI",
-    "origin": "system_include",
+    "name": "Timer_Init",
+    "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:DLib_Product.h@1353@macro@_DLIB_USE_RTMODEL_JMP_BUF_NUM_ELEMENTS",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_USE_RTMODEL_JMP_BUF_NUM_ELEMENTS",
+    "ID": "c:@F@Timer_Init",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer_Init(void)",
     "location": {
-      "column": "9",
-      "line": "49",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+      "column": "6",
+      "line": "57",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
-    "name": "_DLIB_USE_RTMODEL_JMP_BUF_NUM_ELEMENTS",
-    "origin": "system_include",
+    "name": "Timer_Init",
+    "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:DLib_Product.h@1479@macro@_DLIB_STRTOD_HEX_FLOAT",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_STRTOD_HEX_FLOAT",
+    "ID": "c:@F@Timer_StartMs",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer_StartMs(Timer_IdType, uint32_t, Timer_ModeType, Timer_CallbackType)",
     "location": {
-      "column": "9",
-      "line": "53",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+      "column": "6",
+      "line": "67",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
-    "name": "_DLIB_STRTOD_HEX_FLOAT",
-    "origin": "system_include",
+    "name": "Timer_StartMs",
+    "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:DLib_Product.h@1833@macro@_USE_ATOMIC_OPS",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_USE_ATOMIC_OPS",
+    "ID": "c:@F@Timer_StartMs",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer_StartMs(Timer_IdType, uint32_t, Timer_ModeType, Timer_CallbackType)",
     "location": {
-      "column": "11",
-      "line": "65",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+      "column": "6",
+      "line": "67",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
-    "name": "_USE_ATOMIC_OPS",
-    "origin": "system_include",
+    "name": "Timer_StartMs",
+    "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:DLib_Product.h@1958@macro@__SOFTFP",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__SOFTFP",
+    "ID": "c:@F@Timer_Stop",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer_Stop(Timer_IdType)",
     "location": {
-      "column": "11",
-      "line": "70",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "__SOFTFP",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@2082@macro@__NO_SCRATCH",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "__NO_SCRATCH",
-    "location": {
-      "column": "9",
-      "line": "74",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "__NO_SCRATCH",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@2206@macro@_DLIB_SPEEDY_FLOATS",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_SPEEDY_FLOATS",
-    "location": {
-      "column": "9",
+      "column": "6",
       "line": "77",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
-    "name": "_DLIB_SPEEDY_FLOATS",
-    "origin": "system_include",
+    "name": "Timer_Stop",
+    "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:DLib_Product.h@2267@macro@_DLIB_TIME_USES_64_DEFAULT",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_TIME_USES_64_DEFAULT",
+    "ID": "c:@F@Timer_Stop",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer_Stop(Timer_IdType)",
     "location": {
-      "column": "9",
-      "line": "80",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
+      "column": "6",
+      "line": "77",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
-    "name": "_DLIB_TIME_USES_64_DEFAULT",
-    "origin": "system_include",
+    "name": "Timer_Stop",
+    "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:DLib_Product.h@2380@macro@_DLIB_ELF_INIT_STATIC_BASE_DECLARATION",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_ELF_INIT_STATIC_BASE_DECLARATION",
+    "ID": "c:@F@DelayMs",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void DelayMs(uint32_t)",
     "location": {
-      "column": "11",
+      "column": "6",
       "line": "84",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_DLIB_ELF_INIT_STATIC_BASE_DECLARATION",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@2464@macro@_DLIB_ELF_INIT_STATIC_BASE",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_ELF_INIT_STATIC_BASE",
-    "location": {
-      "column": "11",
-      "line": "85",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_DLIB_ELF_INIT_STATIC_BASE",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@2511@macro@_DLIB_ELF_INIT_FUNCTION_ATTRIBUTES",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_ELF_INIT_FUNCTION_ATTRIBUTES",
-    "location": {
-      "column": "11",
-      "line": "86",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_DLIB_ELF_INIT_FUNCTION_ATTRIBUTES",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@2871@macro@_DLIB_ELF_INIT_TABLE_MEMORY",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_ELF_INIT_TABLE_MEMORY",
-    "location": {
-      "column": "9",
-      "line": "96",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_DLIB_ELF_INIT_TABLE_MEMORY",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@2921@macro@_DLIB_ELF_INIT_SOURCE_MEMORY",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_ELF_INIT_SOURCE_MEMORY",
-    "location": {
-      "column": "9",
-      "line": "97",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_DLIB_ELF_INIT_SOURCE_MEMORY",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@2971@macro@_DLIB_ELF_INIT_DESTINATION_MEMORY",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_ELF_INIT_DESTINATION_MEMORY",
-    "location": {
-      "column": "9",
-      "line": "98",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_DLIB_ELF_INIT_DESTINATION_MEMORY",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@3119@macro@_DLIB_ELF_INIT_USE_RELATIVE_ROM_ADDRESSES",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_ELF_INIT_USE_RELATIVE_ROM_ADDRESSES",
-    "location": {
-      "column": "11",
-      "line": "103",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_DLIB_ELF_INIT_USE_RELATIVE_ROM_ADDRESSES",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@3180@macro@_DLIB_ELF_INIT_REGION_COUNT_TYPE",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_ELF_INIT_REGION_COUNT_TYPE",
-    "location": {
-      "column": "9",
-      "line": "105",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_DLIB_ELF_INIT_REGION_COUNT_TYPE",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@3609@macro@_DLIB_ELF_INIT_MODULE_ATTRIBUTES",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_ELF_INIT_MODULE_ATTRIBUTES",
-    "location": {
-      "column": "9",
-      "line": "115",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_DLIB_ELF_INIT_MODULE_ATTRIBUTES",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@4021@macro@_DLIB_ELF_INIT_INTERFACE_VERSION",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_ELF_INIT_INTERFACE_VERSION",
-    "location": {
-      "column": "9",
-      "line": "124",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_DLIB_ELF_INIT_INTERFACE_VERSION",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@4067@macro@_DLIB_USE_RTMODEL_JMP_BUF_NUM_ELEMENTS",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_USE_RTMODEL_JMP_BUF_NUM_ELEMENTS",
-    "location": {
-      "column": "9",
-      "line": "126",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_DLIB_USE_RTMODEL_JMP_BUF_NUM_ELEMENTS",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@4119@macro@_XMATHWRAPPERS_DEF",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_XMATHWRAPPERS_DEF",
-    "location": {
-      "column": "9",
-      "line": "128",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_XMATHWRAPPERS_DEF",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product.h@4168@macro@_CPPINIT_ATTR",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_CPPINIT_ATTR",
-    "location": {
-      "column": "9",
-      "line": "130",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Product.h"
-    },
-    "name": "_CPPINIT_ATTR",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:systick.h@26@macro@SYSTICK_H",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "SYSTICK_H",
-    "location": {
-      "column": "9",
-      "line": "2",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\systick.h"
-    },
-    "name": "SYSTICK_H",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:systick.h@83@macro@SYSTICK_INT",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "SYSTICK_INT",
-    "location": {
-      "column": "9",
-      "line": "7",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\systick.h"
-    },
-    "name": "SYSTICK_INT",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:systick.h@128@macro@SYSTICK_NOINT",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "SYSTICK_NOINT",
-    "location": {
-      "column": "9",
-      "line": "8",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\systick.h"
-    },
-    "name": "SYSTICK_NOINT",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@SysTick_Init",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void SysTick_Init(uint32_t, uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "13",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\systick.h"
-    },
-    "name": "SysTick_Init",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@SysTick_Init",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void SysTick_Init(uint32_t, uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "13",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\systick.h"
-    },
-    "name": "SysTick_Init",
-    "origin": "user_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@DelayMs",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void DelayMs(uint32_t)",
-    "location": {
-      "column": "6",
-      "line": "17",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\systick.h"
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
     "name": "DelayMs",
     "origin": "user_include",
@@ -97605,11 +97735,25 @@
     "display": "void DelayMs(uint32_t)",
     "location": {
       "column": "6",
-      "line": "17",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\systick.h"
+      "line": "84",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.h"
     },
     "name": "DelayMs",
     "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:ycheck.h@1402@macro@__AEABI_PORTABILITY_INTERNAL_LEVEL",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "__AEABI_PORTABILITY_INTERNAL_LEVEL",
+    "location": {
+      "column": "11",
+      "line": "42",
+      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\ycheck.h"
+    },
+    "name": "__AEABI_PORTABILITY_INTERNAL_LEVEL",
+    "origin": "system_include",
     "scope": null
   },
   {
@@ -97809,17 +97953,101 @@
     "scope": null
   },
   {
-    "ID": "c:ycheck.h@1402@macro@__AEABI_PORTABILITY_INTERNAL_LEVEL",
+    "ID": "c:buzzer.h@26@macro@BUZZER_H_",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "__AEABI_PORTABILITY_INTERNAL_LEVEL",
+    "display": "BUZZER_H_",
     "location": {
-      "column": "11",
-      "line": "42",
-      "path": "C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\ycheck.h"
+      "column": "9",
+      "line": "2",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
     },
-    "name": "__AEABI_PORTABILITY_INTERNAL_LEVEL",
-    "origin": "system_include",
+    "name": "BUZZER_H_",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Buzzer_Init",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Buzzer_Init(void)",
+    "location": {
+      "column": "6",
+      "line": "4",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+    },
+    "name": "Buzzer_Init",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Buzzer_Init",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Buzzer_Init(void)",
+    "location": {
+      "column": "6",
+      "line": "4",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+    },
+    "name": "Buzzer_Init",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Buzzer_On",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Buzzer_On(void)",
+    "location": {
+      "column": "6",
+      "line": "5",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+    },
+    "name": "Buzzer_On",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Buzzer_On",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Buzzer_On(void)",
+    "location": {
+      "column": "6",
+      "line": "5",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+    },
+    "name": "Buzzer_On",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Buzzer_Off",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Buzzer_Off(void)",
+    "location": {
+      "column": "6",
+      "line": "6",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+    },
+    "name": "Buzzer_Off",
+    "origin": "user_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Buzzer_Off",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Buzzer_Off(void)",
+    "location": {
+      "column": "6",
+      "line": "6",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\HAL\\buzzer.h"
+    },
+    "name": "Buzzer_Off",
+    "origin": "user_include",
     "scope": null
   },
   {
@@ -97837,7 +98065,7 @@
     "scope": null
   },
   {
-    "ID": "c:motor.c@774@macro@MOTOR_PORT",
+    "ID": "c:motor.c@795@macro@MOTOR_PORT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "MOTOR_PORT",
@@ -97851,7 +98079,7 @@
     "scope": null
   },
   {
-    "ID": "c:motor.c@804@macro@MOTOR_IN1",
+    "ID": "c:motor.c@826@macro@MOTOR_IN1",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "MOTOR_IN1",
@@ -97865,7 +98093,7 @@
     "scope": null
   },
   {
-    "ID": "c:motor.c@833@macro@MOTOR_IN2",
+    "ID": "c:motor.c@856@macro@MOTOR_IN2",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "MOTOR_IN2",
@@ -98243,6 +98471,720 @@
     "scope": null
   },
   {
+    "ID": "c:timer.c@645@macro@SYS_CLOCK_HZ",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "SYS_CLOCK_HZ",
+    "location": {
+      "column": "9",
+      "line": "20",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "SYS_CLOCK_HZ",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@TIMER_BASE_ADDR",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "TIMER_BASE_ADDR",
+    "location": {
+      "column": "33",
+      "line": "23",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "TIMER_BASE_ADDR",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@TIMER_RCGC_BIT",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "TIMER_RCGC_BIT",
+    "location": {
+      "column": "23",
+      "line": "33",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "TIMER_RCGC_BIT",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@TIMER_IRQ_NUM",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "TIMER_IRQ_NUM",
+    "location": {
+      "column": "22",
+      "line": "43",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "TIMER_IRQ_NUM",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@1645@macro@GPTMCTL_OFFSET",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "GPTMCTL_OFFSET",
+    "location": {
+      "column": "9",
+      "line": "53",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "GPTMCTL_OFFSET",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@1680@macro@GPTMCFG_OFFSET",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "GPTMCFG_OFFSET",
+    "location": {
+      "column": "9",
+      "line": "54",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "GPTMCFG_OFFSET",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@1715@macro@GPTMTAMR_OFFSET",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "GPTMTAMR_OFFSET",
+    "location": {
+      "column": "9",
+      "line": "55",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "GPTMTAMR_OFFSET",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@1750@macro@GPTMTAILR_OFFSET",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "GPTMTAILR_OFFSET",
+    "location": {
+      "column": "9",
+      "line": "56",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "GPTMTAILR_OFFSET",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@1785@macro@GPTMIMR_OFFSET",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "GPTMIMR_OFFSET",
+    "location": {
+      "column": "9",
+      "line": "57",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "GPTMIMR_OFFSET",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@1820@macro@GPTMRIS_OFFSET",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "GPTMRIS_OFFSET",
+    "location": {
+      "column": "9",
+      "line": "58",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "GPTMRIS_OFFSET",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@1855@macro@GPTMICR_OFFSET",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "GPTMICR_OFFSET",
+    "location": {
+      "column": "9",
+      "line": "59",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "GPTMICR_OFFSET",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@1912@macro@TAEN_BIT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "TAEN_BIT",
+    "location": {
+      "column": "9",
+      "line": "62",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "TAEN_BIT",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@1975@macro@CFG_32BIT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "CFG_32BIT",
+    "location": {
+      "column": "9",
+      "line": "65",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "CFG_32BIT",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@2049@macro@TAMR_ONE_SHOT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "TAMR_ONE_SHOT",
+    "location": {
+      "column": "9",
+      "line": "68",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "TAMR_ONE_SHOT",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@2089@macro@TAMR_PERIODIC",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "TAMR_PERIODIC",
+    "location": {
+      "column": "9",
+      "line": "69",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "TAMR_PERIODIC",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@2151@macro@TATOIM_BIT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "TATOIM_BIT",
+    "location": {
+      "column": "9",
+      "line": "72",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "TATOIM_BIT",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@2212@macro@TATOCINT_BIT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "TATOCINT_BIT",
+    "location": {
+      "column": "9",
+      "line": "75",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "TATOCINT_BIT",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@g_TimerCallbacks",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "g_TimerCallbacks",
+    "location": {
+      "column": "27",
+      "line": "78",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "g_TimerCallbacks",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@2529@macro@TIMER_REG",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "TIMER_REG",
+    "location": {
+      "column": "9",
+      "line": "84",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "TIMER_REG",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer0A_Handler",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer0A_Handler(void)",
+    "location": {
+      "column": "13",
+      "line": "90",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer0A_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer1A_Handler",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer1A_Handler(void)",
+    "location": {
+      "column": "13",
+      "line": "91",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer1A_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer2A_Handler",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer2A_Handler(void)",
+    "location": {
+      "column": "13",
+      "line": "92",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer2A_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer3A_Handler",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer3A_Handler(void)",
+    "location": {
+      "column": "13",
+      "line": "93",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer3A_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer4A_Handler",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer4A_Handler(void)",
+    "location": {
+      "column": "13",
+      "line": "94",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer4A_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer5A_Handler",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Timer5A_Handler(void)",
+    "location": {
+      "column": "13",
+      "line": "95",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer5A_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer_ConvertMsToTicks",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "uint32_t Timer_ConvertMsToTicks(uint32_t)",
+    "location": {
+      "column": "17",
+      "line": "104",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer_ConvertMsToTicks",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@3387@F@Timer_ConvertMsToTicks@ticks",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "ticks",
+    "location": {
+      "column": "14",
+      "line": "107",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "ticks",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer_EnableNVIC",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void Timer_EnableNVIC(Timer_IdType)",
+    "location": {
+      "column": "13",
+      "line": "121",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer_EnableNVIC",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@3734@F@Timer_EnableNVIC@irqNum",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "irqNum",
+    "location": {
+      "column": "13",
+      "line": "123",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "irqNum",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@3780@F@Timer_EnableNVIC@regIndex",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "regIndex",
+    "location": {
+      "column": "14",
+      "line": "124",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "regIndex",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@3818@F@Timer_EnableNVIC@bitIndex",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "bitIndex",
+    "location": {
+      "column": "14",
+      "line": "125",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "bitIndex",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer_CommonHandler",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void Timer_CommonHandler(Timer_IdType)",
+    "location": {
+      "column": "13",
+      "line": "139",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer_CommonHandler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@4240@F@Timer_CommonHandler@base",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "base",
+    "location": {
+      "column": "24",
+      "line": "141",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "base",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Timer_Init",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void Timer_Init(void)",
+    "location": {
+      "column": "6",
+      "line": "157",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer_Init",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@4772@F@Timer_Init@i",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "i",
+    "location": {
+      "column": "13",
+      "line": "159",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "i",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@5105@F@Timer_Init@base",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "base",
+    "location": {
+      "column": "28",
+      "line": "170",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "base",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Timer_StartMs",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void Timer_StartMs(Timer_IdType, uint32_t, Timer_ModeType, Timer_CallbackType)",
+    "location": {
+      "column": "6",
+      "line": "193",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer_StartMs",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@6066@F@Timer_StartMs@base",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "base",
+    "location": {
+      "column": "24",
+      "line": "203",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "base",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@6123@F@Timer_StartMs@ticks",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "ticks",
+    "location": {
+      "column": "14",
+      "line": "204",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "ticks",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Timer_Stop",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void Timer_Stop(Timer_IdType)",
+    "location": {
+      "column": "6",
+      "line": "236",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer_Stop",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@7146@F@Timer_Stop@base",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "base",
+    "location": {
+      "column": "24",
+      "line": "243",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "base",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@DelayMs",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void DelayMs(uint32_t)",
+    "location": {
+      "column": "6",
+      "line": "258",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "DelayMs",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@7617@F@DelayMs@timerId",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "timerId",
+    "location": {
+      "column": "18",
+      "line": "261",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "timerId",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@7654@F@DelayMs@base",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "base",
+    "location": {
+      "column": "24",
+      "line": "262",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "base",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@7711@F@DelayMs@ticks",
+    "What": "Variable",
+    "defdec": "Def",
+    "display": "ticks",
+    "location": {
+      "column": "14",
+      "line": "263",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "ticks",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer0A_Handler",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void Timer0A_Handler(void)",
+    "location": {
+      "column": "6",
+      "line": "301",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer0A_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer1A_Handler",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void Timer1A_Handler(void)",
+    "location": {
+      "column": "6",
+      "line": "306",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer1A_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer2A_Handler",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void Timer2A_Handler(void)",
+    "location": {
+      "column": "6",
+      "line": "311",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer2A_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer3A_Handler",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void Timer3A_Handler(void)",
+    "location": {
+      "column": "6",
+      "line": "316",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer3A_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer4A_Handler",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void Timer4A_Handler(void)",
+    "location": {
+      "column": "6",
+      "line": "321",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer4A_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:timer.c@F@Timer5A_Handler",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void Timer5A_Handler(void)",
+    "location": {
+      "column": "6",
+      "line": "326",
+      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\timer.c"
+    },
+    "name": "Timer5A_Handler",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
     "ID": "c:dio.c@578@macro@GPIO_LOCK_KEY",
     "What": "MacroDef",
     "defdec": "Def",
@@ -98477,76 +99419,6 @@
       "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\dio.c"
     },
     "name": "DIO_SetPDR",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:@msTicks",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "msTicks",
-    "location": {
-      "column": "19",
-      "line": "5",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\systick.c"
-    },
-    "name": "msTicks",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:systick.c@interruptMode",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "interruptMode",
-    "location": {
-      "column": "16",
-      "line": "6",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\systick.c"
-    },
-    "name": "interruptMode",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@SysTick_Init",
-    "What": "Function",
-    "defdec": "Def",
-    "display": "void SysTick_Init(uint32_t, uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "8",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\systick.c"
-    },
-    "name": "SysTick_Init",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@DelayMs",
-    "What": "Function",
-    "defdec": "Def",
-    "display": "void DelayMs(uint32_t)",
-    "location": {
-      "column": "6",
-      "line": "26",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\systick.c"
-    },
-    "name": "DelayMs",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:systick.c@736@F@DelayMs@i",
-    "What": "Variable",
-    "defdec": "Def",
-    "display": "i",
-    "location": {
-      "column": "23",
-      "line": "31",
-      "path": "C:\\Users\\sharq\\Downloads\\Door_Lock-main\\Control_ECU\\MCAL\\systick.c"
-    },
-    "name": "i",
     "origin": "project_file",
     "scope": null
   },

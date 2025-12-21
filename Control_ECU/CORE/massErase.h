@@ -1,11 +1,11 @@
 #include "../CORE/tm4c123gh6pm.h"
 #include "../MCAL/eeprom.h"
-#include "../MCAL/systick.h"
+#include "../MCAL/timer.h"
 
 int main(void)
 {
-    /* Init SysTick (for safety delays if needed) */
-    SysTick_Init(16000, SYSTICK_NOINT);
+    /* Init Timer (for safety delays if needed) */
+    Timer_Init();
 
     /* Init EEPROM module */
     EEPROM_Init();
@@ -19,6 +19,6 @@ int main(void)
     /* -------- Done -------- */
     while (1)
     {
-        /* Stop here – EEPROM is erased */
+        /* Stop here ï¿½ EEPROM is erased */
     }
 }

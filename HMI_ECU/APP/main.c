@@ -5,7 +5,7 @@
 #include "../CORE/password.h"
 #include "../MCAL/uart1.h"
 #include "../HAL/leds.h"
-#include "../MCAL/systick.h"
+#include "../MCAL/timer.h"
 #include "../HAL/adc.h"
 #include <stdint.h>
 #include <stdio.h>
@@ -287,7 +287,7 @@ static void set_timeout(void)
 int main(void)
 {
     /* -------- Init hardware -------- */
-    SysTick_Init(16000, SYSTICK_NOINT);
+    Timer_Init();
     Keypad_Init();
     I2C0_Init();
     UART1_init();      // UART WITHOUT FIFO
