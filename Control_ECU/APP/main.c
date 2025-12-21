@@ -71,7 +71,6 @@ int main(void)
     EEPROM_Init();
     Motor_Init();
     Buzzer_Init();
-
     /* erase EEPROM*/
     // EEPROM_MassErase();
 

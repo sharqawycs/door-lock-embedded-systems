@@ -84,13 +84,20 @@ static void open_door(void)
         {
             lcd_clear();
             display_message("Access Granted!", 0, 0);
-            display_message("Opening Door...", 1, 0);
             UART1_sendByte(CMD_OPEN_DOOR);
-            led_green_flash(5);
-            DelayMs(1000*(sec-5));
+            led_green_flash(2);
+            
+            /* Show door is open */
             lcd_clear();
-            display_message("Door Closed", 0, 0);
-            DelayMs(1000);
+            display_message("Door is Open", 0, 0);
+            display_message("Please wait...", 1, 0);
+            
+            /* Wait for auto-lock time */
+            DelayMs(1000 * ((sec - 1)));
+            
+            lcd_clear();
+            display_message("Closing Door...", 0, 0);
+            DelayMs(2000);
             return;
         }
 
@@ -105,7 +112,6 @@ static void open_door(void)
     }
 
     UART1_sendByte(CMD_BUZZER);
-    DelayMs(1000);
     lcd_clear();
     display_message("SYSTEM LOCKED!", 0, 0);
     display_message("Try Again Later", 1, 0);
