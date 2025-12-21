@@ -86,7 +86,7 @@ static void open_door(void)
             display_message("Access Granted!", 0, 0);
             display_message("Opening Door...", 1, 0);
             UART1_sendByte(CMD_OPEN_DOOR);
-            led_green_flash(7);
+            led_green_flash(5);
             DelayMs(1000*(sec-5));
             lcd_clear();
             display_message("Door Closed", 0, 0);
@@ -313,8 +313,8 @@ int main(void)
         DelayMs(500);
         if (UART1_receiveByte() == RESP_OK)
         {
-            led_green_flash(2);
-            DelayMs(1000);
+            led_green_flash(1);
+            DelayMs(300);
         }
         else
         {
