@@ -6,7 +6,7 @@
 #include "../MCAL/uart1.h"
 #include "../HAL/leds.h"
 #include "../MCAL/timer.h"
-#include "../HAL/adc.h"
+#include "../MCAL/adc.h"
 #include <stdint.h>
 #include <stdio.h>
 
