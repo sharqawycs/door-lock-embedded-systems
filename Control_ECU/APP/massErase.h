@@ -1,4 +1,4 @@
-#include "../CORE/tm4c123gh6pm.h"
+#include "../MCAL/tm4c123gh6pm.h"
 #include "../MCAL/eeprom.h"
 #include "../MCAL/timer.h"
 

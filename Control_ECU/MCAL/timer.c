@@ -1,7 +1,7 @@
 // Timer1 delay implementation
 
 #include "timer.h"
-#include "../CORE/tm4c123gh6pm.h"
+#include "tm4c123gh6pm.h"
 
 #define SYS_CLOCK_HZ    16000000UL
 

@@ -1,5 +1,5 @@
 #include "leds.h"
-#include "../CORE/tm4c123gh6pm.h"
+#include "../MCAL/tm4c123gh6pm.h"
 
 #define LED_RED   (1 << 1)
 #define LED_GREEN (1 << 3)

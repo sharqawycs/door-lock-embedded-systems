@@ -1,5 +1,5 @@
 #include "uart1.h"
-#include "../CORE/tm4c123gh6pm.h"
+#include "tm4c123gh6pm.h"
 #include <stdint.h>
 
 void UART1_init(void)

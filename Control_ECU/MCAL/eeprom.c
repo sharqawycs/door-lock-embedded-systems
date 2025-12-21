@@ -1,5 +1,5 @@
 #include "eeprom.h"
-#include "../CORE/tm4c123gh6pm.h"
+#include "tm4c123gh6pm.h"
 
 static uint8_t EEPROM_WaitDone(void)
 {

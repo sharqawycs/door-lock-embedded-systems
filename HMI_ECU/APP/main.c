@@ -1,8 +1,8 @@
 
-#include "../CORE/tm4c123gh6pm.h"
+#include "../MCAL/tm4c123gh6pm.h"
 #include "../HAL/keypad.h"
 #include "../HAl/i2c_lcd.h"
-#include "../CORE/password.h"
+#include "password.h"
 #include "../MCAL/uart1.h"
 #include "../HAL/leds.h"
 #include "../MCAL/timer.h"
