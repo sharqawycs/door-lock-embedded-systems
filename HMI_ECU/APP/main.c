@@ -291,9 +291,12 @@ int main(void)
     lcd_init(0x27);
     lcd_clear();
 
+    /* -------- Welcome Screen -------- */
+    display_message("  Welcome <3", 0, 0);
+    display_message("  By Team 23", 1, 0);
+    DelayMs(2000);
+
     /* -------- Check first use -------- */
-    lcd_clear();
-    display_message("Initializing...", 0, 0);
     UART1_sendByte(CMD_REQ_STATUS);
     DelayMs(500);
     if (UART1_receiveByte() == 'N')
@@ -307,23 +310,21 @@ int main(void)
         UART1_sendByte(CMD_SAVE_PW);
         for (uint8_t i = 0; i < PASSWORD_LENGTH; i++)
             UART1_sendByte(pw[i]);
-         DelayMs(500);
+        DelayMs(500);
         if (UART1_receiveByte() == RESP_OK)
         {
             lcd_clear();
             display_message("Setup Complete!", 0, 0);
-            display_message("Welcome!", 1, 0);
             led_green_flash(2);
+            DelayMs(1000);
         }
         else
         {
             lcd_clear();
             display_message("Setup Failed!", 0, 0);
-            display_message("Restart System", 1, 0);
             led_red_flash(3);
+            while(1);
         }
-
-        DelayMs(1500);
     }
 
     /* -------- Login -------- */
@@ -331,13 +332,8 @@ int main(void)
     {
       lcd_clear();
       display_message("Connection Error", 0, 0);
-      display_message("Check Ctrl ECU", 1, 0);
       while(1);
     }
-    lcd_clear();
-    display_message("System Ready!", 0, 0);
-    display_message("Press Any Key", 1, 0);
-    DelayMs(1500);
 
     /* -------- Main Loop -------- */
     while (1)

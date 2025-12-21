@@ -72,6 +72,9 @@ int main(void)
     Motor_Init();
     Buzzer_Init();
 
+    /* Uncomment the line below to erase all EEPROM*/
+    EEPROM_MassErase();
+
     /* -------- Load auto-lock timeout -------- */
     if (EEPROM_ReadWord(EEPROM_TIMEOUT_BLOCK,
                          EEPROM_TIMEOUT_OFFSET,
@@ -95,6 +98,7 @@ int main(void)
         if (cmd == CMD_REQ_STATUS)
         {
             UART1_sendByte(password_exists() ? 'Y' : 'N');
+            // UART1_sendByte('N');
         }
 
         /* ===== SAVE PASSWORD ===== */
