@@ -313,8 +313,6 @@ int main(void)
         DelayMs(500);
         if (UART1_receiveByte() == RESP_OK)
         {
-            lcd_clear();
-            display_message("Setup Complete!", 0, 0);
             led_green_flash(2);
             DelayMs(1000);
         }
