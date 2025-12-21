@@ -66,9 +66,8 @@ uint8_t setup_password(char *out_password)
         strcpy(out_password, password1);
 
         lcd_clear();
-        display_message("Setup Complete", 1, 0);
+        display_message("Setup Complete", 0, 0);
         led_green_flash(3);
-        DelayMs(2000);
         return 1;
     }
     else
@@ -77,7 +76,7 @@ uint8_t setup_password(char *out_password)
         display_message("Passwords DON'T", 0, 0);
         display_message("Match! Try Again", 1, 0);
         led_red_flash(3);
-        DelayMs(1500);
+        DelayMs(500);
         return 0;
     }
 }
