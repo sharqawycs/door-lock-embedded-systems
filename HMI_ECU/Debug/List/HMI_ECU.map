@@ -1,0 +1,386 @@
+###############################################################################
+#
+# IAR ELF Linker V9.10.1.308/W64 for ARM                  21/Dec/2025  13:35:32
+# Copyright 2007-2021 IAR Systems AB.
+#
+#    Output file  =
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Exe\HMI_ECU.out
+#    Map file     =
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\List\HMI_ECU.map
+#    Command line =
+#        -f
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Exe\HMI_ECU.out.rsp
+#        (C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\HAL\adc.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\MCAL\dio.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\HAL\i2c_lcd.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\HAL\keypad.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\HAL\lcd_4bit.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\HAL\leds.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\APP\main.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\CORE\password.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\MCAL\systick.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\MCAL\uart1.o
+#        --no_out_extension -o
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Exe\HMI_ECU.out
+#        --map
+#        C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\List\HMI_ECU.map
+#        --config "C:\Program Files\IAR Systems\Embedded Workbench
+#        9.0\arm\config\linker\TexasInstruments\TM4C123GH6.icf" --semihosting
+#        --entry __iar_program_start --vfe --enable_stack_usage --text_out
+#        locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x0 { ro section .intvec };
+"P1":  place in [from 0x0 to 0x3'ffff] { ro };
+define block CSTACK with size = 4K, alignment = 8 { };
+define block HEAP with size = 8K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'7fff] {
+          rw, block CSTACK, block HEAP };
+
+  Section          Kind         Address    Size  Object
+  -------          ----         -------    ----  ------
+"A0":                                      0x40
+  .intvec          ro code          0x0    0x40  vector_table_M.o [7]
+                                 - 0x40    0x40
+
+"P1":                                    0x1a28
+  .text            ro code         0x40   0x4fd  xprintfsmall_nomb.o [5]
+  .text            ro code        0x53e    0x1a  xsnprout.o [5]
+  .text            ro code        0x558    0x16  strchr.o [7]
+  .text            ro code        0x56e     0x2  vectortrap_M.o [7]
+  .text            ro code        0x570    0x40  xfail_s.o [5]
+  .text            ro code        0x5b0    0x36  strlen.o [7]
+  .text            ro code        0x5e8    0x58  memchr.o [7]
+  .text            ro code        0x640     0x6  abort.o [5]
+  .text            ro code        0x648    0x14  exit.o [8]
+  .text            ro code        0x65c   0x4ec  dio.o [4]
+  .text            ro code        0xb48   0x440  main.o [1]
+  .text            ro code        0xf88    0x94  i2c_lcd.o [3]
+  .text            ro code       0x101c    0x60  systick.o [4]
+  .text            ro code       0x107c   0x130  keypad.o [3]
+  .text            ro code       0x11ac    0xe6  adc.o [3]
+  .text            ro code       0x1294   0x150  password.o [2]
+  .text            ro code       0x13e4    0xcc  uart1.o [4]
+  .text            ro code       0x14b0    0xf4  leds.o [3]
+  .text            ro code       0x15a4    0x44  snprintf.o [5]
+  .text            ro code       0x15e8   0x1be  lcd_4bit.o [3]
+  .text            ro code       0x17a8    0x12  strcmp.o [7]
+  .text            ro code       0x17bc    0x18  strcpy.o [7]
+  .text            ro code       0x17d4    0x38  zero_init3.o [7]
+  .text            ro code       0x180c    0x28  data_init.o [7]
+  .text            ro code       0x1834    0x22  fpinit_M.o [6]
+  .iar.init_table  const         0x1858    0x10  - Linker created -
+  .text            ro code       0x1868    0x1e  cmain.o [7]
+  .text            ro code       0x1886     0x4  low_level_init.o [5]
+  .text            ro code       0x188a     0x4  exit.o [5]
+  .text            ro code       0x1890     0xa  cexit.o [7]
+  .text            ro code       0x189c    0x1c  cstartup_M.o [7]
+  .rodata          const         0x18b8    0x14  i2c_lcd.o [3]
+  .rodata          const         0x18cc    0x14  main.o [1]
+  .rodata          const         0x18e0    0x14  password.o [2]
+  .rodata          const         0x18f4    0x14  password.o [2]
+  .rodata          const         0x1908    0x10  keypad.o [3]
+  .rodata          const         0x1918    0x10  main.o [1]
+  .rodata          const         0x1928    0x10  main.o [1]
+  .rodata          const         0x1938    0x10  main.o [1]
+  .rodata          const         0x1948    0x10  main.o [1]
+  .rodata          const         0x1958    0x10  main.o [1]
+  .rodata          const         0x1968    0x10  main.o [1]
+  .rodata          const         0x1978    0x10  main.o [1]
+  .rodata          const         0x1988    0x10  main.o [1]
+  .rodata          const         0x1998    0x10  main.o [1]
+  .rodata          const         0x19a8    0x10  main.o [1]
+  .rodata          const         0x19b8    0x10  main.o [1]
+  .rodata          const         0x19c8    0x10  main.o [1]
+  .rodata          const         0x19d8    0x10  password.o [2]
+  .rodata          const         0x19e8    0x10  password.o [2]
+  .rodata          const         0x19f8    0x10  password.o [2]
+  .rodata          const         0x1a08    0x10  password.o [2]
+  .rodata          const         0x1a18     0xc  main.o [1]
+  .rodata          const         0x1a24     0xc  main.o [1]
+  .rodata          const         0x1a30     0xc  main.o [1]
+  .rodata          const         0x1a3c     0xc  main.o [1]
+  .rodata          const         0x1a48     0x8  main.o [1]
+  .rodata          const         0x1a50     0x8  main.o [1]
+  .rodata          const         0x1a58     0x4  keypad.o [3]
+  .rodata          const         0x1a5c     0x4  keypad.o [3]
+  .rodata          const         0x1a60     0x4  keypad.o [3]
+  .rodata          const         0x1a64     0x4  keypad.o [3]
+  .rodata          const         0x1a68     0x0  zero_init3.o [7]
+                               - 0x1a68  0x1a28
+
+"P2", part 1 of 2:                          0x8
+  .bss             zero     0x2000'0000     0x4  xfail_s.o [5]
+  .bss             zero     0x2000'0004     0x1  systick.o [4]
+                          - 0x2000'0005     0x5
+
+"P2", part 2 of 2:                       0x1000
+  CSTACK                    0x2000'0008  0x1000  <Block>
+    CSTACK         uninit   0x2000'0008  0x1000  <Block tail>
+                          - 0x2000'1008  0x1000
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+       0x1a68     0x3'ffff  0x3'e598
+  0x2000'1008  0x2000'7fff    0x6ff8
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Zero (__iar_zero_init3)
+    1 destination range, total size 0x5:
+          0x2000'0000   0x5
+
+
+*******************************************************************************
+*** STACK USAGE
+***
+
+  Call Graph Root Category  Max Use  Total Use
+  ------------------------  -------  ---------
+  interrupt                      0          0
+  Program entry                224        224
+
+
+Program entry
+  "__iar_program_start": 0x189d
+
+  Maximum call chain                              224  bytes
+
+    "__iar_program_start"                           0
+    "__cmain"                                       0
+    "main"                                         16
+    "set_timeout" in main.o [1]                    32
+    "snprintf"                                     40
+    "_PrintfSmallNoMb"                            112
+    "_PutcharsSmallNoMb" in xprintfsmall_nomb.o [5]
+                                                   24
+    "_SNProut"                                      0
+
+interrupt
+  "__default_handler" in vectortrap_M.o [7]: 0x56f
+
+  Maximum call chain                                0  bytes
+
+    "__default_handler" in vectortrap_M.o [7]       0
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module               ro code  ro data  rw data
+    ------               -------  -------  -------
+command line/config:
+    ----------------------------------------------
+    Total:
+
+C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\APP: [1]
+    main.o                 1'088      276
+    ----------------------------------------------
+    Total:                 1'088      276
+
+C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\CORE: [2]
+    password.o               336      104
+    ----------------------------------------------
+    Total:                   336      104
+
+C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\HAL: [3]
+    adc.o                    230
+    i2c_lcd.o                148       20
+    keypad.o                 304       32
+    lcd_4bit.o               446
+    leds.o                   244
+    ----------------------------------------------
+    Total:                 1'372       52
+
+C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\MCAL: [4]
+    dio.o                  1'260
+    systick.o                 96                 1
+    uart1.o                  204
+    ----------------------------------------------
+    Total:                 1'560                 1
+
+dl7M_tln.a: [5]
+    abort.o                    6
+    exit.o                     4
+    low_level_init.o           4
+    snprintf.o                68
+    xfail_s.o                 64                 4
+    xprintfsmall_nomb.o    1'277
+    xsnprout.o                26
+    ----------------------------------------------
+    Total:                 1'449                 4
+
+m7M_tls.a: [6]
+    fpinit_M.o                34
+    ----------------------------------------------
+    Total:                    34
+
+rt7M_tl.a: [7]
+    cexit.o                   10
+    cmain.o                   30
+    cstartup_M.o              28
+    data_init.o               40
+    memchr.o                  88
+    strchr.o                  22
+    strcmp.o                  18
+    strcpy.o                  24
+    strlen.o                  54
+    vector_table_M.o          64
+    vectortrap_M.o             2
+    zero_init3.o              56
+    ----------------------------------------------
+    Total:                   436
+
+shb_l.a: [8]
+    exit.o                    20
+    ----------------------------------------------
+    Total:                    20
+
+    Gaps                      15        2
+    Linker created                     16    4'096
+--------------------------------------------------
+    Grand Total:           6'310      450    4'101
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base        0x1858          --   Gb  - Linker created -
+.iar.init_table$$Limit       0x1868          --   Gb  - Linker created -
+?main                        0x1869         Code  Gb  cmain.o [7]
+ADC_Init                     0x11ad   0x6e  Code  Gb  adc.o [3]
+ADC_Read                     0x121b   0x26  Code  Gb  adc.o [3]
+ADC_ToSeconds                0x1275   0x1e  Code  Gb  adc.o [3]
+BusFault_Handler              0x56f         Code  Wk  vectortrap_M.o [7]
+CSTACK$$Base            0x2000'0008          --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'1008          --   Gb  - Linker created -
+DIO_Init                      0x65d  0x2a0  Code  Gb  dio.o [4]
+DIO_ReadPin                   0x9a9   0x48  Code  Gb  dio.o [4]
+DIO_SetPUR                    0x9f1   0xa0  Code  Gb  dio.o [4]
+DIO_WritePin                  0x8fd   0xac  Code  Gb  dio.o [4]
+DebugMon_Handler              0x56f         Code  Wk  vectortrap_M.o [7]
+DelayMs                      0x104b   0x22  Code  Gb  systick.o [4]
+HardFault_Handler             0x56f         Code  Wk  vectortrap_M.o [7]
+I2C0_Init                     0xf89    0x2  Code  Gb  i2c_lcd.o [3]
+Keypad_GetKey                0x10ed   0xac  Code  Gb  keypad.o [3]
+Keypad_Init                  0x107d   0x70  Code  Gb  keypad.o [3]
+LCD_Clear                    0x175f   0x10  Code  Gb  lcd_4bit.o [3]
+LCD_EnablePulse              0x15e9   0x24  Code  Lc  lcd_4bit.o [3]
+LCD_Init                     0x164d   0xaa  Code  Gb  lcd_4bit.o [3]
+LCD_Send4Bits                0x160d   0x40  Code  Lc  lcd_4bit.o [3]
+LCD_SendCommand              0x16f7   0x40  Code  Gb  lcd_4bit.o [3]
+LCD_SendData                 0x1737   0x28  Code  Gb  lcd_4bit.o [3]
+LCD_SetCursor                0x176f   0x22  Code  Gb  lcd_4bit.o [3]
+LCD_WriteString              0x1791   0x16  Code  Gb  lcd_4bit.o [3]
+MemManage_Handler             0x56f         Code  Wk  vectortrap_M.o [7]
+NMI_Handler                   0x56f         Code  Wk  vectortrap_M.o [7]
+PendSV_Handler                0x56f         Code  Wk  vectortrap_M.o [7]
+Region$$Table$$Base          0x1858          --   Gb  - Linker created -
+Region$$Table$$Limit         0x1868          --   Gb  - Linker created -
+SVC_Handler                   0x56f         Code  Wk  vectortrap_M.o [7]
+SysTick_Handler               0x56f         Code  Wk  vectortrap_M.o [7]
+SysTick_Init                 0x101d   0x2e  Code  Gb  systick.o [4]
+UART1_init                   0x13e5   0x7c  Code  Gb  uart1.o [4]
+UART1_receiveByte            0x1473    0x8  Code  Gb  uart1.o [4]
+UART1_sendByte               0x1461   0x12  Code  Gb  uart1.o [4]
+UsageFault_Handler            0x56f         Code  Wk  vectortrap_M.o [7]
+_LitobSmallNoMb               0x3fb   0xd0  Code  Lc  xprintfsmall_nomb.o [5]
+_PrintfSmallNoMb               0x41  0x3b0  Code  Gb  xprintfsmall_nomb.o [5]
+_PutcharSmallNoMb             0x4cb   0x20  Code  Lc  xprintfsmall_nomb.o [5]
+_PutcharsSmallNoMb            0x4eb   0x2e  Code  Lc  xprintfsmall_nomb.o [5]
+_SNProut                      0x53f   0x1a  Code  Gb  xsnprout.o [5]
+__cmain                      0x1869         Code  Gb  cmain.o [7]
+__exit                        0x649   0x14  Code  Gb  exit.o [8]
+__iar_Fail_s                  0x571   0x1c  Code  Gb  xfail_s.o [5]
+__iar_Memchr                  0x5e9         Code  Gb  memchr.o [7]
+__iar_Strchr                  0x559         Code  Gb  strchr.o [7]
+__iar_data_init3             0x180d   0x28  Code  Gb  data_init.o [7]
+__iar_init_vfp               0x1835         Code  Gb  fpinit_M.o [6]
+__iar_program_start          0x189d         Code  Gb  cstartup_M.o [7]
+__iar_zero_init3             0x17d5   0x38  Code  Gb  zero_init3.o [7]
+__low_level_init             0x1887    0x4  Code  Gb  low_level_init.o [5]
+__vector_table                  0x0         Data  Gb  vector_table_M.o [7]
+_call_main                   0x1875         Code  Gb  cmain.o [7]
+_exit                        0x1891         Code  Gb  cexit.o [7]
+abort                         0x641    0x6  Code  Gb  abort.o [5]
+change_password               0xc9d   0xe2  Code  Lc  main.o [1]
+clear_line                    0xff5   0x20  Code  Gb  i2c_lcd.o [3]
+display_message               0xfd9   0x1c  Code  Gb  i2c_lcd.o [3]
+exit                         0x188b    0x4  Code  Gb  exit.o [5]
+get_password_input_line
+                             0x1295   0x74  Code  Gb  password.o [2]
+init_leds                    0x14b1   0x44  Code  Gb  leds.o [3]
+interruptMode           0x2000'0004    0x1  Data  Lc  systick.o [4]
+keypad_codes                 0x1908   0x10  Data  Gb  keypad.o [3]
+lcd_clear                     0xfbd    0x8  Code  Gb  i2c_lcd.o [3]
+lcd_init                      0xf8b    0xa  Code  Gb  i2c_lcd.o [3]
+lcd_print_char                0xfa3    0xe  Code  Gb  i2c_lcd.o [3]
+lcd_print_str                 0xfb1    0xc  Code  Gb  i2c_lcd.o [3]
+lcd_send_cmd                  0xf95    0xe  Code  Gb  i2c_lcd.o [3]
+lcd_set_cursor                0xfc5   0x14  Code  Gb  i2c_lcd.o [3]
+led_green_flash              0x1541   0x4c  Code  Gb  leds.o [3]
+led_red_flash                0x14f5   0x4c  Code  Gb  leds.o [3]
+main                          0xe2b  0x112  Code  Gb  main.o [1]
+memchr                        0x5e9         Code  Gb  memchr.o [7]
+open_door                     0xbab   0xf2  Code  Lc  main.o [1]
+sec_hand                0x2000'0000    0x4  Data  Lc  xfail_s.o [5]
+set_timeout                   0xd7f   0xac  Code  Lc  main.o [1]
+setup_password               0x1309   0xc4  Code  Gb  password.o [2]
+show_main_menu                0xb49   0x62  Code  Lc  main.o [1]
+snprintf                     0x15a5   0x44  Code  Gb  snprintf.o [5]
+strchr                        0x559         Code  Gb  strchr.o [7]
+strcmp                       0x17a9         Code  Gb  strcmp.o [7]
+strcpy                       0x17bd         Code  Gb  strcpy.o [7]
+strlen                        0x5b1         Code  Gb  strlen.o [7]
+
+
+[1] = C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\APP
+[2] = C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\CORE
+[3] = C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\HAL
+[4] = C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\Obj\MCAL
+[5] = dl7M_tln.a
+[6] = m7M_tls.a
+[7] = rt7M_tl.a
+[8] = shb_l.a
+
+  6'310 bytes of readonly  code memory
+    450 bytes of readonly  data memory
+  4'101 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

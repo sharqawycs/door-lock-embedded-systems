@@ -1,0 +1,79 @@
+# ninja log v5
+2	116	7876162267860937	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/startup_ewarm.o	df7ff49e9e00b22d
+18	177	7877105291865364	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/HAL/buzzer.o	bb33159f48404815
+3	111	7876315716409950	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	98bb11f29e7a3e99
+2	177	7876089682232654	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/eeprom.o	32e6fac427d36d0c
+35	203	7875977667772020	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/motor.o	91c804a89a732494
+0	172	7876315710193648	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/main.o	a7f41e40ecf2ee9d
+12	193	7875977667709066	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/buzzer.o	27475a86db9dc59b
+9	161	7876162268440154	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/uart1.o	b5153ef9163b9a61
+1	238	7869047907466343	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/delay.o	3524e89be6994366
+2	126	7875979111651694	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/systick.o	3e34499972c24058
+14	190	7877105268946508	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/MCAL/systick.o	539fbf52e301baf3
+0	225	7877105269035360	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/MCAL/uart1.o	161905b4e9a821e7
+8	236	7877105269162272	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/MCAL/eeprom.o	fd8560b3ee4d7fd6
+30	205	7877105291982313	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/HAL/motor.o	c3c2ecd319cc7545
+1	151	7877105576404702	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	351	7877105590195784	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	d68b7ca10e2214a9
+1	165	7877105614843188	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	71	7877105623731749	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	d68b7ca10e2214a9
+0	742	7877980247313510	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	419	7877980258960897	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+1	289	7877985190267285	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	71	7877985201560557	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+1	165	7877985767204171	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	78	7877985782753602	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+0	200	7878726475371367	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+1	311	7878727632491368	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+10	167	7878727642580209	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/MCAL/uart1.o	161905b4e9a821e7
+4	196	7878727642848291	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/MCAL/eeprom.o	fd8560b3ee4d7fd6
+208	368	7878727644686278	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+1	159	7878727768015849	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	73	7878727776126783	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+1	315	7878743277068854	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+3	148	7878743283047623	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/MCAL/uart1.o	161905b4e9a821e7
+160	253	7878743284025727	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+0	163	7879493862897301	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+5	215	7879493870554491	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+0	153	7879494848145613	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	88	7879494858548535	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+0	149	7879496641520278	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	71	7879496652535326	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+1	289	7879497386261206	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	83	7879497394464654	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+0	160	7879498388044013	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	79	7879498395557695	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+1	165	7879506875725202	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	72	7879506888563068	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+0	130	7879513076919635	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	86	7879513083795839	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+1	152	7879513654537298	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	73	7879513663194877	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+1	287	7879519983261614	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	72	7879520003871254	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+1	134	7879522253984639	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	75	7879522269994500	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+1	311	7879535548168194	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+3	80	7879535556650127	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+2	159	7879535597494124	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+1	152	7879535837723447	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	85	7879535854156339	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+1	149	7879535970758885	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	84	7879535989388913	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+0	147	7879545752344803	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	165	7879545764569810	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/MCAL/uart1.o	161905b4e9a821e7
+177	263	7879545765641271	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+0	153	7879546107314536	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	83	7879546127712765	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+0	311	7879644830361398	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	76	7879644839154435	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+1	154	7879645202909608	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Obj/APP/main.o	376e02b302345000
+2	76	7879645210286878	D:/Fall2025/Intro ES/project/Door_Lock/Control_ECU/Debug/Exe/Control_ECU.out	da61acd170f257d5
+13	325	7880189848004932	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Debug/Obj/HAL/buzzer.o	b68c7ef8d10a447f
+1	357	7880189848240584	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Debug/Obj/APP/main.o	1b8cb69bf0cf28aa
+18	390	7880189848536361	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Debug/Obj/HAL/motor.o	a3082c92391eff32
+9	402	7880189848611554	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Debug/Obj/MCAL/eeprom.o	9c15c06b2affe9af
+24	472	7880189849488320	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Debug/Obj/MCAL/systick.o	8205d5d9922f122
+29	526	7880189849999964	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Debug/Obj/MCAL/uart1.o	b1dfe682cf53230b
+2	259	7880191666434733	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Debug/Obj/MCAL/dio.o	bc39c0734f2030f8
+271	376	7880191667713265	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Debug/Exe/Control_ECU.out	a86d0ef19bda947a
