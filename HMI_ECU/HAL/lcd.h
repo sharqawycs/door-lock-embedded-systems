@@ -1,5 +1,5 @@
 /*****************************************************************************
- * File: lcd_4bit.h
+ * File: lcd.h
  * Description: Header for 16x2 LCD Driver (4-bit mode)
  * Pin Configuration:
  *   RS  -> PB6 (Register Select: 0=Command, 1=Data)
@@ -10,8 +10,8 @@
  *   D7  -> PB5 (Data bit 7)
  *****************************************************************************/
 
-#ifndef LCD_4BIT_H
-#define LCD_4BIT_H
+#ifndef LCD_H
+#define LCD_H
 
 #include <stdint.h>
 
@@ -89,4 +89,19 @@ void LCD_WriteString(const char *str);
  */
 void LCD_WriteChar(char c);
 
-#endif /* LCD_4BIT_H */
+/******************************************************************************
+ *                    Lowercase API Functions                                  *
+ ******************************************************************************/
+
+void lcd_init(void);
+void lcd_send_cmd(uint8_t cmd);
+void lcd_print_char(char c);
+void lcd_print_str(const char *s);
+void lcd_clear(void);
+void lcd_set_cursor(uint8_t row, uint8_t col);
+
+/* Utility helpers */
+void display_message(const char *msg, uint8_t row, uint8_t col);
+void clear_line(uint8_t row);
+
+#endif /* LCD_H */

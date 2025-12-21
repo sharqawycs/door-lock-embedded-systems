@@ -1,7 +1,6 @@
 
-#include "../MCAL/tm4c123gh6pm.h"
 #include "../HAL/keypad.h"
-#include "../HAl/i2c_lcd.h"
+#include "../HAL/lcd.h"
 #include "password.h"
 #include "../MCAL/uart1.h"
 #include "../HAL/leds.h"
@@ -289,12 +288,11 @@ int main(void)
     /* -------- Init hardware -------- */
     Timer_Init();
     Keypad_Init();
-    I2C0_Init();
     UART1_init();      // UART WITHOUT FIFO
     ADC_Init();
     init_leds();
 
-    lcd_init(0x27);
+    lcd_init();
     lcd_clear();
 
     /* -------- Welcome Screen -------- */

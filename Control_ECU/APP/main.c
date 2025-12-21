@@ -1,4 +1,3 @@
-#include "../MCAL/tm4c123gh6pm.h"
 #include "../MCAL/uart1.h"
 #include "../MCAL/eeprom.h"
 #include "../HAL/motor.h"

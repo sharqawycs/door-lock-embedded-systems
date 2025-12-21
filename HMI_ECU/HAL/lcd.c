@@ -1,5 +1,5 @@
 /*****************************************************************************
- * File: lcd_4bit.c
+ * File: lcd.c
  * Description: 16x2 LCD Driver Implementation (4-bit mode)
  * Pin Configuration:
  *   RS  -> PB6 (Register Select: 0=Command, 1=Data)
@@ -10,7 +10,7 @@
  *   D7  -> PB5 (Data bit 7)
  *****************************************************************************/
 
-#include "lcd_4bit.h"
+#include "lcd.h"
 #include "../MCAL/dio.h"
 #include "../MCAL/timer.h"
 
@@ -199,4 +199,51 @@ void LCD_WriteString(const char *str)
 void LCD_WriteChar(char c)
 {
     LCD_SendData(c);
+}
+
+/******************************************************************************
+ *                    Lowercase Wrapper Functions for API                      *
+ ******************************************************************************/
+
+void lcd_init(void)
+{
+    LCD_Init();
+}
+
+void lcd_send_cmd(uint8_t cmd)
+{
+    LCD_SendCommand(cmd);
+}
+
+void lcd_print_char(char c)
+{
+    LCD_SendData((uint8_t)c);
+}
+
+void lcd_print_str(const char *s)
+{
+    LCD_WriteString(s);
+}
+
+void lcd_clear(void)
+{
+    LCD_Clear();
+}
+
+void lcd_set_cursor(uint8_t row, uint8_t col)
+{
+    LCD_SetCursor(row, col);
+}
+
+void display_message(const char *msg, uint8_t row, uint8_t col)
+{
+    LCD_SetCursor(row, col);
+    LCD_WriteString(msg);
+}
+
+void clear_line(uint8_t row)
+{
+    LCD_SetCursor(row, 0);
+    LCD_WriteString("                ");
+    LCD_SetCursor(row, 0);
 }

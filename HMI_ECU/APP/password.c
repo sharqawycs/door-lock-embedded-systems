@@ -1,7 +1,7 @@
 
 #include "password.h"
 #include "../HAL/keypad.h"
-#include "../HAL/i2c_lcd.h"
+#include "../HAL/lcd.h"
 #include "../HAL/leds.h"
 #include "../MCAL/uart1.h"
 #include "../MCAL/timer.h"
