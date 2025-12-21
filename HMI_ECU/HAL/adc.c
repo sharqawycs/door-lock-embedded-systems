@@ -7,22 +7,22 @@ void ADC_Init(void)
     /***********************
      * Enable clocks
      ***********************/
-    SYSCTL_RCGCGPIO_R |= 0x02;    // Enable Port B clock
+    SYSCTL_RCGCGPIO_R |= 0x10;    // Enable Port E clock
     SYSCTL_RCGCADC_R  |= 0x01;    // Enable ADC0 clock
 
     /***********************
-     * Configure PB4 as AIN10
+     * Configure PE3 as AIN0
      ***********************/
-    GPIO_PORTB_AFSEL_R |= (1 << 4);   // Enable alternate function
-    GPIO_PORTB_DEN_R   &= ~(1 << 4);  // Disable digital
-    GPIO_PORTB_AMSEL_R |= (1 << 4);   // Enable analog mode
+    GPIO_PORTE_AFSEL_R |= (1 << 3);   // Enable alternate function
+    GPIO_PORTE_DEN_R   &= ~(1 << 3);  // Disable digital
+    GPIO_PORTE_AMSEL_R |= (1 << 3);   // Enable analog mode
 
     /***********************
      * Configure ADC
      ***********************/
     ADC0_ACTSS_R &= ~0x08;        // Disable SS3 for configuration
     ADC0_EMUX_R  &= ~0xF000;      // SS3 trigger = software
-    ADC0_SSMUX3_R = 10;           // Use AIN10 (PB4)
+    ADC0_SSMUX3_R = 0;            // Use AIN0 (PE3)
     ADC0_SSCTL3_R = 0x06;         // IE0 = 1, END0 = 1
     ADC0_ACTSS_R |= 0x08;         // Enable sequencer 3
 }
@@ -37,7 +37,7 @@ uint16_t ADC_Read(void)
 }
 
 /***************************************
- * Convert ADC (0–4095) to time 5–30 sec
+ * Convert ADC (0ï¿½4095) to time 5ï¿½30 sec
  * Step = 1 second
  ***************************************/
 uint8_t ADC_ToSeconds(uint16_t raw)
