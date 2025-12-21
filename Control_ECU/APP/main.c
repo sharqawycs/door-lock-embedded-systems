@@ -123,19 +123,15 @@ int main(void)
         else if (cmd == CMD_VERIFY_PW)
         {
             for (i = 0; i < MAX_PW_LEN; i++)
-                pw_buf[i] = UART1_receiveByte();
+            pw_buf[i] = UART1_receiveByte();
 
             if (check_password(pw_buf))
             {
-                
                 UART1_sendByte(RESP_OK);
             }
             else
             {
-               
                 UART1_sendByte(RESP_FAIL);
-
-               
             }
         }
 
@@ -172,7 +168,7 @@ int main(void)
         else if (cmd == CMD_BUZZER)
         {
             /* Beep beep beep pattern - 5 times */
-            for (uint8_t beep = 0; beep < 5; beep++)
+            for (uint8_t beep = 0; beep < 16; beep++)
             {
                 Buzzer_On();
                 DelayMs(300);
