@@ -17,7 +17,7 @@
     </Trace1>
     <LMIFTDIDriver>
         <LMIFTDIserialNo>0E237875</LMIFTDIserialNo>
-        <LMIFTDIfoundProbes />
+        <LMIFTDIfoundProbes>0E237875:0E237887:</LMIFTDIfoundProbes>
     </LMIFTDIDriver>
     <Exceptions>
         <StopOnUncaught>_ 0</StopOnUncaught>

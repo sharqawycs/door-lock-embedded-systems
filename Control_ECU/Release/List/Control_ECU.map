@@ -1,0 +1,257 @@
+###############################################################################
+#
+# IAR ELF Linker V9.10.1.308/W64 for ARM                  21/Dec/2025  17:18:21
+# Copyright 2007-2021 IAR Systems AB.
+#
+#    Output file  =
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Exe\Control_ECU.out
+#    Map file     =
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\List\Control_ECU.map
+#    Command line =
+#        -f
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Exe\Control_ECU.out.rsp
+#        (C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\HAL\buzzer.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL\dio.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL\eeprom.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\APP\main.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\HAL\motor.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL\systick.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL\uart1.o
+#        --no_out_extension -o
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Exe\Control_ECU.out
+#        --map
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\List\Control_ECU.map
+#        --config "C:\Program Files\IAR Systems\Embedded Workbench
+#        9.0\arm\config\linker\TexasInstruments\TM4C123GH6.icf" --entry
+#        __iar_program_start --inline --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x0 { ro section .intvec };
+"P1":  place in [from 0x0 to 0x3'ffff] { ro };
+define block CSTACK with size = 4K, alignment = 8 { };
+define block HEAP with size = 8K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'7fff] {
+          rw, block CSTACK, block HEAP };
+initialize by copy { rw };
+
+  Section            Kind         Address    Size  Object
+  -------            ----         -------    ----  ------
+"A0":                                        0x40
+  .intvec            ro code          0x0    0x40  vector_table_M.o [6]
+                                   - 0x40    0x40
+
+"P1":                                       0x868
+  .text              ro code         0x40   0x284  dio.o [3]
+  .text              ro code        0x2c4   0x1a0  main.o [1]
+  .text              ro code        0x464    0x14  memset.o [6]
+  .text              ro code        0x478    0x44  systick.o [3]
+  .text              ro code        0x4bc    0xac  uart1.o [3]
+  .text              ro code        0x568   0x180  eeprom.o [3]
+  .text              ro code        0x6e8    0x4c  motor.o [2]
+  .text              ro code        0x734    0x24  buzzer.o [2]
+  .text              ro code        0x758    0x66  ABImemset.o [6]
+  .text              ro code        0x7be    0x2a  copy_init3.o [6]
+  .text              ro code        0x7e8    0x28  data_init.o [6]
+  .text              ro code        0x810    0x22  fpinit_M.o [5]
+  .iar.init_table    const          0x834    0x14  - Linker created -
+  .text              ro code        0x848     0x2  vectortrap_M.o [6]
+  .text              ro code        0x84c    0x1e  cmain.o [6]
+  .text              ro code        0x86a     0x4  exit.o [4]
+  .text              ro code        0x870     0xa  cexit.o [6]
+  .text              ro code        0x87c     0xc  XXexit.o [6]
+  .text              ro code        0x888    0x1c  cstartup_M.o [6]
+  Initializer bytes  const          0x8a4     0x4  <for P2-1>
+  .rodata            const          0x8a8     0x0  copy_init3.o [6]
+                                  - 0x8a8   0x868
+
+"P2", part 1 of 2:                            0x4
+  P2-1                        0x2000'0000     0x2  <Init block>
+    .data            inited   0x2000'0000     0x1  main.o [1]
+    .bss             inited   0x2000'0001     0x1  systick.o [3]
+                            - 0x2000'0002     0x2
+
+"P2", part 2 of 2:                         0x1000
+  CSTACK                      0x2000'0008  0x1000  <Block>
+    CSTACK           uninit   0x2000'0008  0x1000  <Block tail>
+                            - 0x2000'1008  0x1000
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+        0x8a8     0x3'ffff  0x3'f758
+  0x2000'0004  0x2000'0007       0x4
+  0x2000'1008  0x2000'7fff    0x6ff8
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Copy (__iar_copy_init3)
+    1 source range, total size 0x4 (200% of destination):
+                0x8a4   0x4
+    1 destination range, total size 0x2:
+          0x2000'0000   0x2
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module            ro code  ro data  rw data
+    ------            -------  -------  -------
+command line/config:
+    -------------------------------------------
+    Total:
+
+C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\APP: [1]
+    main.o                416        1        1
+    -------------------------------------------
+    Total:                416        1        1
+
+C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\HAL: [2]
+    buzzer.o               36
+    motor.o                76
+    -------------------------------------------
+    Total:                112
+
+C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL: [3]
+    dio.o                 644
+    eeprom.o              384
+    systick.o              68        1        1
+    uart1.o               172
+    -------------------------------------------
+    Total:              1'268        1        1
+
+dl7M_tln.a: [4]
+    exit.o                  4
+    -------------------------------------------
+    Total:                  4
+
+m7M_tls.a: [5]
+    fpinit_M.o             34
+    -------------------------------------------
+    Total:                 34
+
+rt7M_tl.a: [6]
+    ABImemset.o           102
+    XXexit.o               12
+    cexit.o                10
+    cmain.o                30
+    copy_init3.o           42
+    cstartup_M.o           28
+    data_init.o            40
+    memset.o               20
+    vector_table_M.o       64
+    vectortrap_M.o          2
+    -------------------------------------------
+    Total:                350
+
+    Gaps                    6        2
+    Linker created                  22    4'096
+-----------------------------------------------
+    Grand Total:        2'190       26    4'098
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address   Size  Type      Object
+-----                       -------   ----  ----      ------
+.iar.init_table$$Base         0x834          --   Gb  - Linker created -
+.iar.init_table$$Limit        0x848          --   Gb  - Linker created -
+?main                         0x84d         Code  Gb  cmain.o [6]
+BusFault_Handler              0x849         Code  Wk  vectortrap_M.o [6]
+Buzzer_Init                   0x735   0x12  Code  Gb  buzzer.o [2]
+Buzzer_Off                    0x74d    0x2  Code  Gb  buzzer.o [2]
+Buzzer_On                     0x747    0x4  Code  Gb  buzzer.o [2]
+CSTACK$$Base            0x2000'0008          --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'1008          --   Gb  - Linker created -
+DIO_Init                       0x41  0x1de  Code  Gb  dio.o [3]
+DIO_WritePin                  0x21f   0x6e  Code  Gb  dio.o [3]
+DebugMon_Handler              0x849         Code  Wk  vectortrap_M.o [6]
+DelayMs                       0x499   0x1a  Code  Gb  systick.o [3]
+EEPROM_Init                   0x569   0x48  Code  Gb  eeprom.o [3]
+EEPROM_ReadBuffer             0x687   0x48  Code  Gb  eeprom.o [3]
+EEPROM_ReadWord               0x5eb   0x1c  Code  Gb  eeprom.o [3]
+EEPROM_WriteBuffer            0x607   0x80  Code  Gb  eeprom.o [3]
+EEPROM_WriteWord              0x5b1   0x32  Code  Gb  eeprom.o [3]
+HardFault_Handler             0x849         Code  Wk  vectortrap_M.o [6]
+MemManage_Handler             0x849         Code  Wk  vectortrap_M.o [6]
+Motor_Init                    0x6e9   0x18  Code  Gb  motor.o [2]
+Motor_Left                    0x707   0x14  Code  Gb  motor.o [2]
+Motor_Right                   0x701    0x6  Code  Gb  motor.o [2]
+Motor_Stop                    0x71b    0x2  Code  Gb  motor.o [2]
+NMI_Handler                   0x849         Code  Wk  vectortrap_M.o [6]
+PendSV_Handler                0x849         Code  Wk  vectortrap_M.o [6]
+Region$$Table$$Base           0x834          --   Gb  - Linker created -
+Region$$Table$$Limit          0x848          --   Gb  - Linker created -
+SVC_Handler                   0x849         Code  Wk  vectortrap_M.o [6]
+SysTick_Handler               0x849         Code  Wk  vectortrap_M.o [6]
+SysTick_Init                  0x479   0x20  Code  Gb  systick.o [3]
+UART1_dataAvailable           0x541   0x10  Code  Gb  uart1.o [3]
+UART1_init                    0x4bd   0x6a  Code  Gb  uart1.o [3]
+UART1_receiveByte             0x533    0xe  Code  Gb  uart1.o [3]
+UART1_sendByte                0x527    0xc  Code  Gb  uart1.o [3]
+UsageFault_Handler            0x849         Code  Wk  vectortrap_M.o [6]
+__aeabi_memset                0x759         Code  Gb  ABImemset.o [6]
+__cmain                       0x84d         Code  Gb  cmain.o [6]
+__exit                        0x87d         Code  Gb  XXexit.o [6]
+__iar_Memset                  0x759         Code  Gb  ABImemset.o [6]
+__iar_Memset_word             0x761         Code  Gb  ABImemset.o [6]
+__iar_copy_init3              0x7bf   0x2a  Code  Gb  copy_init3.o [6]
+__iar_data_init3              0x7e9   0x28  Code  Gb  data_init.o [6]
+__iar_init_vfp                0x811         Code  Gb  fpinit_M.o [5]
+__iar_program_start           0x889         Code  Gb  cstartup_M.o [6]
+__vector_table                  0x0         Data  Gb  vector_table_M.o [6]
+_call_main                    0x859         Code  Gb  cmain.o [6]
+_exit                         0x871         Code  Gb  cexit.o [6]
+auto_lock_time          0x2000'0000    0x1  Data  Lc  main.o [1]
+exit                          0x86b    0x4  Code  Gb  exit.o [4]
+interruptMode           0x2000'0001    0x1  Data  Lc  systick.o [3]
+main                          0x2c5  0x1a0  Code  Gb  main.o [1]
+memset                        0x465   0x14  Code  Gb  memset.o [6]
+
+
+[1] = C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\APP
+[2] = C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\HAL
+[3] = C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL
+[4] = dl7M_tln.a
+[5] = m7M_tls.a
+[6] = rt7M_tl.a
+
+  2'190 bytes of readonly  code memory
+     26 bytes of readonly  data memory
+  4'098 bytes of readwrite data memory
+
+Errors: none
+Warnings: none

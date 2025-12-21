@@ -1,0 +1,9 @@
+# ninja log v5
+17	291	7880335011218654	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Release/Obj/HAL/motor.o	4060b223b81d5fb5
+0	360	7880335011875135	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Release/Obj/APP/main.o	8ba6bdcd16e55934
+11	368	7880335011950401	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Release/Obj/HAL/buzzer.o	b4cf8296a7c779ce
+7	462	7880335012907552	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Release/Obj/MCAL/dio.o	6f3db6833a52b153
+27	489	7880335013147971	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Release/Obj/MCAL/eeprom.o	cba91900c79f6b8c
+33	496	7880335013177956	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Release/Obj/MCAL/systick.o	7f61b288f77e6371
+22	520	7880335013338495	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Release/Obj/MCAL/uart1.o	3e7ca799450c0f1c
+527	592	7880335014270124	C:/Users/sharq/Downloads/Door_Lock-main/Control_ECU/Release/Exe/Control_ECU.out	9eea18bb0bd10f1c

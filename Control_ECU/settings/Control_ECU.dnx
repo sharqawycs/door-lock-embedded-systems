@@ -17,7 +17,7 @@
     </Trace1>
     <LMIFTDIDriver>
         <LMIFTDIserialNo>0E237887</LMIFTDIserialNo>
-        <LMIFTDIfoundProbes />
+        <LMIFTDIfoundProbes>0E237875:0E237887:</LMIFTDIfoundProbes>
     </LMIFTDIDriver>
     <Exceptions>
         <StopOnUncaught>_ 0</StopOnUncaught>
@@ -39,6 +39,12 @@
         <Graph>0</Graph>
         <Symbiont>0</Symbiont>
     </DriverProfiling>
+    <CallStackLog>
+        <Enabled>0</Enabled>
+    </CallStackLog>
+    <CallStackStripe>
+        <ShowTiming>1</ShowTiming>
+    </CallStackStripe>
     <InterruptLog>
         <LogEnabled>0</LogEnabled>
         <GraphEnabled>0</GraphEnabled>
@@ -69,12 +75,6 @@
         <FreqHi>0</FreqHi>
         <MultiCoreRunAll>1</MultiCoreRunAll>
     </Simulator>
-    <CallStackLog>
-        <Enabled>0</Enabled>
-    </CallStackLog>
-    <CallStackStripe>
-        <ShowTiming>1</ShowTiming>
-    </CallStackStripe>
     <TermIOLog>
         <LoggingEnabled>_ 0</LoggingEnabled>
         <LogFile>_ ""</LogFile>
