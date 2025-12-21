@@ -72,8 +72,8 @@ int main(void)
     Motor_Init();
     Buzzer_Init();
 
-    /* Uncomment the line below to erase all EEPROM*/
-    EEPROM_MassErase();
+    /* erase EEPROM*/
+    // EEPROM_MassErase();
 
     /* -------- Load auto-lock timeout -------- */
     if (EEPROM_ReadWord(EEPROM_TIMEOUT_BLOCK,
@@ -171,9 +171,14 @@ int main(void)
         /* ===== BUZZER ===== */
         else if (cmd == CMD_BUZZER)
         {
-            Buzzer_On();
-            DelayMs(8000);
-            Buzzer_Off();
+            /* Beep beep beep pattern - 5 times */
+            for (uint8_t beep = 0; beep < 5; beep++)
+            {
+                Buzzer_On();
+                DelayMs(300);
+                Buzzer_Off();
+                DelayMs(200);
+            }
         }
     }
 }
