@@ -15,20 +15,42 @@
  * ===================================================== */
 static char show_main_menu(void)
 {
+    uint8_t page = 0;
+    uint16_t delay_counter = 0;
+    
+    /* Display first page */
     lcd_clear();
-    display_message("F1 Open Door", 0, 0);
-    display_message("F2 Change PW", 1, 0);
-    DelayMs(1200);
-
-    lcd_clear();
-    display_message("F3 Set Timeout", 0, 0);
-    display_message("F1 F2 F3 Select", 1, 0);
-
+    display_message("A: Open Door", 0, 0);
+    display_message("B: Change Pass", 1, 0);
+    
     while (1)
     {
+        /* Check for keypress */
         char k = Keypad_GetKey();
         if (k == 'A' || k == 'B' || k == 'C')
             return k;
+        
+        /* Switch pages every ~2 seconds */
+        delay_counter++;
+        if (delay_counter > 20)  /* Approx 2 seconds with small delays */
+        {
+            delay_counter = 0;
+            page = !page;
+            lcd_clear();
+            
+            if (page == 0)
+            {
+                display_message("A: Open Door", 0, 0);
+                display_message("B: Change Pass", 1, 0);
+            }
+            else
+            {
+                display_message("C: Set Timeout", 0, 0);
+                display_message("Press A, B or C", 1, 0);
+            }
+        }
+        
+        DelayMs(100);  /* Small delay for debouncing and page timing */
     }
 }
 
@@ -55,33 +77,40 @@ static void open_door(void)
         for (uint8_t i = 0; i < PASSWORD_LENGTH; i++)
             UART1_sendByte(pw[i]);
          lcd_clear();
-         display_message("Checking", 0, 0);
+         display_message("Verifying...", 0, 0);
          DelayMs(2000);
 
         if (UART1_receiveByte() == RESP_OK)
         {
             lcd_clear();
-            display_message("Door Opening", 0, 0);
+            display_message("Access Granted!", 0, 0);
+            display_message("Opening Door...", 1, 0);
             UART1_sendByte(CMD_OPEN_DOOR);
             led_green_flash(7);
             DelayMs(1000*(sec-5));
             lcd_clear();
+            display_message("Door Closed", 0, 0);
+            DelayMs(1000);
             return;
         }
 
         attempts++;
         lcd_clear();
-        display_message("Wrong Password", 0, 0);
+        display_message("Wrong Password!", 0, 0);
+        char buf[16];
+        snprintf(buf, sizeof(buf), "Attempts: %d/3", attempts);
+        display_message(buf, 1, 0);
         led_red_flash(1);
-        DelayMs(800);
+        DelayMs(1500);
     }
 
     UART1_sendByte(CMD_BUZZER);
     DelayMs(1000);
     lcd_clear();
-    display_message("LOCKED!", 0, 0);
+    display_message("SYSTEM LOCKED!", 0, 0);
+    display_message("Try Again Later", 1, 0);
     led_red_flash(5);
-    DelayMs(500);
+    DelayMs(3000);
 }
 
 /* =====================================================
@@ -90,49 +119,69 @@ static void open_door(void)
 static void change_password(void)
 {
     char old_pw[PASSWORD_LENGTH + 1];
+    uint8_t attempts = 0;
 
-    lcd_clear();
-    display_message("Old Password:", 0, 0);
-    clear_line(1);
-    get_password_input_line(old_pw);
-
-    UART1_sendByte(CMD_VERIFY_PW);
-    DelayMs(100);
-    for (uint8_t i = 0; i < PASSWORD_LENGTH; i++)
-        UART1_sendByte(old_pw[i]);
-    
-      DelayMs(200);
-    if (UART1_receiveByte() != RESP_OK)
+    while (attempts < 3)
     {
         lcd_clear();
-        display_message("Wrong Password", 0, 0);
-        led_red_flash(2);
+        display_message("Current Pass:", 0, 0);
+        clear_line(1);
+        get_password_input_line(old_pw);
+
+        UART1_sendByte(CMD_VERIFY_PW);
+        DelayMs(100);
+        for (uint8_t i = 0; i < PASSWORD_LENGTH; i++)
+            UART1_sendByte(old_pw[i]);
+        
+        DelayMs(200);
+        if (UART1_receiveByte() == RESP_OK)
+        {
+            /* Password correct, proceed to set new password */
+            char new_pw[PASSWORD_LENGTH + 1];
+            while (!setup_password(new_pw));
+
+            UART1_sendByte(CMD_SAVE_PW);
+            DelayMs(100);
+            for (uint8_t i = 0; i < PASSWORD_LENGTH; i++)
+                UART1_sendByte(new_pw[i]);
+            DelayMs(500);
+            if (UART1_receiveByte() == RESP_OK)
+            {
+                lcd_clear();
+                display_message("Password Saved!", 0, 0);
+                display_message("Successfully", 1, 0);
+                led_green_flash(2);
+            }
+            else
+            {
+                lcd_clear();
+                display_message("Save Failed!", 0, 0);
+                display_message("Try Again", 1, 0);
+                led_red_flash(3);
+            }
+
+            DelayMs(1500);
+            return;
+        }
+
+        attempts++;
+        lcd_clear();
+        display_message("Wrong Password!", 0, 0);
+        char buf[16];
+        snprintf(buf, sizeof(buf), "Attempts: %d/3", attempts);
+        display_message(buf, 1, 0);
+        led_red_flash(1);
         DelayMs(1500);
-        return;
     }
 
-    char new_pw[PASSWORD_LENGTH + 1];
-    while (!setup_password(new_pw));
-
-    UART1_sendByte(CMD_SAVE_PW);
-    DelayMs(100);
-    for (uint8_t i = 0; i < PASSWORD_LENGTH; i++)
-        UART1_sendByte(new_pw[i]);
-       DelayMs(500);
-    if (UART1_receiveByte() == RESP_OK)
-    {
-        lcd_clear();
-        display_message("Password Updated", 0, 0);
-        led_green_flash(2);
-    }
-    else
-    {
-        lcd_clear();
-        display_message("Save Failed", 0, 0);
-        led_red_flash(3);
-    }
-
-    DelayMs(1500);
+    /* 3 failed attempts */
+    UART1_sendByte(CMD_BUZZER);
+    DelayMs(1000);
+    lcd_clear();
+    display_message("Access Denied!", 0, 0);
+    display_message("Try Again Later", 1, 0);
+    led_red_flash(5);
+    DelayMs(3000);
 }
 
 /* =====================================================
@@ -140,47 +189,90 @@ static void change_password(void)
  * ===================================================== */
 static void set_timeout(void)
 {
-    lcd_clear();
-    display_message("Adjust Timeout", 0, 0);
-
-    while (1)
+    char pw[PASSWORD_LENGTH + 1];
+    uint8_t attempts = 0;
+    
+    /* Require password first - 3 attempts */
+    while (attempts < 3)
     {
-        uint16_t adc; 
-        uint8_t sec; 
-        adc= ADC_Read(); 
-        sec = ADC_ToSeconds(adc);
-        char buf[16];
+        lcd_clear();
+        display_message("Enter Password:", 0, 0);
+        clear_line(1);
+        get_password_input_line(pw);
 
-        lcd_set_cursor(1, 0);
-        snprintf(buf, sizeof(buf), "Time: %2us", sec);
-        lcd_print_str(buf);
-
-        char k = Keypad_GetKey();
-        if (k == 'D')
+        UART1_sendByte(CMD_VERIFY_PW);
+        DelayMs(100);
+        for (uint8_t i = 0; i < PASSWORD_LENGTH; i++)
+            UART1_sendByte(pw[i]);
+        
+        DelayMs(200);
+        if (UART1_receiveByte() == RESP_OK)
         {
-            UART1_sendByte(CMD_SET_TIMEOUT);
-            DelayMs(100);
-            UART1_sendByte(sec);
-            DelayMs(300);
-            if (UART1_receiveByte() == RESP_OK)
-            {
-                lcd_clear();
-                display_message("Saved!", 0, 0);
-                led_green_flash(1);
-            }
-            else
-            {
-                lcd_clear();
-                display_message("Save Failed", 0, 0);
-                led_red_flash(2);
-            }
+            /* Password correct, proceed to adjust timeout */
+            lcd_clear();
+            display_message("Adjust Time:", 0, 0);
 
-            DelayMs(1200);
-            return;
+            while (1)
+            {
+                uint16_t adc; 
+                uint8_t sec; 
+                adc= ADC_Read(); 
+                sec = ADC_ToSeconds(adc);
+                char buf[16];
+
+                lcd_set_cursor(1, 0);
+                snprintf(buf, sizeof(buf), "%2us  Press D", sec);
+                lcd_print_str(buf);
+
+                char k = Keypad_GetKey();
+                if (k == 'D')
+                {
+                    UART1_sendByte(CMD_SET_TIMEOUT);
+                    DelayMs(100);
+                    UART1_sendByte(sec);
+                    DelayMs(300);
+                    if (UART1_receiveByte() == RESP_OK)
+                    {
+                        lcd_clear();
+                        display_message("Time Saved!", 0, 0);
+                        snprintf(buf, sizeof(buf), "Timeout: %2us", sec);
+                        display_message(buf, 1, 0);
+                        led_green_flash(1);
+                    }
+                    else
+                    {
+                        lcd_clear();
+                        display_message("Save Failed!", 0, 0);
+                        display_message("Try Again", 1, 0);
+                        led_red_flash(2);
+                    }
+
+                    DelayMs(1500);
+                    return;
+                }
+
+                DelayMs(150);
+            }
         }
 
-        DelayMs(150);
+        attempts++;
+        lcd_clear();
+        display_message("Wrong Password!", 0, 0);
+        char buf[16];
+        snprintf(buf, sizeof(buf), "Attempts: %d/3", attempts);
+        display_message(buf, 1, 0);
+        led_red_flash(1);
+        DelayMs(1500);
     }
+    
+    /* 3 failed attempts */
+    UART1_sendByte(CMD_BUZZER);
+    DelayMs(1000);
+    lcd_clear();
+    display_message("Access Denied!", 0, 0);
+    display_message("Try Again Later", 1, 0);
+    led_red_flash(5);
+    DelayMs(3000);
 }
 
 /* =====================================================
@@ -200,10 +292,15 @@ int main(void)
     lcd_clear();
 
     /* -------- Check first use -------- */
+    lcd_clear();
+    display_message("Initializing...", 0, 0);
     UART1_sendByte(CMD_REQ_STATUS);
     DelayMs(500);
     if (UART1_receiveByte() == 'N')
     {
+        lcd_clear();
+        display_message("First Time Setup", 0, 0);
+        DelayMs(1000);
         char pw[PASSWORD_LENGTH + 1];
         while (!setup_password(pw));
 
@@ -214,13 +311,15 @@ int main(void)
         if (UART1_receiveByte() == RESP_OK)
         {
             lcd_clear();
-            display_message("Password Saved", 0, 0);
+            display_message("Setup Complete!", 0, 0);
+            display_message("Welcome!", 1, 0);
             led_green_flash(2);
         }
         else
         {
             lcd_clear();
-            display_message("Save Failed", 0, 0);
+            display_message("Setup Failed!", 0, 0);
+            display_message("Restart System", 1, 0);
             led_red_flash(3);
         }
 
@@ -230,13 +329,15 @@ int main(void)
     /* -------- Login -------- */
     else if(UART1_receiveByte() != 'Y')
     {
-      display_message("Control_ECU Not", 0, 0);
-      display_message("response", 1, 0);
+      lcd_clear();
+      display_message("Connection Error", 0, 0);
+      display_message("Check Ctrl ECU", 1, 0);
       while(1);
     }
     lcd_clear();
-    display_message("System Ready", 0, 0);
-    DelayMs(1200);
+    display_message("System Ready!", 0, 0);
+    display_message("Press Any Key", 1, 0);
+    DelayMs(1500);
 
     /* -------- Main Loop -------- */
     while (1)
