@@ -73,8 +73,7 @@ static void open_door(void)
         get_password_input_line(pw);
 
         UART1_sendByte(CMD_VERIFY_PW);
-        for (uint8_t i = 0; i < PASSWORD_LENGTH; i++)
-            UART1_sendByte(pw[i]);
+        UART1_sendString(pw);
          lcd_clear();
          display_message("Verifying...", 0, 0);
          DelayMs(2000);
@@ -135,8 +134,7 @@ static void change_password(void)
 
         UART1_sendByte(CMD_VERIFY_PW);
         DelayMs(100);
-        for (uint8_t i = 0; i < PASSWORD_LENGTH; i++)
-            UART1_sendByte(old_pw[i]);
+        UART1_sendString(old_pw);
         
         DelayMs(200);
         if (UART1_receiveByte() == RESP_OK)
@@ -147,8 +145,7 @@ static void change_password(void)
 
             UART1_sendByte(CMD_SAVE_PW);
             DelayMs(100);
-            for (uint8_t i = 0; i < PASSWORD_LENGTH; i++)
-                UART1_sendByte(new_pw[i]);
+            UART1_sendString(new_pw);
             DelayMs(500);
             if (UART1_receiveByte() == RESP_OK)
             {
@@ -207,8 +204,7 @@ static void set_timeout(void)
 
         UART1_sendByte(CMD_VERIFY_PW);
         DelayMs(100);
-        for (uint8_t i = 0; i < PASSWORD_LENGTH; i++)
-            UART1_sendByte(pw[i]);
+        UART1_sendString(pw);
         
         DelayMs(200);
         if (UART1_receiveByte() == RESP_OK)
@@ -312,8 +308,7 @@ int main(void)
         while (!setup_password(pw));
 
         UART1_sendByte(CMD_SAVE_PW);
-        for (uint8_t i = 0; i < PASSWORD_LENGTH; i++)
-            UART1_sendByte(pw[i]);
+        UART1_sendString(pw);
         DelayMs(500);
         if (UART1_receiveByte() == RESP_OK)
         {

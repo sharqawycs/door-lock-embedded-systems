@@ -102,8 +102,7 @@ int main(void)
         /* ===== SAVE PASSWORD ===== */
         else if (cmd == CMD_SAVE_PW)
         {
-            for (i = 0; i < MAX_PW_LEN; i++)
-                pw_buf[i] = UART1_receiveByte();
+            UART1_receiveString((char*)pw_buf, 8);
 
             pw_buf[5] = pw_buf[6] = pw_buf[7] = 0;
 
@@ -120,8 +119,7 @@ int main(void)
         /* ===== VERIFY PASSWORD ===== */
         else if (cmd == CMD_VERIFY_PW)
         {
-            for (i = 0; i < MAX_PW_LEN; i++)
-            pw_buf[i] = UART1_receiveByte();
+            UART1_receiveString((char*)pw_buf, 8);
 
             if (check_password(pw_buf))
             {
