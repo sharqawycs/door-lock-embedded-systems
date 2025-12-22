@@ -14,12 +14,12 @@ void UART_init(void)
     /* Disable UART1 during configuration */
     UART_CTL_R &= ~UART_CTL_UARTEN;
 
-    /* Configure baud rate: 9600 bps with 16MHz system clock
-     * BRD = SYSTEM_CLOCK_HZ / (16 * UART_BAUD_RATE) = 16000000 / (16 * 9600) = 104.166
-     * IBRD = 104, FBRD = int(0.166 * 64 + 0.5) = 11
+    /* Configure baud rate: 115200 bps with 16MHz system clock
+     * BRD = SYSTEM_CLOCK_HZ / (16 * UART_BAUD_RATE) = 16000000 / (16 * 115200) = 8.68
+     * IBRD = 8, FBRD = int(0.68 * 64 + 0.5) = 44
      */
-    UART_IBRD_R = UART_IBRD_9600;
-    UART_FBRD_R = UART_FBRD_9600;
+    UART_IBRD_R = UART_IBRD_115200;
+    UART_FBRD_R = UART_FBRD_115200;
 
     /* Configure line control: 8-bit data, no parity, 1 stop bit, FIFOs disabled */
     UART_LCRH_R = UART_LCRH_WLEN_8;

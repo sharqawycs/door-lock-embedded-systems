@@ -7,14 +7,14 @@
  * Note: Bit field defines like SYSCTL_RCGCUART_R1, SYSCTL_RCGCGPIO_R1, etc.
  * are already defined in tm4c123gh6pm.h
  */
-#define UART_BAUD_RATE          9600
+#define UART_BAUD_RATE          115200
 #define SYSTEM_CLOCK_HZ         16000000
 
-/* Calculated baud rate divisors for 16MHz clock, 9600 baud
- * BRD = SYSTEM_CLOCK_HZ / (16 * UART_BAUD_RATE) = 104.166
+/* Calculated baud rate divisors for 16MHz clock, 115200 baud
+ * BRD = SYSTEM_CLOCK_HZ / (16 * UART_BAUD_RATE) = 8.68
  */
-#define UART_IBRD_9600          104     /* Integer part */
-#define UART_FBRD_9600          11      /* Fractional part: int(0.166 * 64 + 0.5) */
+#define UART_IBRD_115200        8       /* Integer part */
+#define UART_FBRD_115200        44      /* Fractional part: int(0.68 * 64 + 0.5) */
 
 /* ===== Protocol Commands ===== */
 #define SYS_CHECK_PASSWORD_EXISTS   'P'
