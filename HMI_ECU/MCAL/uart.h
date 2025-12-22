@@ -17,15 +17,18 @@
 #define UART_FBRD_9600          11      /* Fractional part: int(0.166 * 64 + 0.5) */
 
 /* ===== Protocol Commands ===== */
-#define SYS_CHECK_PASSWORD_EXISTS   'Q'
+#define SYS_CHECK_PASSWORD_EXISTS   'P'
+#define SYS_PASSWORD_EXISTS         'E'
+#define SYS_NO_PASSWORD_EXISTS      'N'
 #define SYS_SAVE_PASSWORD           'S'
 #define SYS_VERIFY_PASSWORD         'V'
-#define SYS_OPEN_DOOR               'O'
-#define SYS_SET_AUTO_LOCK_TIME      'T'
-#define SYS_TRIGGER_ALARM           'B'
+#define SYS_OPEN_DOOR               'D'
+#define SYS_SET_AUTO_LOCK_TIME      'L'
+#define SYS_TRIGGER_ALARM           'A'
 
-#define SYS_RESP_SUCCESS                'K'
-#define SYS_RESP_FAILURE                'F'
+#define SYS_RESP_SUCCESS            'T'
+#define SYS_RESP_FAILURE            'F'
+
 
 void UART_init(void);
 

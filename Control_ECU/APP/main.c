@@ -94,8 +94,7 @@ int main(void)
         /* ===== REQUEST STATUS ===== */
         if (cmd == SYS_CHECK_PASSWORD_EXISTS)
         {
-            UART_sendByte(password_exists() ? 'Y' : 'N');
-            // UART_sendByte('N');
+            UART_sendByte(password_exists() ? SYS_PASSWORD_EXISTS : SYS_NO_PASSWORD_EXISTS);
         }
 
         /* ===== SAVE PASSWORD ===== */

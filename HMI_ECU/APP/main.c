@@ -325,7 +325,7 @@ int main(void)
     }
 
     /* -------- Login -------- */
-    else if(UART_receiveByte() != 'Y')
+    else if(UART_receiveByte() != SYS_PASSWORD_EXISTS)
     {
       lcd_clear();
       display_message("Connection Error", 0, 0);
