@@ -7,14 +7,14 @@
 118	451	7870180450000000	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/systick.xcl	fa8a9e78aa8b45f5
 124	468	7870180450000000	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/password.xcl	5b6d921c546dcd97
 130	485	7870180450000000	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/main.xcl	30251e6d06e53cb3
-317	503	7870180450000000	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/uart1.xcl	ad124f4225df32a2
+317	503	7870180450000000	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/uart.xcl	ad124f4225df32a2
 409	594	7870180458833091	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/keypad.pbi	8f1141b38908250e
 427	607	7870180458877823	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/i2c_lcd.pbi	ba82af7aef56fc9
 336	617	7870180458857845	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/adc.pbi	22f65546a7db6d1b
 446	682	7870180459313112	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/leds.pbi	41a956591482e722
 464	689	7870180459373129	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/systick.pbi	44bb1eb36dccf48e
 481	698	7870180459598602	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/password.pbi	ac4ac27b38f5137
-514	707	7870180459819160	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/uart1.pbi	11959a8fad6670c
+514	707	7870180459819160	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/uart.pbi	11959a8fad6670c
 602	715	7870180459856150	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/startup_ewarm.pbi	b1e9a80991f48dd4
 498	731	7870180460205553	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/main.pbi	b07cb1608b340a45
 626	812	7870180461039756	D:/Fall2025/Intro ES/project/Door_Lock/HMI_ECU/Release/BrowseInfo/HMI_ECU_part0.pbi	850c4385de64d234

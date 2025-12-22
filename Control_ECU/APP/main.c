@@ -1,4 +1,4 @@
-#include "../MCAL/uart1.h"
+#include "../MCAL/uart.h"
 #include "../MCAL/eeprom.h"
 #include "../HAL/motor.h"
 #include "../HAL/buzzer.h"
@@ -61,12 +61,11 @@ int main(void)
 {
     uint8_t cmd;
     uint8_t pw_buf[8] = {0};
-    uint8_t i;
     uint32_t tmp;
 
     /* -------- Init hardware -------- */
     Timer_Init();
-    UART1_init();
+    UART_init();
     EEPROM_Init();
     Motor_Init();
     Buzzer_Init();
@@ -87,22 +86,22 @@ int main(void)
     while (1)
     {
         /* Wait for command */
-        if (!UART1_dataAvailable())
+        if (!UART_dataAvailable())
             continue;
 
-        cmd = UART1_receiveByte();
+        cmd = UART_receiveByte();
 
         /* ===== REQUEST STATUS ===== */
-        if (cmd == CMD_REQ_STATUS)
+        if (cmd == SYS_CHECK_PASSWORD_EXISTS)
         {
-            UART1_sendByte(password_exists() ? 'Y' : 'N');
-            // UART1_sendByte('N');
+            UART_sendByte(password_exists() ? 'Y' : 'N');
+            // UART_sendByte('N');
         }
 
         /* ===== SAVE PASSWORD ===== */
-        else if (cmd == CMD_SAVE_PW)
+        else if (cmd == SYS_SAVE_PASSWORD)
         {
-            UART1_receiveString((char*)pw_buf, 8);
+            UART_receiveString((char*)pw_buf, 8);
 
             pw_buf[5] = pw_buf[6] = pw_buf[7] = 0;
 
@@ -113,26 +112,26 @@ int main(void)
 
             mark_password_saved();
            
-            UART1_sendByte(RESP_OK);
+            UART_sendByte(SYS_RESP_SUCCESS);
         }
 
         /* ===== VERIFY PASSWORD ===== */
-        else if (cmd == CMD_VERIFY_PW)
+        else if (cmd == SYS_VERIFY_PASSWORD)
         {
-            UART1_receiveString((char*)pw_buf, 8);
+            UART_receiveString((char*)pw_buf, 8);
 
             if (check_password(pw_buf))
             {
-                UART1_sendByte(RESP_OK);
+                UART_sendByte(SYS_RESP_SUCCESS);
             }
             else
             {
-                UART1_sendByte(RESP_FAIL);
+                UART_sendByte(SYS_RESP_FAILURE);
             }
         }
 
         /* ===== OPEN DOOR ===== */
-        else if (cmd == CMD_OPEN_DOOR)
+        else if (cmd == SYS_OPEN_DOOR)
         {
             Motor_Right();
             DelayMs(2000);
@@ -146,9 +145,9 @@ int main(void)
         }
 
         /* ===== SET AUTO-LOCK TIME ===== */
-        else if (cmd == CMD_SET_TIMEOUT)
+        else if (cmd == SYS_SET_AUTO_LOCK_TIME)
         {
-            auto_lock_time = UART1_receiveByte();
+            auto_lock_time = UART_receiveByte();
 
             if (auto_lock_time < 5) auto_lock_time = 5;
             else if (auto_lock_time > 30) auto_lock_time = 30;
@@ -157,11 +156,11 @@ int main(void)
                              EEPROM_TIMEOUT_OFFSET,
                              auto_lock_time);
 
-            UART1_sendByte(RESP_OK);
+            UART_sendByte(SYS_RESP_SUCCESS);
         }
 
         /* ===== BUZZER ===== */
-        else if (cmd == CMD_BUZZER)
+        else if (cmd == SYS_TRIGGER_ALARM)
         {
             /* Beep beep beep pattern - 5 times */
             for (uint8_t beep = 0; beep < 16; beep++)

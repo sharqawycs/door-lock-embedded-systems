@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include "tm4c123gh6pm.h"
-#include "Control_ECU/uart1.h"
+#include "Control_ECU/uart.h"
 #include "Control_ECU/motor.h"
 #include "Control_ECU/buzzer.h"
 #include "systick.h"
@@ -12,8 +12,8 @@ volatile uint8_t buzzer_req   = 0;
 int main(void)
 {
     SysTick_Init(16000, SYSTICK_NOINT); // 1 ms
-    UART1_Init();
-    UART1_EnableRxInterrupt();
+    UART_Init();
+    UART_EnableRxInterrupt();
 
     Motor_Init();
     Buzzer_Init();
@@ -44,13 +44,13 @@ int main(void)
     }
 }
 
-void UART1_Handler(void)
+void UART_Handler(void)
 {
-    if (UART1_MIS_R & UART_MIS_RXMIS)
+    if (UART_MIS_R & UART_MIS_RXMIS)
     {
-        while (!(UART1_FR_R & UART_FR_RXFE))
+        while (!(UART_FR_R & UART_FR_RXFE))
         {
-            char c = UART1_DR_R & 0xFF;
+            char c = UART_DR_R & 0xFF;
 
             if (c == '\r' || c == '\n')
                 continue;
@@ -60,6 +60,6 @@ void UART1_Handler(void)
             else if (c == 'B')
                 buzzer_req = 1;
         }
-        UART1_ICR_R = UART_ICR_RXIC;
+        UART_ICR_R = UART_ICR_RXIC;
     }
 }

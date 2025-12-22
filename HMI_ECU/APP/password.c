@@ -3,7 +3,7 @@
 #include "../HAL/keypad.h"
 #include "../HAL/lcd.h"
 #include "../HAL/leds.h"
-#include "../MCAL/uart1.h"
+#include "../MCAL/uart.h"
 #include "../MCAL/timer.h"
 #include <string.h>
 
@@ -93,13 +93,13 @@ uint8_t verify_password(void)
     get_password_input_line(entered_password);
 
     /* Send password to Control ECU */
-    UART1_sendByte(CMD_VERIFY_PW);
-    UART1_sendString(entered_password);
+    UART_sendByte(SYS_VERIFY_PASSWORD);
+    UART_sendString(entered_password);
 
     DelayMs(200);   // wait response
-    char resp = UART1_receiveByte();
+    char resp = UART_receiveByte();
 
-    if (resp == RESP_OK)
+    if (resp == SYS_RESP_SUCCESS)
     {
         lcd_clear();
         display_message("Password OK!", 0, 0);
@@ -107,24 +107,6 @@ uint8_t verify_password(void)
         DelayMs(1000);
         return 1;
     }
-    else
-    {  
-      DelayMs(1000);
-      resp = UART1_receiveByte();
-      if (resp == 'H')
-      {
-        lcd_clear();
-        display_message("You are 7aramyyyyy", 0, 0);
-        led_red_flash(7);
-        DelayMs(7000);
-      }
-      else{
-        lcd_clear();
-        display_message("Wrong Password", 0, 0);
-        led_red_flash(2);
-        DelayMs(1000);
-       
-      }
-       return 0;
-    }
+    
+    return 0;
 }

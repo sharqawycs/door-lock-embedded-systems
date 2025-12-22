@@ -1,7 +1,6 @@
 C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\APP\main.pbi: \
   C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\APP\main.c \
-  C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\APP/../CORE/tm4c123gh6pm.h \
-  C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\APP/../MCAL/uart1.h \
+  C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\APP/../MCAL/uart.h \
   C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\stdint.h \
   C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\ycheck.h \
   C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\yvals.h \

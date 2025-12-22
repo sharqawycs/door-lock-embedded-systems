@@ -26,7 +26,7 @@
 #        ES\project\Door_Lock\Test\Debug\Obj\HMI_ECU\password.o"
 #        "D:\Fall2025\Intro ES\project\Door_Lock\Test\Debug\Obj\systick.o"
 #        "D:\Fall2025\Intro
-#        ES\project\Door_Lock\Test\Debug\Obj\Control_ECU\uart1.o"
+#        ES\project\Door_Lock\Test\Debug\Obj\Control_ECU\uart.o"
 #        --no_out_extension -o "D:\Fall2025\Intro
 #        ES\project\Door_Lock\Test\Debug\Exe\Test.out" --map "D:\Fall2025\Intro
 #        ES\project\Door_Lock\Test\Debug\List\Test.map" --config "C:\Program

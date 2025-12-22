@@ -2142,10 +2142,10 @@
             <name>$PROJ_DIR$\MCAL\timer.h</name>
         </file>
         <file>
-            <name>$PROJ_DIR$\MCAL\uart1.c</name>
+            <name>$PROJ_DIR$\MCAL\uart.c</name>
         </file>
         <file>
-            <name>$PROJ_DIR$\MCAL\uart1.h</name>
+            <name>$PROJ_DIR$\MCAL\uart.h</name>
         </file>
     </group>
 </project>

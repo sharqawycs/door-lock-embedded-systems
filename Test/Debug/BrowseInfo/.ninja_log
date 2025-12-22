@@ -26,8 +26,8 @@
 323	533	7875021710377153	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/password.pbi	7ef6f879bf2055a5
 279	415	7875021709200081	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/buzzer.pbi	4a2f60cf633a11dc
 2	108	7874303544125056	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Keypad&Lcd&Poten..Test.pbi	7f144fbb2e64c35e
-263	441	7875021700000000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/uart1.xcl	9a3999ecd0126d4d
-3	116	7875163963075371	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/uart1.pbi	791bd6faac7a3d54
+263	441	7875021700000000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/uart.xcl	9a3999ecd0126d4d
+3	116	7875163963075371	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/uart.pbi	791bd6faac7a3d54
 234	389	7875021708789658	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/eeprom.pbi	d5940bc35ae6f2fd
 120	197	7875163963915818	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Test_part3.pbi	918712a12e3ef876
 46	283	7875021700000000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/motor.xcl	2d6ba02967c784a2
@@ -49,7 +49,7 @@
 11	286	7877118140000000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Control_ECU/eeprom.xcl	bc0fdeae786b983f
 3	306	7877118140000000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Control_ECU/buzzer.xcl	f60726fe64102ebf
 45	326	7877118140000000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Control_ECU/motor.xcl	c4c82fd4dc26bf95
-32	348	7877118140000000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Control_ECU/uart1.xcl	3152ac8a625a8daf
+32	348	7877118140000000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Control_ECU/uart.xcl	3152ac8a625a8daf
 39	367	7877118140000000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/HMI_ECU/i2c_lcd.xcl	d0b96bc6d7073ab8
 53	388	7877118140000000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/HMI_ECU/leds.xcl	e60172a7be2b92b6
 17	410	7877118140000000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/HMI_ECU/adc.xcl	23cf88a46d792465
@@ -57,7 +57,7 @@
 320	507	7877118148445194	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Control_ECU/buzzer.pbi	cb359fddce8e1bcf
 295	521	7877118140000000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/HMI_ECU/password.xcl	345629ef9e86da42
 342	544	7877118148789791	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Control_ECU/eeprom.pbi	fa6f2d9736f9a8d
-361	559	7877118149031907	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Control_ECU/uart1.pbi	bc1c7f624339ac4
+361	559	7877118149031907	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Control_ECU/uart.pbi	bc1c7f624339ac4
 382	569	7877118149068051	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Control_ECU/motor.pbi	4c170d4bea76b45a
 404	639	7877118149798316	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/HMI_ECU/leds.pbi	ce2b2676efa82a43
 426	673	7877118150113524	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/HMI_ECU/adc.pbi	68c5ef0978ad50b
@@ -97,7 +97,7 @@
 2	202	7877121700620756	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/HMI_ECU/leds.pbi	ce2b2676efa82a43
 19	212	7877121700690439	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/HMI_ECU/i2c_lcd.pbi	e6b19fc1706f42be
 31	217	7877121700823150	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/HMI_ECU/adc.pbi	68c5ef0978ad50b
-37	221	7877121700906044	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Control_ECU/uart1.pbi	bc1c7f624339ac4
+37	221	7877121700906044	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Control_ECU/uart.pbi	bc1c7f624339ac4
 207	276	7877121701566035	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Test_part2.pbi	9466a5a13bcf183
 196	283	7877121701638303	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Test_part0.pbi	a3cf89fddb99d9ed
 225	309	7877121701909053	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/BrowseInfo/Test_part1.pbi	3c0128fae071ccd7

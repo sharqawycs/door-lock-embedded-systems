@@ -2,7 +2,7 @@
 #include "../HAL/keypad.h"
 #include "../HAL/lcd.h"
 #include "password.h"
-#include "../MCAL/uart1.h"
+#include "../MCAL/uart.h"
 #include "../HAL/leds.h"
 #include "../MCAL/timer.h"
 #include "../MCAL/adc.h"
@@ -72,17 +72,17 @@ static void open_door(void)
         clear_line(1);
         get_password_input_line(pw);
 
-        UART1_sendByte(CMD_VERIFY_PW);
-        UART1_sendString(pw);
+        UART_sendByte(SYS_VERIFY_PASSWORD);
+        UART_sendString(pw);
          lcd_clear();
          display_message("Verifying...", 0, 0);
          DelayMs(2000);
 
-        if (UART1_receiveByte() == RESP_OK)
+        if (UART_receiveByte() == SYS_RESP_SUCCESS)
         {
             lcd_clear();
             display_message("Access Granted!", 0, 0);
-            UART1_sendByte(CMD_OPEN_DOOR);
+            UART_sendByte(SYS_OPEN_DOOR);
             led_green_flash(2);
             
             /* Show door is open */
@@ -109,7 +109,7 @@ static void open_door(void)
         DelayMs(1500);
     }
 
-    UART1_sendByte(CMD_BUZZER);
+    UART_sendByte(SYS_TRIGGER_ALARM);
     lcd_clear();
     display_message("SYSTEM LOCKED!", 0, 0);
     display_message("Try Again Later", 1, 0);
@@ -132,22 +132,22 @@ static void change_password(void)
         clear_line(1);
         get_password_input_line(old_pw);
 
-        UART1_sendByte(CMD_VERIFY_PW);
+        UART_sendByte(SYS_VERIFY_PASSWORD);
         DelayMs(100);
-        UART1_sendString(old_pw);
+        UART_sendString(old_pw);
         
         DelayMs(200);
-        if (UART1_receiveByte() == RESP_OK)
+        if (UART_receiveByte() == SYS_RESP_SUCCESS)
         {
             /* Password correct, proceed to set new password */
             char new_pw[PASSWORD_LENGTH + 1];
             while (!setup_password(new_pw));
 
-            UART1_sendByte(CMD_SAVE_PW);
+            UART_sendByte(SYS_SAVE_PASSWORD);
             DelayMs(100);
-            UART1_sendString(new_pw);
+            UART_sendString(new_pw);
             DelayMs(500);
-            if (UART1_receiveByte() == RESP_OK)
+            if (UART_receiveByte() == SYS_RESP_SUCCESS)
             {
                 lcd_clear();
                 display_message("Password Saved!", 0, 0);
@@ -177,7 +177,7 @@ static void change_password(void)
     }
 
     /* 3 failed attempts */
-    UART1_sendByte(CMD_BUZZER);
+    UART_sendByte(SYS_TRIGGER_ALARM);
     DelayMs(1000);
     lcd_clear();
     display_message("Access Denied!", 0, 0);
@@ -202,12 +202,12 @@ static void set_timeout(void)
         clear_line(1);
         get_password_input_line(pw);
 
-        UART1_sendByte(CMD_VERIFY_PW);
+        UART_sendByte(SYS_VERIFY_PASSWORD);
         DelayMs(100);
-        UART1_sendString(pw);
+        UART_sendString(pw);
         
         DelayMs(200);
-        if (UART1_receiveByte() == RESP_OK)
+        if (UART_receiveByte() == SYS_RESP_SUCCESS)
         {
             /* Password correct, proceed to adjust timeout */
             lcd_clear();
@@ -228,11 +228,11 @@ static void set_timeout(void)
                 char k = Keypad_GetKey();
                 if (k == 'D')
                 {
-                    UART1_sendByte(CMD_SET_TIMEOUT);
+                    UART_sendByte(SYS_SET_AUTO_LOCK_TIME);
                     DelayMs(100);
-                    UART1_sendByte(sec);
+                    UART_sendByte(sec);
                     DelayMs(300);
-                    if (UART1_receiveByte() == RESP_OK)
+                    if (UART_receiveByte() == SYS_RESP_SUCCESS)
                     {
                         lcd_clear();
                         display_message("Time Saved!", 0, 0);
@@ -267,7 +267,7 @@ static void set_timeout(void)
     }
     
     /* 3 failed attempts */
-    UART1_sendByte(CMD_BUZZER);
+    UART_sendByte(SYS_TRIGGER_ALARM);
     DelayMs(1000);
     lcd_clear();
     display_message("Access Denied!", 0, 0);
@@ -284,7 +284,7 @@ int main(void)
     /* -------- Init hardware -------- */
     Timer_Init();
     Keypad_Init();
-    UART1_init();      // UART WITHOUT FIFO
+    UART_init();      // UART WITHOUT FIFO
     ADC_Init();
     init_leds();
 
@@ -297,9 +297,9 @@ int main(void)
     DelayMs(2000);
 
     /* -------- Check first use -------- */
-    UART1_sendByte(CMD_REQ_STATUS);
+    UART_sendByte(SYS_CHECK_PASSWORD_EXISTS);
     DelayMs(500);
-    if (UART1_receiveByte() == 'N')
+    if (UART_receiveByte() == 'N')
     {
         lcd_clear();
         display_message("First Time Setup", 0, 0);
@@ -307,10 +307,10 @@ int main(void)
         char pw[PASSWORD_LENGTH + 1];
         while (!setup_password(pw));
 
-        UART1_sendByte(CMD_SAVE_PW);
-        UART1_sendString(pw);
+        UART_sendByte(SYS_SAVE_PASSWORD);
+        UART_sendString(pw);
         DelayMs(500);
-        if (UART1_receiveByte() == RESP_OK)
+        if (UART_receiveByte() == SYS_RESP_SUCCESS)
         {
             led_green_flash(1);
             DelayMs(300);
@@ -325,7 +325,7 @@ int main(void)
     }
 
     /* -------- Login -------- */
-    else if(UART1_receiveByte() != 'Y')
+    else if(UART_receiveByte() != 'Y')
     {
       lcd_clear();
       display_message("Connection Error", 0, 0);

@@ -39,10 +39,10 @@ build D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU
   flags = "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Control_ECU\motor.c" -o "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\Obj\Control_ECU" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On --predef_macros "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\motor.tmp"
   rspfile_name = D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\motor.xcl.rsp
 
-build D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart1.xcl : COMPILER_XCL 
-  xclcommand = -source_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Control_ECU\uart1.c" -xcl_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart1.xcl" -macro_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart1.tmp" -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
-  flags = "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Control_ECU\uart1.c" -o "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\Obj\Control_ECU" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On --predef_macros "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart1.tmp"
-  rspfile_name = D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart1.xcl.rsp
+build D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart.xcl : COMPILER_XCL 
+  xclcommand = -source_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Control_ECU\uart.c" -xcl_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart.xcl" -macro_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart.tmp" -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Control_ECU\uart.c" -o "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\Obj\Control_ECU" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On --predef_macros "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart.tmp"
+  rspfile_name = D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart.xcl.rsp
 
 build D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\adc.xcl : COMPILER_XCL 
   xclcommand = -source_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\HMI_ECU\adc.c" -xcl_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\adc.xcl" -macro_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\adc.tmp" -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
@@ -91,9 +91,9 @@ build D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU
 D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Control_ECU\motor.c
   flags = "-out=D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\motor.pbi" -f "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\motor.xcl"
 
-build D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart1.pbi : INDEXER D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart1.xcl |  $
-D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Control_ECU\uart1.c
-  flags = "-out=D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart1.pbi" -f "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart1.xcl"
+build D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart.pbi : INDEXER D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart.xcl |  $
+D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Control_ECU\uart.c
+  flags = "-out=D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart.pbi" -f "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart.xcl"
 
 build D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\adc.pbi : INDEXER D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\adc.xcl |  $
 D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\HMI_ECU\adc.c
@@ -131,10 +131,10 @@ D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\eepro
 D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\motor.pbi
   flags = -M "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Test_part0.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\buzzer.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\eeprom.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\motor.pbi"
 
-build D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Test_part1.pbi : PDBLINK D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart1.pbi |  $
+build D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Test_part1.pbi : PDBLINK D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart.pbi |  $
 D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\adc.pbi $
 D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\i2c_lcd.pbi
-  flags = -M "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Test_part1.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart1.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\adc.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\i2c_lcd.pbi"
+  flags = -M "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Test_part1.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\uart.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\adc.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\i2c_lcd.pbi"
 
 build D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\Test_part2.pbi : PDBLINK D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\keypad.pbi |  $
 D$:\Fall2025\Intro$ ES\project\Door_Lock\Test\Debug\BrowseInfo\HMI_ECU\leds.pbi $

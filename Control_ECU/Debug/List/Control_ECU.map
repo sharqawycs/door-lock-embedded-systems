@@ -16,7 +16,7 @@
 #        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Debug\Obj\APP\main.o
 #        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Debug\Obj\HAL\motor.o
 #        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Debug\Obj\MCAL\systick.o
-#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Debug\Obj\MCAL\uart1.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Debug\Obj\MCAL\uart.o
 #        --no_out_extension -o
 #        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Debug\Exe\Control_ECU.out
 #        --map
@@ -72,7 +72,7 @@ initialize by copy { rw };
   .text              ro code        0x640   0x200  main.o [1]
   .text              ro code        0x840    0x14  memset.o [6]
   .text              ro code        0x854    0x60  systick.o [3]
-  .text              ro code        0x8b4    0xe8  uart1.o [3]
+  .text              ro code        0x8b4    0xe8  uart.o [3]
   .text              ro code        0x99c    0x74  motor.o [2]
   .text              ro code        0xa10    0x34  buzzer.o [2]
   .text              ro code        0xa44    0x66  ABImemset.o [6]
@@ -179,7 +179,7 @@ C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Debug\Obj\MCAL: [3]
     dio.o               1'004
     eeprom.o              532
     systick.o              96        1        1
-    uart1.o               232
+    uart.o               232
     -------------------------------------------
     Total:              1'864        1        1
 
@@ -256,10 +256,10 @@ Region$$Table$$Limit          0xb34          --   Gb  - Linker created -
 SVC_Handler                   0xb35         Code  Wk  vectortrap_M.o [6]
 SysTick_Handler               0xb35         Code  Wk  vectortrap_M.o [6]
 SysTick_Init                  0x855   0x2e  Code  Gb  systick.o [3]
-UART1_dataAvailable           0x953   0x12  Code  Gb  uart1.o [3]
-UART1_init                    0x8b5   0x7c  Code  Gb  uart1.o [3]
-UART1_receiveByte             0x943   0x10  Code  Gb  uart1.o [3]
-UART1_sendByte                0x931   0x12  Code  Gb  uart1.o [3]
+UART_dataAvailable           0x953   0x12  Code  Gb  uart.o [3]
+UART_init                    0x8b5   0x7c  Code  Gb  uart.o [3]
+UART_receiveByte             0x943   0x10  Code  Gb  uart.o [3]
+UART_sendByte                0x931   0x12  Code  Gb  uart.o [3]
 UsageFault_Handler            0xb35         Code  Wk  vectortrap_M.o [6]
 __aeabi_memset                0xa45         Code  Gb  ABImemset.o [6]
 __cmain                       0xb39         Code  Gb  cmain.o [6]

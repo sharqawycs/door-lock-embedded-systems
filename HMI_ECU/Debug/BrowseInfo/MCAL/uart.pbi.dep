@@ -1,11 +1,10 @@
-C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HAL\lcd_4bit.pbi: \
-  C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\HAL\lcd_4bit.c \
-  C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\HAL/lcd_4bit.h \
+C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\MCAL\uart.pbi: \
+  C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL\uart.c \
+  C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL/uart.h \
   C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\stdint.h \
   C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\ycheck.h \
   C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\yvals.h \
   C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Defaults.h \
   C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Config_Normal.h \
   C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Product.h \
-  C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\HAL/../MCAL/dio.h \
-  C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\HAL/../MCAL/timer.h
+  C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\MCAL/tm4c123gh6pm.h

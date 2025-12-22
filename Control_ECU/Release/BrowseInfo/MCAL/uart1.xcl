@@ -1,13 +1,13 @@
-"C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\uart1.c"
+"C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\uart.c"
 -std=c11
 -ferror-limit=0
 -fbracket-depth=512
 -funsigned-char
 -MD
 -MF
-C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart1.pbi.dep
+C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart.pbi.dep
 -o
-C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart1.pbi
+C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart.pbi
 -I
 C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL
 -I

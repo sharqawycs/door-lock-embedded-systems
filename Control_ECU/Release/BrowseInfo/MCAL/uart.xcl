@@ -1,33 +1,21 @@
-"C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\HAL\lcd_4bit.c"
+"C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL\uart.c"
 -std=c11
 -ferror-limit=0
 -fbracket-depth=512
 -funsigned-char
 -MD
 -MF
-C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HAL\lcd_4bit.pbi.dep
+C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart.pbi.dep
 -o
-C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HAL\lcd_4bit.pbi
+C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\BrowseInfo\MCAL\uart.pbi
 -I
-C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\HAL
--I
-C:\ti\TivaWare_C_Series-2.2.0.295\inc
--I
-C:\ti\TivaWare_C_Series-2.2.0.295\driverlib
--I
-C:\ti\TivaWare_C_Series-2.2.0.295
+C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\MCAL
 -I
 C:\Program Files\IAR Systems\Embedded Workbench 9.0\arm\inc\c\aarch32
 -I
 C:\Program Files\IAR Systems\Embedded Workbench 9.0\arm\inc
 -I
 C:\Program Files\IAR Systems\Embedded Workbench 9.0\arm\inc\c
--I
-C:\ti\TivaWare_C_Series-2.2.0.295\inc
--I
-C:\ti\TivaWare_C_Series-2.2.0.295\driverlib
--I
-C:\ti\TivaWare_C_Series-2.2.0.295
 -D__CHAR_BITS__=8
 -D__CHAR_MAX__=0xff
 -D__CHAR_MIN__=0
@@ -215,7 +203,6 @@ C:\ti\TivaWare_C_Series-2.2.0.295
 -D__DEF_STACK_MEM_INDEX__=0
 -D__PRAGMA_PACK_ON__=1
 -D__MULTIPLE_INHERITANCE__=1
--D__FOR_DEBUG__=
 -D__AAPCS_VFP__=1
 -D__ARM4TM__=4
 -D__ARM5TM__=5
@@ -327,7 +314,7 @@ C:\ti\TivaWare_C_Series-2.2.0.295
 -D__EDG_FLOAT80_ENABLING_POSSIBLE=0
 -D__EDG_FLOAT128_ENABLING_POSSIBLE=0
 -D__EDG_INT128_EXTENSIONS_ALLOWED=0
--DPART_TM4C123GH6PM=1
+-DNDEBUG=1
 -D_DLIB_CONFIG_FILE_HEADER_NAME="C:\Program Files\IAR Systems\Embedded Workbench 9.0\arm\inc\c\DLib_Config_Normal.h"
 -D_DLIB_CONFIG_FILE_STRING="C:\\Program Files\\IAR Systems\\Embedded Workbench 9.0\\arm\\inc\\c\\DLib_Config_Normal.h"
 -D__VERSION__="IAR ANSI C/C++ Compiler V9.10.1.308/W64 for ARM"

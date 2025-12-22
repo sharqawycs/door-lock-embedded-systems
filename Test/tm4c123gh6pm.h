@@ -51,7 +51,7 @@
 #define INT_GPIOD               19          // GPIO Port D
 #define INT_GPIOE               20          // GPIO Port E
 #define INT_UART0               21          // UART0
-#define INT_UART1               22          // UART1
+#define INT_UART               22          // uart
 #define INT_SSI0                23          // SSI0
 #define INT_I2C0                24          // I2C0
 #define INT_PWM0_FAULT          25          // PWM0 Fault
@@ -372,28 +372,28 @@
 
 //*****************************************************************************
 //
-// UART registers (UART1)
+// UART registers (uart)
 //
 //*****************************************************************************
-#define UART1_DR_R              (*((volatile unsigned long *)0x4000D000))
-#define UART1_RSR_R             (*((volatile unsigned long *)0x4000D004))
-#define UART1_ECR_R             (*((volatile unsigned long *)0x4000D004))
-#define UART1_FR_R              (*((volatile unsigned long *)0x4000D018))
-#define UART1_ILPR_R            (*((volatile unsigned long *)0x4000D020))
-#define UART1_IBRD_R            (*((volatile unsigned long *)0x4000D024))
-#define UART1_FBRD_R            (*((volatile unsigned long *)0x4000D028))
-#define UART1_LCRH_R            (*((volatile unsigned long *)0x4000D02C))
-#define UART1_CTL_R             (*((volatile unsigned long *)0x4000D030))
-#define UART1_IFLS_R            (*((volatile unsigned long *)0x4000D034))
-#define UART1_IM_R              (*((volatile unsigned long *)0x4000D038))
-#define UART1_RIS_R             (*((volatile unsigned long *)0x4000D03C))
-#define UART1_MIS_R             (*((volatile unsigned long *)0x4000D040))
-#define UART1_ICR_R             (*((volatile unsigned long *)0x4000D044))
-#define UART1_DMACTL_R          (*((volatile unsigned long *)0x4000D048))
-#define UART1_9BITADDR_R        (*((volatile unsigned long *)0x4000D0A4))
-#define UART1_9BITAMASK_R       (*((volatile unsigned long *)0x4000D0A8))
-#define UART1_PP_R              (*((volatile unsigned long *)0x4000DFC0))
-#define UART1_CC_R              (*((volatile unsigned long *)0x4000DFC8))
+#define UART_DR_R              (*((volatile unsigned long *)0x4000D000))
+#define UART_RSR_R             (*((volatile unsigned long *)0x4000D004))
+#define UART_ECR_R             (*((volatile unsigned long *)0x4000D004))
+#define UART_FR_R              (*((volatile unsigned long *)0x4000D018))
+#define UART_ILPR_R            (*((volatile unsigned long *)0x4000D020))
+#define UART_IBRD_R            (*((volatile unsigned long *)0x4000D024))
+#define UART_FBRD_R            (*((volatile unsigned long *)0x4000D028))
+#define UART_LCRH_R            (*((volatile unsigned long *)0x4000D02C))
+#define UART_CTL_R             (*((volatile unsigned long *)0x4000D030))
+#define UART_IFLS_R            (*((volatile unsigned long *)0x4000D034))
+#define UART_IM_R              (*((volatile unsigned long *)0x4000D038))
+#define UART_RIS_R             (*((volatile unsigned long *)0x4000D03C))
+#define UART_MIS_R             (*((volatile unsigned long *)0x4000D040))
+#define UART_ICR_R             (*((volatile unsigned long *)0x4000D044))
+#define UART_DMACTL_R          (*((volatile unsigned long *)0x4000D048))
+#define UART_9BITADDR_R        (*((volatile unsigned long *)0x4000D0A4))
+#define UART_9BITAMASK_R       (*((volatile unsigned long *)0x4000D0A8))
+#define UART_PP_R              (*((volatile unsigned long *)0x4000DFC0))
+#define UART_CC_R              (*((volatile unsigned long *)0x4000DFC8))
 
 //*****************************************************************************
 //
@@ -9457,7 +9457,7 @@
 #define SYSCTL_DC2_SSI1         0x00000020  // SSI Module 1 Present
 #define SYSCTL_DC2_SSI0         0x00000010  // SSI Module 0 Present
 #define SYSCTL_DC2_UART2        0x00000004  // UART Module 2 Present
-#define SYSCTL_DC2_UART1        0x00000002  // UART Module 1 Present
+#define SYSCTL_DC2_UART        0x00000002  // UART Module 1 Present
 #define SYSCTL_DC2_UART0        0x00000001  // UART Module 0 Present
 
 //*****************************************************************************
@@ -9563,8 +9563,8 @@
 #define SYSCTL_DC7_DMACH26      0x04000000  // CAN1_RX / ADC1_SS2
 #define SYSCTL_DC7_DMACH25      0x02000000  // SSI1_TX / ADC1_SS1
 #define SYSCTL_DC7_DMACH24      0x01000000  // SSI1_RX / ADC1_SS0
-#define SYSCTL_DC7_DMACH23      0x00800000  // UART1_TX / CAN2_TX
-#define SYSCTL_DC7_DMACH22      0x00400000  // UART1_RX / CAN2_RX
+#define SYSCTL_DC7_DMACH23      0x00800000  // UART_TX / CAN2_TX
+#define SYSCTL_DC7_DMACH22      0x00400000  // UART_RX / CAN2_RX
 #define SYSCTL_DC7_DMACH21      0x00200000  // Timer1B / EPI0_WFIFO
 #define SYSCTL_DC7_DMACH20      0x00100000  // Timer1A / EPI0_NBRFIFO
 #define SYSCTL_DC7_DMACH19      0x00080000  // Timer0B / Timer1B
@@ -9577,8 +9577,8 @@
 #define SYSCTL_DC7_DMACH12      0x00001000  // CAN0_RX / UART2_RX
 #define SYSCTL_DC7_DMACH11      0x00000800  // SSI0_TX / SSI1_TX
 #define SYSCTL_DC7_DMACH10      0x00000400  // SSI0_RX / SSI1_RX
-#define SYSCTL_DC7_DMACH9       0x00000200  // UART0_TX / UART1_TX
-#define SYSCTL_DC7_DMACH8       0x00000100  // UART0_RX / UART1_RX
+#define SYSCTL_DC7_DMACH9       0x00000200  // UART0_TX / UART_TX
+#define SYSCTL_DC7_DMACH8       0x00000100  // UART0_RX / UART_RX
 #define SYSCTL_DC7_DMACH7       0x00000080  // ETH_TX / Timer2B
 #define SYSCTL_DC7_DMACH6       0x00000040  // ETH_RX / Timer2A
 #define SYSCTL_DC7_DMACH5       0x00000020  // USB_EP3_TX / Timer2B
@@ -9666,7 +9666,7 @@
 #define SYSCTL_SRCR1_SSI1       0x00000020  // SSI1 Reset Control
 #define SYSCTL_SRCR1_SSI0       0x00000010  // SSI0 Reset Control
 #define SYSCTL_SRCR1_UART2      0x00000004  // UART2 Reset Control
-#define SYSCTL_SRCR1_UART1      0x00000002  // UART1 Reset Control
+#define SYSCTL_SRCR1_UART      0x00000002  // uart Reset Control
 #define SYSCTL_SRCR1_UART0      0x00000001  // UART0 Reset Control
 
 //*****************************************************************************
@@ -9883,7 +9883,7 @@
 #define SYSCTL_RCGC1_SSI1       0x00000020  // SSI1 Clock Gating Control
 #define SYSCTL_RCGC1_SSI0       0x00000010  // SSI0 Clock Gating Control
 #define SYSCTL_RCGC1_UART2      0x00000004  // UART2 Clock Gating Control
-#define SYSCTL_RCGC1_UART1      0x00000002  // UART1 Clock Gating Control
+#define SYSCTL_RCGC1_UART      0x00000002  // uart Clock Gating Control
 #define SYSCTL_RCGC1_UART0      0x00000001  // UART0 Clock Gating Control
 
 //*****************************************************************************
@@ -9932,7 +9932,7 @@
 #define SYSCTL_SCGC1_SSI1       0x00000020  // SSI1 Clock Gating Control
 #define SYSCTL_SCGC1_SSI0       0x00000010  // SSI0 Clock Gating Control
 #define SYSCTL_SCGC1_UART2      0x00000004  // UART2 Clock Gating Control
-#define SYSCTL_SCGC1_UART1      0x00000002  // UART1 Clock Gating Control
+#define SYSCTL_SCGC1_UART      0x00000002  // uart Clock Gating Control
 #define SYSCTL_SCGC1_UART0      0x00000001  // UART0 Clock Gating Control
 
 //*****************************************************************************
@@ -9981,7 +9981,7 @@
 #define SYSCTL_DCGC1_SSI1       0x00000020  // SSI1 Clock Gating Control
 #define SYSCTL_DCGC1_SSI0       0x00000010  // SSI0 Clock Gating Control
 #define SYSCTL_DCGC1_UART2      0x00000004  // UART2 Clock Gating Control
-#define SYSCTL_DCGC1_UART1      0x00000002  // UART1 Clock Gating Control
+#define SYSCTL_DCGC1_UART      0x00000002  // uart Clock Gating Control
 #define SYSCTL_DCGC1_UART0      0x00000001  // UART0 Clock Gating Control
 
 //*****************************************************************************

@@ -64,10 +64,10 @@ build D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\systic
   flags = "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\systick.c" -D NDEBUG -o "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\Obj\\" --endian=little --cpu=Cortex-M3 -e --fpu=None --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -Oh --predef_macros "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\systick.tmp"
   rspfile_name = D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\systick.xcl.rsp
 
-build D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart1.xcl : COMPILER_XCL 
-  xclcommand = -source_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\uart1.c" -xcl_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart1.xcl" -macro_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart1.tmp" -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
-  flags = "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\uart1.c" -D NDEBUG -o "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\Obj\\" --endian=little --cpu=Cortex-M3 -e --fpu=None --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -Oh --predef_macros "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart1.tmp"
-  rspfile_name = D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart1.xcl.rsp
+build D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart.xcl : COMPILER_XCL 
+  xclcommand = -source_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\uart.c" -xcl_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart.xcl" -macro_file "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart.tmp" -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\uart.c" -D NDEBUG -o "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\Obj\\" --endian=little --cpu=Cortex-M3 -e --fpu=None --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -Oh --predef_macros "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart.tmp"
+  rspfile_name = D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart.xcl.rsp
 
 build D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\adc.pbi : INDEXER D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\adc.xcl |  $
 D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\adc.c
@@ -101,9 +101,9 @@ build D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\systic
 D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\systick.c
   flags = "-out=D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\systick.pbi" -f "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\systick.xcl"
 
-build D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart1.pbi : INDEXER D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart1.xcl |  $
-D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\uart1.c
-  flags = "-out=D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart1.pbi" -f "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart1.xcl"
+build D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart.pbi : INDEXER D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart.xcl |  $
+D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\uart.c
+  flags = "-out=D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart.pbi" -f "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart.xcl"
 
 build D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\HMI_ECU.pbw : MAKEBROWSE D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\HMI_ECU.pbd
   flags = "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\HMI_ECU.pbd" -output "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\HMI_ECU.pbw"
@@ -120,8 +120,8 @@ D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\password.pbi
 
 build D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\HMI_ECU_part2.pbi : PDBLINK D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\startup_ewarm.pbi |  $
 D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\systick.pbi $
-D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart1.pbi
-  flags = -M "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\HMI_ECU_part2.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\startup_ewarm.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\systick.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart1.pbi"
+D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart.pbi
+  flags = -M "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\HMI_ECU_part2.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\startup_ewarm.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\systick.pbi" "D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\uart.pbi"
 
 build D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\HMI_ECU.pbd : PDBLINK D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\HMI_ECU_part0.pbi |  $
 D$:\Fall2025\Intro$ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\HMI_ECU_part1.pbi $

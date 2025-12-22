@@ -11,7 +11,7 @@ D:\Fall2025\Intro\ ES\project\Door_Lock\HMI_ECU\Release\BrowseInfo\main.pbi: \
   D:\Fall2025\Intro\ ES\project\Door_Lock\HMI_ECU/tm4c123gh6pm.h \
   D:\Fall2025\Intro\ ES\project\Door_Lock\HMI_ECU/leds.h \
   D:\Fall2025\Intro\ ES\project\Door_Lock\HMI_ECU/password.h \
-  D:\Fall2025\Intro\ ES\project\Door_Lock\HMI_ECU/uart1.h \
+  D:\Fall2025\Intro\ ES\project\Door_Lock\HMI_ECU/uart.h \
   D:\Fall2025\Intro\ ES\project\Door_Lock\HMI_ECU/systick.h \
   D:\Fall2025\Intro\ ES\project\Door_Lock\HMI_ECU/adc.h \
   C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\stdio.h \

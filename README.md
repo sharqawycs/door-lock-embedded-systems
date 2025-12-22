@@ -1,4 +1,5 @@
 # 🔐 Door Lock System – Dual ECU Embedded Project
+
 ## 📌 Project Overview
 
 This project implements a secure door lock system using two TM4C123GH6PM (Tiva-C) microcontrollers:
@@ -34,6 +35,7 @@ Resource usage analysis (ROM, RAM, Stack)
 Coding-standard compliance documentation
 
 ## 🧱 Software Layering Model
+
 ### 1️⃣ MCAL (Microcontroller Abstraction Layer)
 
 Direct register access
@@ -42,7 +44,7 @@ Hardware-specific drivers
 
 Examples:
 
-uart1.c
+uart.c
 
 systick.c
 
@@ -75,6 +77,7 @@ Door operation
 Lockout handling
 
 ## 🧪 Testing Strategy
+
 ### ✔ Unit Testing
 
 Individual drivers tested in isolation

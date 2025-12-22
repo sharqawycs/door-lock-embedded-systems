@@ -1,13 +1,13 @@
-"C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\HAL\adc.c"
+"C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\HAL\lcd.c"
 -std=c11
 -ferror-limit=0
 -fbracket-depth=512
 -funsigned-char
 -MD
 -MF
-C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HAL\adc.pbi.dep
+C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HAL\lcd.pbi.dep
 -o
-C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HAL\adc.pbi
+C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\Debug\BrowseInfo\HAL\lcd.pbi
 -I
 C:\Users\sharq\Downloads\Door_Lock-main\HMI_ECU\HAL
 -I

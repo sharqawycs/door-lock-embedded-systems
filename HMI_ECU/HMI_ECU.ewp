@@ -2092,33 +2092,15 @@
         <file>
             <name>$PROJ_DIR$\APP\main.c</name>
         </file>
-    </group>
-    <group>
-        <name>CORE</name>
         <file>
-            <name>$PROJ_DIR$\CORE\password.c</name>
+            <name>$PROJ_DIR$\APP\password.c</name>
         </file>
         <file>
-            <name>$PROJ_DIR$\CORE\password.h</name>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\CORE\tm4c123gh6pm.h</name>
+            <name>$PROJ_DIR$\APP\password.h</name>
         </file>
     </group>
     <group>
         <name>HAL</name>
-        <file>
-            <name>$PROJ_DIR$\HAL\adc.c</name>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\HAL\adc.h</name>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\HAL\i2c_lcd.c</name>
-        </file>
-        <file>
-            <name>$PROJ_DIR$\HAL\i2c_lcd.h</name>
-        </file>
         <file>
             <name>$PROJ_DIR$\HAL\keypad.c</name>
         </file>
@@ -2126,10 +2108,10 @@
             <name>$PROJ_DIR$\HAL\keypad.h</name>
         </file>
         <file>
-            <name>$PROJ_DIR$\HAL\lcd_4bit.c</name>
+            <name>$PROJ_DIR$\HAL\lcd.c</name>
         </file>
         <file>
-            <name>$PROJ_DIR$\HAL\lcd_4bit.h</name>
+            <name>$PROJ_DIR$\HAL\lcd.h</name>
         </file>
         <file>
             <name>$PROJ_DIR$\HAL\leds.c</name>
@@ -2140,6 +2122,12 @@
     </group>
     <group>
         <name>MCAL</name>
+        <file>
+            <name>$PROJ_DIR$\MCAL\adc.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\MCAL\adc.h</name>
+        </file>
         <file>
             <name>$PROJ_DIR$\MCAL\dio.c</name>
         </file>
@@ -2153,10 +2141,13 @@
             <name>$PROJ_DIR$\MCAL\timer.h</name>
         </file>
         <file>
-            <name>$PROJ_DIR$\MCAL\uart1.c</name>
+            <name>$PROJ_DIR$\MCAL\tm4c123gh6pm.h</name>
         </file>
         <file>
-            <name>$PROJ_DIR$\MCAL\uart1.h</name>
+            <name>$PROJ_DIR$\MCAL\uart.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\MCAL\uart.h</name>
         </file>
     </group>
 </project>

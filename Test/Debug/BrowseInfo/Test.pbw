@@ -98,16 +98,16 @@
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@2603@macro@INT_UART1",
+    "ID": "c:tm4c123gh6pm.h@2603@macro@INT_UART",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "INT_UART1",
+    "display": "INT_UART",
     "location": {
       "column": "9",
       "line": "54",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "INT_UART1",
+    "name": "INT_UART",
     "origin": "user_include",
     "scope": null
   },
@@ -3612,268 +3612,268 @@
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@22959@macro@UART1_DR_R",
+    "ID": "c:tm4c123gh6pm.h@22959@macro@UART_DR_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_DR_R",
+    "display": "UART_DR_R",
     "location": {
       "column": "9",
       "line": "378",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_DR_R",
+    "name": "UART_DR_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23034@macro@UART1_RSR_R",
+    "ID": "c:tm4c123gh6pm.h@23034@macro@UART_RSR_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_RSR_R",
+    "display": "UART_RSR_R",
     "location": {
       "column": "9",
       "line": "379",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_RSR_R",
+    "name": "UART_RSR_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23109@macro@UART1_ECR_R",
+    "ID": "c:tm4c123gh6pm.h@23109@macro@UART_ECR_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_ECR_R",
+    "display": "UART_ECR_R",
     "location": {
       "column": "9",
       "line": "380",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_ECR_R",
+    "name": "UART_ECR_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23184@macro@UART1_FR_R",
+    "ID": "c:tm4c123gh6pm.h@23184@macro@UART_FR_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_FR_R",
+    "display": "UART_FR_R",
     "location": {
       "column": "9",
       "line": "381",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_FR_R",
+    "name": "UART_FR_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23259@macro@UART1_ILPR_R",
+    "ID": "c:tm4c123gh6pm.h@23259@macro@UART_ILPR_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_ILPR_R",
+    "display": "UART_ILPR_R",
     "location": {
       "column": "9",
       "line": "382",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_ILPR_R",
+    "name": "UART_ILPR_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23334@macro@UART1_IBRD_R",
+    "ID": "c:tm4c123gh6pm.h@23334@macro@UART_IBRD_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_IBRD_R",
+    "display": "UART_IBRD_R",
     "location": {
       "column": "9",
       "line": "383",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_IBRD_R",
+    "name": "UART_IBRD_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23409@macro@UART1_FBRD_R",
+    "ID": "c:tm4c123gh6pm.h@23409@macro@UART_FBRD_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_FBRD_R",
+    "display": "UART_FBRD_R",
     "location": {
       "column": "9",
       "line": "384",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_FBRD_R",
+    "name": "UART_FBRD_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23484@macro@UART1_LCRH_R",
+    "ID": "c:tm4c123gh6pm.h@23484@macro@UART_LCRH_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_LCRH_R",
+    "display": "UART_LCRH_R",
     "location": {
       "column": "9",
       "line": "385",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_LCRH_R",
+    "name": "UART_LCRH_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23559@macro@UART1_CTL_R",
+    "ID": "c:tm4c123gh6pm.h@23559@macro@UART_CTL_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_CTL_R",
+    "display": "UART_CTL_R",
     "location": {
       "column": "9",
       "line": "386",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_CTL_R",
+    "name": "UART_CTL_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23634@macro@UART1_IFLS_R",
+    "ID": "c:tm4c123gh6pm.h@23634@macro@UART_IFLS_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_IFLS_R",
+    "display": "UART_IFLS_R",
     "location": {
       "column": "9",
       "line": "387",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_IFLS_R",
+    "name": "UART_IFLS_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23709@macro@UART1_IM_R",
+    "ID": "c:tm4c123gh6pm.h@23709@macro@UART_IM_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_IM_R",
+    "display": "UART_IM_R",
     "location": {
       "column": "9",
       "line": "388",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_IM_R",
+    "name": "UART_IM_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23784@macro@UART1_RIS_R",
+    "ID": "c:tm4c123gh6pm.h@23784@macro@UART_RIS_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_RIS_R",
+    "display": "UART_RIS_R",
     "location": {
       "column": "9",
       "line": "389",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_RIS_R",
+    "name": "UART_RIS_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23859@macro@UART1_MIS_R",
+    "ID": "c:tm4c123gh6pm.h@23859@macro@UART_MIS_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_MIS_R",
+    "display": "UART_MIS_R",
     "location": {
       "column": "9",
       "line": "390",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_MIS_R",
+    "name": "UART_MIS_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@23934@macro@UART1_ICR_R",
+    "ID": "c:tm4c123gh6pm.h@23934@macro@UART_ICR_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_ICR_R",
+    "display": "UART_ICR_R",
     "location": {
       "column": "9",
       "line": "391",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_ICR_R",
+    "name": "UART_ICR_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@24009@macro@UART1_DMACTL_R",
+    "ID": "c:tm4c123gh6pm.h@24009@macro@UART_DMACTL_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_DMACTL_R",
+    "display": "UART_DMACTL_R",
     "location": {
       "column": "9",
       "line": "392",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_DMACTL_R",
+    "name": "UART_DMACTL_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@24084@macro@UART1_9BITADDR_R",
+    "ID": "c:tm4c123gh6pm.h@24084@macro@UART_9BITADDR_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_9BITADDR_R",
+    "display": "UART_9BITADDR_R",
     "location": {
       "column": "9",
       "line": "393",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_9BITADDR_R",
+    "name": "UART_9BITADDR_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@24159@macro@UART1_9BITAMASK_R",
+    "ID": "c:tm4c123gh6pm.h@24159@macro@UART_9BITAMASK_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_9BITAMASK_R",
+    "display": "UART_9BITAMASK_R",
     "location": {
       "column": "9",
       "line": "394",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_9BITAMASK_R",
+    "name": "UART_9BITAMASK_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@24234@macro@UART1_PP_R",
+    "ID": "c:tm4c123gh6pm.h@24234@macro@UART_PP_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_PP_R",
+    "display": "UART_PP_R",
     "location": {
       "column": "9",
       "line": "395",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_PP_R",
+    "name": "UART_PP_R",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@24309@macro@UART1_CC_R",
+    "ID": "c:tm4c123gh6pm.h@24309@macro@UART_CC_R",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_CC_R",
+    "display": "UART_CC_R",
     "location": {
       "column": "9",
       "line": "396",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "UART1_CC_R",
+    "name": "UART_CC_R",
     "origin": "user_include",
     "scope": null
   },
@@ -72618,16 +72618,16 @@
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@537819@macro@SYSCTL_DC2_UART1",
+    "ID": "c:tm4c123gh6pm.h@537819@macro@SYSCTL_DC2_UART",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "SYSCTL_DC2_UART1",
+    "display": "SYSCTL_DC2_UART",
     "location": {
       "column": "9",
       "line": "9460",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "SYSCTL_DC2_UART1",
+    "name": "SYSCTL_DC2_UART",
     "origin": "user_include",
     "scope": null
   },
@@ -74788,16 +74788,16 @@
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@550946@macro@SYSCTL_SRCR1_UART1",
+    "ID": "c:tm4c123gh6pm.h@550946@macro@SYSCTL_SRCR1_UART",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "SYSCTL_SRCR1_UART1",
+    "display": "SYSCTL_SRCR1_UART",
     "location": {
       "column": "9",
       "line": "9669",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "SYSCTL_SRCR1_UART1",
+    "name": "SYSCTL_SRCR1_UART",
     "origin": "user_include",
     "scope": null
   },
@@ -76580,16 +76580,16 @@
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@563679@macro@SYSCTL_RCGC1_UART1",
+    "ID": "c:tm4c123gh6pm.h@563679@macro@SYSCTL_RCGC1_UART",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "SYSCTL_RCGC1_UART1",
+    "display": "SYSCTL_RCGC1_UART",
     "location": {
       "column": "9",
       "line": "9886",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "SYSCTL_RCGC1_UART1",
+    "name": "SYSCTL_RCGC1_UART",
     "origin": "user_include",
     "scope": null
   },
@@ -77014,16 +77014,16 @@
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@566770@macro@SYSCTL_SCGC1_UART1",
+    "ID": "c:tm4c123gh6pm.h@566770@macro@SYSCTL_SCGC1_UART",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "SYSCTL_SCGC1_UART1",
+    "display": "SYSCTL_SCGC1_UART",
     "location": {
       "column": "9",
       "line": "9935",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "SYSCTL_SCGC1_UART1",
+    "name": "SYSCTL_SCGC1_UART",
     "origin": "user_include",
     "scope": null
   },
@@ -77448,16 +77448,16 @@
     "scope": null
   },
   {
-    "ID": "c:tm4c123gh6pm.h@569861@macro@SYSCTL_DCGC1_UART1",
+    "ID": "c:tm4c123gh6pm.h@569861@macro@SYSCTL_DCGC1_UART",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "SYSCTL_DCGC1_UART1",
+    "display": "SYSCTL_DCGC1_UART",
     "location": {
       "column": "9",
       "line": "9984",
       "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\tm4c123gh6pm.h"
     },
-    "name": "SYSCTL_DCGC1_UART1",
+    "name": "SYSCTL_DCGC1_UART",
     "origin": "user_include",
     "scope": null
   },
@@ -96577,100 +96577,100 @@
     "scope": null
   },
   {
-    "ID": "c:@F@UART1_Init",
+    "ID": "c:@F@UART_Init",
     "What": "Function",
     "defdec": "Def",
-    "display": "void UART1_Init(void)",
+    "display": "void UART_Init(void)",
     "location": {
       "column": "6",
       "line": "4",
-      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart1.c"
+      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart.c"
     },
-    "name": "UART1_Init",
+    "name": "UART_Init",
     "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:@F@UART1_EnableRxInterrupt",
+    "ID": "c:@F@UART_EnableRxInterrupt",
     "What": "Function",
     "defdec": "Def",
-    "display": "void UART1_EnableRxInterrupt(void)",
+    "display": "void UART_EnableRxInterrupt(void)",
     "location": {
       "column": "6",
       "line": "26",
-      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart1.c"
+      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart.c"
     },
-    "name": "UART1_EnableRxInterrupt",
+    "name": "UART_EnableRxInterrupt",
     "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:@F@UART1_ReadChar",
+    "ID": "c:@F@UART_ReadChar",
     "What": "Function",
     "defdec": "Def",
-    "display": "char UART1_ReadChar(void)",
+    "display": "char UART_ReadChar(void)",
     "location": {
       "column": "6",
       "line": "42",
-      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart1.c"
+      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart.c"
     },
-    "name": "UART1_ReadChar",
+    "name": "UART_ReadChar",
     "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:uart1.h@26@macro@UART1_H_",
+    "ID": "c:uart.h@26@macro@UART_H_",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART1_H_",
+    "display": "UART_H_",
     "location": {
       "column": "9",
       "line": "2",
-      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart1.h"
+      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart.h"
     },
-    "name": "UART1_H_",
+    "name": "UART_H_",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:@F@UART1_Init",
+    "ID": "c:@F@UART_Init",
     "What": "Function",
     "defdec": "Dec",
-    "display": "void UART1_Init(void)",
+    "display": "void UART_Init(void)",
     "location": {
       "column": "6",
       "line": "6",
-      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart1.h"
+      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart.h"
     },
-    "name": "UART1_Init",
+    "name": "UART_Init",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:@F@UART1_EnableRxInterrupt",
+    "ID": "c:@F@UART_EnableRxInterrupt",
     "What": "Function",
     "defdec": "Dec",
-    "display": "void UART1_EnableRxInterrupt(void)",
+    "display": "void UART_EnableRxInterrupt(void)",
     "location": {
       "column": "6",
       "line": "7",
-      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart1.h"
+      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart.h"
     },
-    "name": "UART1_EnableRxInterrupt",
+    "name": "UART_EnableRxInterrupt",
     "origin": "user_include",
     "scope": null
   },
   {
-    "ID": "c:@F@UART1_ReadChar",
+    "ID": "c:@F@UART_ReadChar",
     "What": "Function",
     "defdec": "Dec",
-    "display": "char UART1_ReadChar(void)",
+    "display": "char UART_ReadChar(void)",
     "location": {
       "column": "6",
       "line": "8",
-      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart1.h"
+      "path": "D:\\Fall2025\\Intro ES\\project\\Door_Lock\\Test\\Control_ECU\\uart.h"
     },
-    "name": "UART1_ReadChar",
+    "name": "UART_ReadChar",
     "origin": "user_include",
     "scope": null
   },

@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include "tm4c123gh6pm.h"
-#include "Control_ECU/uart1.h"
+#include "Control_ECU/uart.h"
 #include "Control_ECU/eeprom.h"
 
 #define PASSWORD_LENGTH 5
@@ -10,7 +10,7 @@ int main(void)
     char password[PASSWORD_LENGTH + 1];
     uint8_t autoLock;
 
-    UART1_Init();          // UART1 for printf
+    UART_Init();          // uart for printf
     EEPROM_Init();         // EEPROM init
 
     printf("\r\n=== EEPROM READ TEST ===\r\n");
