@@ -23,7 +23,7 @@ static void handle_save_password(void)
 {
     uint8_t pw_buf[8] = {0};
     UART_receiveString((char*)pw_buf, 8);
-    Storage_SavePassword(pw_buf);
+    Storage_SavePassword(pw_buf, 5);  /* Password length is 5 digits */
     UART_sendByte(SYS_RESP_SUCCESS);
 }
 

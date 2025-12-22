@@ -33,17 +33,33 @@ uint8_t Storage_PasswordExists(void)
     return (flag == PASSWORD_FLAG);
 }
 
-void Storage_SavePassword(uint8_t *pw)
+void Storage_SavePassword(const uint8_t *pw, uint8_t pw_len)
 {
     uint8_t pw_buf[8] = {0};
+    uint8_t copy_len;
+    uint8_t i;
     
-    /* Copy password and ensure null termination */
-    for (uint8_t i = 0; i < MAX_PW_LEN; i++)
+    /* Validate input pointer */
+    if (pw == NULL)
+    {
+        return;
+    }
+    
+    /* Limit copy length to buffer size and input length */
+    copy_len = (pw_len < MAX_PW_LEN) ? pw_len : MAX_PW_LEN;
+    
+    /* Copy password with bounds checking */
+    for (i = 0U; i < copy_len; i++)
+    {
         pw_buf[i] = pw[i];
+    }
     
-    pw_buf[5] = pw_buf[6] = pw_buf[7] = 0;
+    /* Ensure remaining bytes are zero */
+    pw_buf[5] = 0U;
+    pw_buf[6] = 0U;
+    pw_buf[7] = 0U;
     
-    EEPROM_WriteBuffer(EEPROM_PW_BLOCK, EEPROM_PW_OFFSET, pw_buf, 8);
+    EEPROM_WriteBuffer(EEPROM_PW_BLOCK, EEPROM_PW_OFFSET, pw_buf, 8U);
     EEPROM_WriteWord(EEPROM_FLAG_BLOCK, EEPROM_FLAG_OFFSET, PASSWORD_FLAG);
 }
 

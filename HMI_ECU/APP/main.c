@@ -51,7 +51,11 @@ int main(void)
             lcd_clear();
             display_message("Setup Failed!", 0, 0);
             led_red_flash(3);
-            while(1);
+            
+            for(;;)  /* System halt - setup failed */
+            {
+                /* Infinite loop - no recovery possible */
+            }
         }
     }
     else if (UART_receiveByte() != SYS_PASSWORD_EXISTS)
@@ -60,7 +64,7 @@ int main(void)
     }
 
     /* -------- Main Loop -------- */
-    while (1)
+    for(;;)  /* Main application loop */
     {
         char option = UI_ShowMainMenu();
 

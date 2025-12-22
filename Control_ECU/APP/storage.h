@@ -21,8 +21,9 @@ uint8_t Storage_PasswordExists(void);
 /**
  * @brief Saves password to EEPROM
  * @param pw Password buffer to save
+ * @param pw_len Length of password (must be <= 5)
  */
-void Storage_SavePassword(uint8_t *pw);
+void Storage_SavePassword(const uint8_t *pw, uint8_t pw_len);
 
 /**
  * @brief Verifies password against stored password

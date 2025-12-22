@@ -48,8 +48,15 @@ void UART_sendByte(uint8_t data)
  * ===================================================== */
 uint8_t UART_receiveByte(void)
 {
-    while (UART_FR_R & UART_FR_RXFE);   // RX FIFO empty
-    return (uint8_t)(UART_DR_R & 0xFF);
+    uint32_t data;
+    
+    while ((UART_FR_R & UART_FR_RXFE) != 0U)
+    {
+        /* Wait for data to be available */
+    }
+    
+    data = UART_DR_R;
+    return (uint8_t)(data & 0xFFU);
 }
 
 /* =====================================================
