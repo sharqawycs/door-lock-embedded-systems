@@ -3,7 +3,7 @@
 #include "Control_ECU/uart.h"
 #include "Control_ECU/motor.h"
 #include "Control_ECU/buzzer.h"
-#include "systick.h"
+#include "HMI_ECU/timer.h"
 
 /* Flags set by ISR */
 volatile uint8_t open_door_req = 0;
@@ -11,7 +11,7 @@ volatile uint8_t buzzer_req   = 0;
 
 int main(void)
 {
-    SysTick_Init(16000, SYSTICK_NOINT); // 1 ms
+    Timer_Init();
     UART_Init();
     UART_EnableRxInterrupt();
 

@@ -1,4 +1,14 @@
-D:\Fall2025\Intro\ ES\project\Door_Lock\Test\Debug\BrowseInfo\main.pbi: \
-  D:\Fall2025\Intro\ ES\project\Door_Lock\Test\HMI_ECU\keypad.h \
-  D:\Fall2025\Intro\ ES\project\Door_Lock\Test\tm4c123gh6pm.h \
-  D:\Fall2025\Intro\ ES\project\Door_Lock\Test\main.c
+C:\Users\sharq\Downloads\Door_Lock-main\Test\Debug\BrowseInfo\main.pbi: \
+  C:\Users\sharq\Downloads\Door_Lock-main\Test\main.c \
+  C:\Users\sharq\Downloads\Door_Lock-main\Test/Control_ECU/DualUartPrintTest.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\stdio.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\ycheck.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\yvals.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Defaults.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Config_Normal.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\DLib_Product.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\ysizet.h \
+  C:\Program\ Files\IAR\ Systems\Embedded\ Workbench\ 9.0\arm\inc\c\stdint.h \
+  C:\Users\sharq\Downloads\Door_Lock-main\Test/Control_ECU/../tm4c123gh6pm.h \
+  C:\Users\sharq\Downloads\Door_Lock-main\Test\Control_ECU/uart.h \
+  C:\Users\sharq\Downloads\Door_Lock-main\Test\Control_ECU/uart2.h

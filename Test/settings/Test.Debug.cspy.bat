@@ -25,7 +25,7 @@ if not "%~1" == "" goto debugFile
 
 @echo on 
 
-"C:\Program Files\IAR Systems\Embedded Workbench 9.0\common\bin\cspybat" -f "D:\Fall2025\Intro ES\project\Door_Lock\Test\settings\Test.Debug.general.xcl" --backend -f "D:\Fall2025\Intro ES\project\Door_Lock\Test\settings\Test.Debug.driver.xcl" 
+"C:\Program Files\IAR Systems\Embedded Workbench 9.0\common\bin\cspybat" -f "C:\Users\sharq\Downloads\Door_Lock-main\Test\settings\Test.Debug.general.xcl" --backend -f "C:\Users\sharq\Downloads\Door_Lock-main\Test\settings\Test.Debug.driver.xcl" 
 
 @echo off 
 goto end 
@@ -34,7 +34,7 @@ goto end
 
 @echo on 
 
-"C:\Program Files\IAR Systems\Embedded Workbench 9.0\common\bin\cspybat" -f "D:\Fall2025\Intro ES\project\Door_Lock\Test\settings\Test.Debug.general.xcl" "--debug_file=%~1" --backend -f "D:\Fall2025\Intro ES\project\Door_Lock\Test\settings\Test.Debug.driver.xcl" 
+"C:\Program Files\IAR Systems\Embedded Workbench 9.0\common\bin\cspybat" -f "C:\Users\sharq\Downloads\Door_Lock-main\Test\settings\Test.Debug.general.xcl" "--debug_file=%~1" --backend -f "C:\Users\sharq\Downloads\Door_Lock-main\Test\settings\Test.Debug.driver.xcl" 
 
 @echo off 
 :end

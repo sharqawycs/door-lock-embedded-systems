@@ -1,23 +1,22 @@
 #include "tm4c123gh6pm.h"
-#include "HMI_ECU/../HMI_ECU/keypad.h"
-#include "HMI_ECU/i2c_lcd.h"
-#include "systick.h"
+#include "HMI_ECU/keypad.h"
+#include "HMI_ECU/lcd.h"
+#include "HMI_ECU/timer.h"
 
 int main(void)
 {
     char key;
 
-    SysTick_Init(16000, SYSTICK_NOINT);      // ?? systick.h
-    I2C0_Init();         // I2C for LCD
-    lcd_init(0x27);      // LCD I2C address
-    Keypad_Init();       // Keypad init
+    Timer_Init();
+    LCD_Init();
+    Keypad_Init();
 
-    lcd_clear();
-    lcd_set_cursor(0, 0);
-    lcd_print_str("Keypad Test");
+    LCD_SendCommand(LCD_CLEAR);
+    LCD_SetCursor(0, 0);
+    LCD_WriteString("Keypad Test");
 
-    lcd_set_cursor(1, 0);
-    lcd_print_str("Key: ");
+    LCD_SetCursor(1, 0);
+    LCD_WriteString("Key: ");
 
     while (1)
     {
@@ -25,8 +24,8 @@ int main(void)
 
         if (key != 0)
         {
-            lcd_set_cursor(1, 5);   // ??? "Key: "
-            lcd_print_char(key);
+            LCD_SetCursor(1, 5);
+            LCD_WriteChar(key);
         }
     }
 }

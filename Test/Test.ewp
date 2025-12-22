@@ -2090,6 +2090,9 @@
     <group>
         <name>Control_ECU</name>
         <file>
+            <name>$PROJ_DIR$\Control_ECU\AllTests.h</name>
+        </file>
+        <file>
             <name>$PROJ_DIR$\Control_ECU\buzzer.c</name>
         </file>
         <file>
@@ -2117,6 +2120,9 @@
             <name>$PROJ_DIR$\Control_ECU\motorTest.h</name>
         </file>
         <file>
+            <name>$PROJ_DIR$\Control_ECU\QuickTest.h</name>
+        </file>
+        <file>
             <name>$PROJ_DIR$\Control_ECU\UART&amp;motor&amp;buzzerTest.h</name>
         </file>
         <file>
@@ -2126,7 +2132,34 @@
             <name>$PROJ_DIR$\Control_ECU\uart.h</name>
         </file>
         <file>
+            <name>$PROJ_DIR$\Control_ECU\uart0.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Control_ECU\uart0.h</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Control_ECU\uart2.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Control_ECU\uart2.h</name>
+        </file>
+        <file>
             <name>$PROJ_DIR$\Control_ECU\UartTest.h</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Control_ECU\DualUartTest.h</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Control_ECU\UartLoopbackTest.h</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Control_ECU\UartLedTest.h</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Control_ECU\SimpleUartTest.h</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Control_ECU\DualUartPrintTest.h</name>
         </file>
     </group>
     <group>
@@ -2138,10 +2171,13 @@
             <name>$PROJ_DIR$\HMI_ECU\adc.h</name>
         </file>
         <file>
-            <name>$PROJ_DIR$\HMI_ECU\i2c_lcd.c</name>
+            <name>$PROJ_DIR$\HMI_ECU\dio.c</name>
         </file>
         <file>
-            <name>$PROJ_DIR$\HMI_ECU\i2c_lcd.h</name>
+            <name>$PROJ_DIR$\HMI_ECU\dio.h</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\HMI_ECU\HMI_AllTests.h</name>
         </file>
         <file>
             <name>$PROJ_DIR$\HMI_ECU\Keypad&amp;Lcd&amp;Poten..Test.h</name>
@@ -2156,6 +2192,12 @@
             <name>$PROJ_DIR$\HMI_ECU\keypad.h</name>
         </file>
         <file>
+            <name>$PROJ_DIR$\HMI_ECU\lcd.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\HMI_ECU\lcd.h</name>
+        </file>
+        <file>
             <name>$PROJ_DIR$\HMI_ECU\KeypadTest.h</name>
         </file>
         <file>
@@ -2166,6 +2208,12 @@
         </file>
         <file>
             <name>$PROJ_DIR$\HMI_ECU\leds.h</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\HMI_ECU\timer.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\HMI_ECU\timer.h</name>
         </file>
         <file>
             <name>$PROJ_DIR$\HMI_ECU\password.c</name>
@@ -2181,12 +2229,6 @@
         <name>$PROJ_DIR$\main.c</name>
     </file>
     <file>
-        <name>$PROJ_DIR$\systick.c</name>
-    </file>
-    <file>
-        <name>$PROJ_DIR$\systick.h</name>
-    </file>
-    <file>
-        <name>$PROJ_DIR$\..\HMI_ECU\tm4c123gh6pm.h</name>
+        <name>$PROJ_DIR$\tm4c123gh6pm.h</name>
     </file>
 </project>

@@ -53,7 +53,7 @@ int main(void)
     UART_SendString("\r\n[TEST 4] RX POLLING TEST\r\n");
     UART_SendString("Send ONE character...\r\n");
 
-    c = UART_ReceiveChar();
+    c = UART_ReadChar();
     UART_SendString("Received: '");
     UART_SendChar(c);
     UART_SendString("' ASCII=");
@@ -66,7 +66,7 @@ int main(void)
 
     while (1)
     {
-        c = UART_ReceiveChar();
+        c = UART_ReadChar();
 
         if (c == 'q')
         {

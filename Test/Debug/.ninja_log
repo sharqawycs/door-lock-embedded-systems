@@ -1,66 +1,83 @@
 # ninja log v5
-0	132	7875141471483138	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-2	191	7875021755542157	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/adc.o	ecac61c47c897520
-40	265	7875021755926972	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/leds.o	32a5db5a50f469b6
-164	343	7875021757112938	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/keypad.o	41e2cdce93912a14
-0	59	7874197380934393	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/keybadTest.o	28d9ee5275279baa
-2	77	7875141477865792	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	d17bf3506211265a
-216	378	7875021757434407	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/systick.o	853715783659c1ad
-8	273	7875021756143319	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/i2c_lcd.o	29da16954144c5d7
-12	183	7874302947042561	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/Keypad&Lcd&Poten..Test.o	6836136cffa762e0
-22	223	7875021755516995	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/password.o	f606d50efa3fe557
-2	138	7875128196088274	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/uart.o	3f0cd99ada1d63b6
-17	256	7875021755926972	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/eeprom.o	50cab2a7f1bb88c4
-28	247	7875021755808316	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/motor.o	ee123fc72bd3f081
-12	206	7875021755516995	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/buzzer.o	3f47ae19101acf58
-3	103	7875137650703830	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/startup_ewarm.o	855e6477fdc28912
-0	269	7875146589826427	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-1	147	7875147402107875	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-1	148	7875147600373526	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/uart.o	3f0cd99ada1d63b6
-1	138	7875147853302674	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-2	88	7875147861235474	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/startup_ewarm.o	855e6477fdc28912
-95	163	7875147862027151	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	d17bf3506211265a
-1	138	7875148172622852	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-2	71	7875148177243400	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	d17bf3506211265a
-1	288	7875151515523786	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-3	87	7875151568251111	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/startup_ewarm.o	855e6477fdc28912
-9	147	7875151568758147	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/uart.o	3f0cd99ada1d63b6
-0	127	7875152034533852	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-2	73	7875152063391379	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	d17bf3506211265a
-2	295	7875155078979717	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-307	400	7875155080139138	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	d17bf3506211265a
-0	148	7875157902083000	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-2	73	7875157918988142	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	d17bf3506211265a
-0	269	7875159169971494	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-2	75	7875159176467511	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	d17bf3506211265a
-0	319	7875163941722077	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/uart.o	3f0cd99ada1d63b6
-3	94	7875163957282519	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	d17bf3506211265a
-0	141	7875166726885228	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-2	72	7875166736148638	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	d17bf3506211265a
-0	310	7876320448924856	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-2	169	7876320467402156	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/adc.o	ecac61c47c897520
-0	140	7876320975876822	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/startup_ewarm.o	855e6477fdc28912
-2	84	7876320984286344	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	d17bf3506211265a
-1	516	7876905630105020	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-0	130	7877119439100247	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-28	208	7877119460116060	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/HMI_ECU/password.o	e01350ac3ff97a19
-21	240	7877119460393013	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/Control_ECU/uart.o	2554daf8948e6505
-2	250	7877119460403116	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/Control_ECU/eeprom.o	9dacb46b29eac96
-41	259	7877119460756082	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/HMI_ECU/adc.o	8d7358bb83aa1916
-34	286	7877119461115261	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/HMI_ECU/i2c_lcd.o	f645a96cb2fd45c6
-47	295	7877119460863407	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/HMI_ECU/leds.o	4606f04fd3ed579d
-0	132	7877119705862271	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/HMI_ECU/keypad.o	443d4f41f101f3fb
-0	305	7877121658074804	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-43	170	7877121691522794	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/HMI_ECU/password.o	e01350ac3ff97a19
-8	181	7877121691552924	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/Control_ECU/buzzer.o	d1a2469231ef2200
-30	211	7877121691925031	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/HMI_ECU/adc.o	8d7358bb83aa1916
-3	221	7877121691861320	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/Control_ECU/eeprom.o	9dacb46b29eac96
-19	230	7877121691723284	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/Control_ECU/motor.o	b6dd66f08b996840
-13	239	7877121691723284	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/Control_ECU/uart.o	2554daf8948e6505
-24	249	7877121691925031	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/HMI_ECU/leds.o	4606f04fd3ed579d
-37	275	7877121692478749	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/HMI_ECU/i2c_lcd.o	f645a96cb2fd45c6
-283	382	7877121693766136	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	7c16f91494b1aab1
-0	118	7877121757583271	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-2	71	7877121767046082	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	7c16f91494b1aab1
-0	151	7879541608778730	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Obj/main.o	89746e476ccec265
-4	235	7879541636274972	D:/Fall2025/Intro ES/project/Door_Lock/Test/Debug/Exe/Test.out	7c16f91494b1aab1
+13	465	7880759337193972	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/eeprom.o	9b2af5102c953478
+3	318	7880813466112095	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+23	449	7880759337183846	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/HMI_ECU/password.o	2b6a9aeb6fb0ccbc
+28	655	7880759339065951	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/HMI_ECU/i2c_lcd.o	ae9a77d4dbf7ae23
+406	626	7880759339020903	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/HMI_ECU/adc.o	5d4d976de74c3805
+2	397	7880759336802371	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/buzzer.o	8ee563f2e87cb181
+9	412	7880759336802371	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/motor.o	80f2a20d2f8618e3
+2	239	7880772910918632	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/HMI_ECU/keypad.o	dee42219ea36f17e
+423	636	7880759339065951	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/HMI_ECU/leds.o	5b77a5818fffd51e
+458	683	7880759339261647	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/systick.o	5a9741a2c8abd439
+8	344	7880808352814185	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/HMI_ECU/dio.o	c486b2c6eea4b300
+2	146	7880759728914130	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/uart.o	e28297d96d061565
+327	405	7880813467110557	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+12	384	7880772912276598	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/HMI_ECU/timer.o	c90c8a8781a8d013
+2	287	7880808352251511	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/HMI_ECU/lcd.o	3e99e49ae8896ab
+2	255	7880817806421407	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+2	141	7880818379930657	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/HMI_ECU/adc.o	5d4d976de74c3805
+150	219	7880818380757968	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+2	251	7880822660330264	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+2	249	7880827549142564	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+258	325	7880827550000245	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+2	171	7880827798916540	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/timer.o	98c28c665c0feeda
+2	138	7880829465715658	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+147	212	7880829466534058	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+3	417	7880834333805194	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/motor.o	80f2a20d2f8618e3
+150	497	7880834334557505	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+507	784	7880834337559119	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+2	140	7880836565259898	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+148	213	7880836566114109	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+2	261	7880845627490966	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+2	256	7880846452284014	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+264	327	7880846453091977	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+2	219	7880850104247995	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/buzzer.o	8ee563f2e87cb181
+228	294	7880850105055715	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+2	142	7880851295028304	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+150	217	7880851295868566	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+2	138	7880852057705639	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+147	213	7880852058514103	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+1	260	7880853356652408	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+268	332	7880853357450810	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+2	140	7880854398004741	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+148	215	7880854398813654	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+2	142	7880855670504288	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+150	218	7880855671308386	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+2	262	7880857703324023	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+270	335	7880857704131555	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+2	185	7880863208149933	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+2	156	7880863578534499	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+164	229	7880863579327088	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	a0f9aee682e90d07
+2	309	7880874274498294	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/uart.o	e28297d96d061565
+9	337	7880874274728775	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+8	193	7880874846478808	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/uart0.o	a334f36f455856e4
+2	202	7880874846488865	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/uart2.o	33c660d4e10865f1
+211	302	7880874847642462	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+8	284	7880883529692872	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/uart0.o	a334f36f455856e4
+2	314	7880883529969090	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/uart2.o	33c660d4e10865f1
+323	396	7880883530867194	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+2	310	7880887054053027	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+318	392	7880887054955776	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+2	182	7880888805480425	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+191	261	7880888806358572	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+2	294	7880890398714477	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+303	372	7880890399582125	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+2	165	7880893877677450	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+173	245	7880893878600560	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+2	268	7880900036387556	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+276	355	7880900037325436	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+2	204	7880901830113923	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+212	283	7880901830967820	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+3	202	7880905034036829	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+210	287	7880905034963102	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+2	302	7880907417191561	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+310	387	7880907418104239	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+8	145	7880909856005248	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/uart2.o	33c660d4e10865f1
+2	154	7880909856005248	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/uart.o	e28297d96d061565
+163	240	7880909856980376	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+2	345	7880911731659780	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+353	431	7880911732583419	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+2	152	7880914196900793	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/Control_ECU/uart.o	e28297d96d061565
+161	239	7880914197799041	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae
+2	298	7880916228710299	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Obj/main.o	182e993d5fe0bbb6
+307	382	7880916229608465	C:/Users/sharq/Downloads/Door_Lock-main/Test/Debug/Exe/Test.out	3e6b4ba16eaf4aae

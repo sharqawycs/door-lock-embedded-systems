@@ -1,6 +1,6 @@
 ###############################################################################
 #
-# IAR ELF Linker V9.10.1.308/W64 for ARM                  22/Dec/2025  03:29:15
+# IAR ELF Linker V9.10.1.308/W64 for ARM                  22/Dec/2025  04:21:07
 # Copyright 2007-2021 IAR Systems AB.
 #
 #    Output file  =
@@ -11,10 +11,12 @@
 #        -f
 #        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Exe\Control_ECU.out.rsp
 #        (C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\HAL\buzzer.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\APP\cmd_handler.o
 #        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL\dio.o
 #        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL\eeprom.o
 #        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\APP\main.o
 #        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\HAL\motor.o
+#        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\APP\storage.o
 #        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL\timer.o
 #        C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\MCAL\uart.o
 #        --no_out_extension -o
@@ -64,33 +66,35 @@ initialize by copy { rw };
   .intvec            ro code          0x0    0x40  vector_table_M.o [6]
                                    - 0x40    0x40
 
-"P1":                                       0x864
+"P1":                                       0x8f0
   .text              ro code         0x40   0x284  dio.o [3]
   .text              ro code        0x2c4   0x180  eeprom.o [3]
-  .text              ro code        0x444   0x168  main.o [1]
-  .text              ro code        0x5ac    0x14  memset.o [6]
-  .text              ro code        0x5c0    0x50  timer.o [3]
-  .text              ro code        0x610    0xd4  uart.o [3]
-  .text              ro code        0x6e4    0x4c  motor.o [2]
-  .text              ro code        0x730    0x24  buzzer.o [2]
-  .text              ro code        0x754    0x66  ABImemset.o [6]
-  .text              ro code        0x7ba    0x2a  copy_init3.o [6]
-  .text              ro code        0x7e4    0x28  data_init.o [6]
-  .text              ro code        0x80c    0x22  fpinit_M.o [5]
-  .iar.init_table    const          0x830    0x14  - Linker created -
-  .text              ro code        0x844     0x2  vectortrap_M.o [6]
-  .text              ro code        0x848    0x1e  cmain.o [6]
-  .text              ro code        0x866     0x4  exit.o [4]
-  .text              ro code        0x86c     0xa  cexit.o [6]
-  .text              ro code        0x878     0xc  XXexit.o [6]
-  .text              ro code        0x884    0x1c  cstartup_M.o [6]
-  Initializer bytes  const          0x8a0     0x4  <for P2-1>
-  .rodata            const          0x8a4     0x0  copy_init3.o [6]
-                                  - 0x8a4   0x864
+  .text              ro code        0x444    0xfc  cmd_handler.o [1]
+  .text              ro code        0x540    0x50  timer.o [3]
+  .text              ro code        0x590    0xd4  uart.o [3]
+  .text              ro code        0x664    0xec  storage.o [1]
+  .text              ro code        0x750    0x4c  motor.o [2]
+  .text              ro code        0x79c    0x24  buzzer.o [2]
+  .text              ro code        0x7c0    0x14  memset.o [6]
+  .text              ro code        0x7d4    0x66  ABImemset.o [6]
+  .text              ro code        0x83a    0x2a  copy_init3.o [6]
+  .text              ro code        0x864    0x28  data_init.o [6]
+  .text              ro code        0x88c    0x22  fpinit_M.o [5]
+  .iar.init_table    const          0x8b0    0x14  - Linker created -
+  .text              ro code        0x8c4     0x2  vectortrap_M.o [6]
+  .text              ro code        0x8c8    0x1e  cmain.o [6]
+  .text              ro code        0x8e6     0xe  main.o [1]
+  .text              ro code        0x8f4     0x4  exit.o [4]
+  .text              ro code        0x8f8     0xa  cexit.o [6]
+  .text              ro code        0x904     0xc  XXexit.o [6]
+  .text              ro code        0x910    0x1c  cstartup_M.o [6]
+  Initializer bytes  const          0x92c     0x4  <for P2-1>
+  .rodata            const          0x930     0x0  copy_init3.o [6]
+                                  - 0x930   0x8f0
 
 "P2", part 1 of 2:                            0x4
   P2-1                        0x2000'0000     0x1  <Init block>
-    .data            inited   0x2000'0000     0x1  main.o [1]
+    .data            inited   0x2000'0000     0x1  cmd_handler.o [1]
                             - 0x2000'0001     0x1
 
 "P2", part 2 of 2:                         0x1000
@@ -102,7 +106,7 @@ Unused ranges:
 
          From           To      Size
          ----           --      ----
-        0x8a4     0x3'ffff  0x3'f75c
+        0x930     0x3'ffff  0x3'f6d0
   0x2000'0004  0x2000'0007       0x4
   0x2000'1008  0x2000'7fff    0x6ff8
 
@@ -115,7 +119,7 @@ Unused ranges:
           -------      ----
 Copy (__iar_copy_init3)
     1 source range, total size 0x4 (400% of destination):
-                0x8a0   0x4
+                0x92c   0x4
     1 destination range, total size 0x1:
           0x2000'0000   0x1
 
@@ -132,9 +136,11 @@ command line/config:
     Total:
 
 C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\APP: [1]
-    main.o                360        1        1
+    cmd_handler.o         252        1        1
+    main.o                 14
+    storage.o             236
     -------------------------------------------
-    Total:                360        1        1
+    Total:                502        1        1
 
 C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\HAL: [2]
     buzzer.o               36
@@ -174,10 +180,10 @@ rt7M_tl.a: [6]
     -------------------------------------------
     Total:                350
 
-    Gaps                    6        2
+    Gaps                    4        2
     Linker created                  23    4'096
 -----------------------------------------------
-    Grand Total:        2'186       26    4'097
+    Grand Total:        2'326       26    4'097
 
 
 *******************************************************************************
@@ -186,59 +192,68 @@ rt7M_tl.a: [6]
 
 Entry                       Address   Size  Type      Object
 -----                       -------   ----  ----      ------
-.iar.init_table$$Base         0x830          --   Gb  - Linker created -
-.iar.init_table$$Limit        0x844          --   Gb  - Linker created -
-?main                         0x849         Code  Gb  cmain.o [6]
-BusFault_Handler              0x845         Code  Wk  vectortrap_M.o [6]
-Buzzer_Init                   0x731   0x12  Code  Gb  buzzer.o [2]
-Buzzer_Off                    0x749    0x2  Code  Gb  buzzer.o [2]
-Buzzer_On                     0x743    0x4  Code  Gb  buzzer.o [2]
+.iar.init_table$$Base         0x8b0          --   Gb  - Linker created -
+.iar.init_table$$Limit        0x8c4          --   Gb  - Linker created -
+?main                         0x8c9         Code  Gb  cmain.o [6]
+BusFault_Handler              0x8c5         Code  Wk  vectortrap_M.o [6]
+Buzzer_Init                   0x79d   0x12  Code  Gb  buzzer.o [2]
+Buzzer_Off                    0x7b5    0x2  Code  Gb  buzzer.o [2]
+Buzzer_On                     0x7af    0x4  Code  Gb  buzzer.o [2]
 CSTACK$$Base            0x2000'0008          --   Gb  - Linker created -
 CSTACK$$Limit           0x2000'1008          --   Gb  - Linker created -
+CmdHandler_Init               0x445   0x20  Code  Gb  cmd_handler.o [1]
+CmdHandler_ProcessCommands
+                              0x465   0xd8  Code  Gb  cmd_handler.o [1]
 DIO_Init                       0x41  0x1de  Code  Gb  dio.o [3]
 DIO_WritePin                  0x21f   0x6e  Code  Gb  dio.o [3]
-DebugMon_Handler              0x845         Code  Wk  vectortrap_M.o [6]
-DelayMs                       0x5e3   0x22  Code  Gb  timer.o [3]
+DebugMon_Handler              0x8c5         Code  Wk  vectortrap_M.o [6]
+DelayMs                       0x563   0x22  Code  Gb  timer.o [3]
 EEPROM_Init                   0x2c5   0x48  Code  Gb  eeprom.o [3]
 EEPROM_ReadBuffer             0x3e3   0x48  Code  Gb  eeprom.o [3]
 EEPROM_ReadWord               0x347   0x1c  Code  Gb  eeprom.o [3]
 EEPROM_WriteBuffer            0x363   0x80  Code  Gb  eeprom.o [3]
 EEPROM_WriteWord              0x30d   0x32  Code  Gb  eeprom.o [3]
-HardFault_Handler             0x845         Code  Wk  vectortrap_M.o [6]
-MemManage_Handler             0x845         Code  Wk  vectortrap_M.o [6]
-Motor_Init                    0x6e5   0x18  Code  Gb  motor.o [2]
-Motor_Left                    0x703   0x14  Code  Gb  motor.o [2]
-Motor_Right                   0x6fd    0x6  Code  Gb  motor.o [2]
-Motor_Stop                    0x717    0x2  Code  Gb  motor.o [2]
-NMI_Handler                   0x845         Code  Wk  vectortrap_M.o [6]
-PendSV_Handler                0x845         Code  Wk  vectortrap_M.o [6]
-Region$$Table$$Base           0x830          --   Gb  - Linker created -
-Region$$Table$$Limit          0x844          --   Gb  - Linker created -
-SVC_Handler                   0x845         Code  Wk  vectortrap_M.o [6]
-SysTick_Handler               0x845         Code  Wk  vectortrap_M.o [6]
-Timer_Init                    0x5c1   0x22  Code  Gb  timer.o [3]
-UART_dataAvailable            0x6bf   0x10  Code  Gb  uart.o [3]
-UART_init                     0x611   0x6a  Code  Gb  uart.o [3]
-UART_receiveByte              0x687    0xe  Code  Gb  uart.o [3]
-UART_receiveString            0x695   0x2a  Code  Gb  uart.o [3]
-UART_sendByte                 0x67b    0xc  Code  Gb  uart.o [3]
-UsageFault_Handler            0x845         Code  Wk  vectortrap_M.o [6]
-__aeabi_memset                0x755         Code  Gb  ABImemset.o [6]
-__cmain                       0x849         Code  Gb  cmain.o [6]
-__exit                        0x879         Code  Gb  XXexit.o [6]
-__iar_Memset                  0x755         Code  Gb  ABImemset.o [6]
-__iar_Memset_word             0x75d         Code  Gb  ABImemset.o [6]
-__iar_copy_init3              0x7bb   0x2a  Code  Gb  copy_init3.o [6]
-__iar_data_init3              0x7e5   0x28  Code  Gb  data_init.o [6]
-__iar_init_vfp                0x80d         Code  Gb  fpinit_M.o [5]
-__iar_program_start           0x885         Code  Gb  cstartup_M.o [6]
+HardFault_Handler             0x8c5         Code  Wk  vectortrap_M.o [6]
+MemManage_Handler             0x8c5         Code  Wk  vectortrap_M.o [6]
+Motor_Init                    0x751   0x18  Code  Gb  motor.o [2]
+Motor_Left                    0x76f   0x14  Code  Gb  motor.o [2]
+Motor_Right                   0x769    0x6  Code  Gb  motor.o [2]
+Motor_Stop                    0x783    0x2  Code  Gb  motor.o [2]
+NMI_Handler                   0x8c5         Code  Wk  vectortrap_M.o [6]
+PendSV_Handler                0x8c5         Code  Wk  vectortrap_M.o [6]
+Region$$Table$$Base           0x8b0          --   Gb  - Linker created -
+Region$$Table$$Limit          0x8c4          --   Gb  - Linker created -
+SVC_Handler                   0x8c5         Code  Wk  vectortrap_M.o [6]
+Storage_Init                  0x665    0x4  Code  Gb  storage.o [1]
+Storage_LoadTimeout           0x719   0x20  Code  Gb  storage.o [1]
+Storage_PasswordExists        0x669   0x1a  Code  Gb  storage.o [1]
+Storage_SavePassword          0x683   0x4c  Code  Gb  storage.o [1]
+Storage_SaveTimeout           0x739   0x18  Code  Gb  storage.o [1]
+Storage_VerifyPassword        0x6cf   0x4a  Code  Gb  storage.o [1]
+SysTick_Handler               0x8c5         Code  Wk  vectortrap_M.o [6]
+Timer_Init                    0x541   0x22  Code  Gb  timer.o [3]
+UART_dataAvailable            0x63f   0x10  Code  Gb  uart.o [3]
+UART_init                     0x591   0x6a  Code  Gb  uart.o [3]
+UART_receiveByte              0x607    0xe  Code  Gb  uart.o [3]
+UART_receiveString            0x615   0x2a  Code  Gb  uart.o [3]
+UART_sendByte                 0x5fb    0xc  Code  Gb  uart.o [3]
+UsageFault_Handler            0x8c5         Code  Wk  vectortrap_M.o [6]
+__aeabi_memset                0x7d5         Code  Gb  ABImemset.o [6]
+__cmain                       0x8c9         Code  Gb  cmain.o [6]
+__exit                        0x905         Code  Gb  XXexit.o [6]
+__iar_Memset                  0x7d5         Code  Gb  ABImemset.o [6]
+__iar_Memset_word             0x7dd         Code  Gb  ABImemset.o [6]
+__iar_copy_init3              0x83b   0x2a  Code  Gb  copy_init3.o [6]
+__iar_data_init3              0x865   0x28  Code  Gb  data_init.o [6]
+__iar_init_vfp                0x88d         Code  Gb  fpinit_M.o [5]
+__iar_program_start           0x911         Code  Gb  cstartup_M.o [6]
 __vector_table                  0x0         Data  Gb  vector_table_M.o [6]
-_call_main                    0x855         Code  Gb  cmain.o [6]
-_exit                         0x86d         Code  Gb  cexit.o [6]
-auto_lock_time          0x2000'0000    0x1  Data  Lc  main.o [1]
-exit                          0x867    0x4  Code  Gb  exit.o [4]
-main                          0x445  0x168  Code  Gb  main.o [1]
-memset                        0x5ad   0x14  Code  Gb  memset.o [6]
+_call_main                    0x8d5         Code  Gb  cmain.o [6]
+_exit                         0x8f9         Code  Gb  cexit.o [6]
+auto_lock_time          0x2000'0000    0x1  Data  Lc  cmd_handler.o [1]
+exit                          0x8f5    0x4  Code  Gb  exit.o [4]
+main                          0x8e7    0xe  Code  Gb  main.o [1]
+memset                        0x7c1   0x14  Code  Gb  memset.o [6]
 
 
 [1] = C:\Users\sharq\Downloads\Door_Lock-main\Control_ECU\Release\Obj\APP
@@ -248,7 +263,7 @@ memset                        0x5ad   0x14  Code  Gb  memset.o [6]
 [5] = m7M_tls.a
 [6] = rt7M_tl.a
 
-  2'186 bytes of readonly  code memory
+  2'326 bytes of readonly  code memory
      26 bytes of readonly  data memory
   4'097 bytes of readwrite data memory
 

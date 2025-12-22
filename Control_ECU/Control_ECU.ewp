@@ -2091,10 +2091,25 @@
             </data>
         </settings>
     </configuration>
+    <file>
+        <name>$PROJ_DIR$\..\shared_config.h</name>
+    </file>
     <group>
         <name>APP</name>
         <file>
             <name>$PROJ_DIR$\APP\main.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\APP\cmd_handler.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\APP\cmd_handler.h</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\APP\storage.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\APP\storage.h</name>
         </file>
     </group>
     <group>

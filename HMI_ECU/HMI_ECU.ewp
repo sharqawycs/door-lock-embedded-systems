@@ -2087,6 +2087,9 @@
             </data>
         </settings>
     </configuration>
+    <file>
+        <name>$PROJ_DIR$\..\shared_config.h</name>
+    </file>
     <group>
         <name>APP</name>
         <file>
@@ -2097,6 +2100,18 @@
         </file>
         <file>
             <name>$PROJ_DIR$\APP\password.h</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\APP\ui.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\APP\ui.h</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\APP\door_operations.c</name>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\APP\door_operations.h</name>
         </file>
     </group>
     <group>

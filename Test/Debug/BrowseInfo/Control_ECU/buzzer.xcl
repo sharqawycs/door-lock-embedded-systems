@@ -1,15 +1,15 @@
-"D:\Fall2025\Intro ES\project\Door_Lock\Test\Control_ECU\buzzer.c"
+"C:\Users\sharq\Downloads\Door_Lock-main\Test\Control_ECU\buzzer.c"
 -std=c11
 -ferror-limit=0
 -fbracket-depth=512
 -funsigned-char
 -MD
 -MF
-D:\Fall2025\Intro ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\buzzer.pbi.dep
+C:\Users\sharq\Downloads\Door_Lock-main\Test\Debug\BrowseInfo\Control_ECU\buzzer.pbi.dep
 -o
-D:\Fall2025\Intro ES\project\Door_Lock\Test\Debug\BrowseInfo\Control_ECU\buzzer.pbi
+C:\Users\sharq\Downloads\Door_Lock-main\Test\Debug\BrowseInfo\Control_ECU\buzzer.pbi
 -I
-D:\Fall2025\Intro ES\project\Door_Lock\Test\Control_ECU
+C:\Users\sharq\Downloads\Door_Lock-main\Test\Control_ECU
 -I
 C:\ti\TivaWare_C_Series-2.2.0.295\inc
 -I

@@ -1,25 +1,53 @@
+/******************************************************************************
+ * File: buzzer.c
+ * Module: Buzzer Driver
+ * Description: Buzzer HAL implementation
+ * Hardware connection:
+ *   Buzzer -> PF3
+ ******************************************************************************/
+
 #include "buzzer.h"
-#include "../tm4c123gh6pm.h"
+#include "../HMI_ECU/dio.h"
 
-#define BUZZER_PIN (1 << 3)   // PF3
+/******************************************************************************
+ *                              Pin Configuration                              *
+ ******************************************************************************/
 
+#define BUZZER_PORT     PORTF
+#define BUZZER_PIN      PIN3
+
+/******************************************************************************
+ *                          Function Definitions                               *
+ ******************************************************************************/
+
+/*
+ * Buzzer_Init
+ * Initializes PF3 as output pin for buzzer control.
+ * Sets pin to LOW initially (buzzer off).
+ */
 void Buzzer_Init(void)
 {
-    SYSCTL_RCGCGPIO_R |= (1 << 5);   // Port F
-    while ((SYSCTL_PRGPIO_R & (1 << 5)) == 0);
-
-    GPIO_PORTF_DIR_R |= BUZZER_PIN;  // Output
-    GPIO_PORTF_DEN_R |= BUZZER_PIN;
-
-    GPIO_PORTF_DATA_R &= ~BUZZER_PIN; // OFF
+    /* Initialize PF3 as output */
+    DIO_Init(BUZZER_PORT, BUZZER_PIN, OUTPUT);
+    
+    /* Start with buzzer off */
+    DIO_WritePin(BUZZER_PORT, BUZZER_PIN, LOW);
 }
 
+/*
+ * Buzzer_On
+ * Turns the buzzer on.
+ */
 void Buzzer_On(void)
 {
-    GPIO_PORTF_DATA_R |= BUZZER_PIN;
+    DIO_WritePin(BUZZER_PORT, BUZZER_PIN, HIGH);
 }
 
+/*
+ * Buzzer_Off
+ * Turns the buzzer off.
+ */
 void Buzzer_Off(void)
 {
-    GPIO_PORTF_DATA_R &= ~BUZZER_PIN;
+    DIO_WritePin(BUZZER_PORT, BUZZER_PIN, LOW);
 }

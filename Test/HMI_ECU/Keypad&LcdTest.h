@@ -1,23 +1,26 @@
-#include "../tm4c123gh6pm.h"
+#include "tm4c123gh6pm.h"
 #include "HMI_ECU/keypad.h"
-#include "HMI_ECU/i2c_lcd.h"
-#include "../systick.h"
+#include "HMI_ECU/lcd.h"
+#include "HMI_ECU/timer.h"
+#include "HMI_ECU/leds.h"
 
 int main(void)
 {
     char key;
-
-    SysTick_Init();      // ?? systick.h
-    I2C0_Init();         // I2C for LCD
-    lcd_init(0x27);      // LCD I2C address
-    Keypad_Init();       // Keypad init
-
+    
+    /* Initialize hardware */
+    Timer_Init();
+    init_leds();
+    lcd_init();
     lcd_clear();
-    lcd_set_cursor(0, 0);
-    lcd_print_str("Keypad Test");
+    Keypad_Init();
 
-    lcd_set_cursor(1, 0);
-    lcd_print_str("Key: ");
+    /* Display title */
+    display_message("Keypad Test", 0, 0);
+    display_message("Key: ", 1, 0);
+    
+    /* Flash green LED to show ready */
+    led_green_flash(3);
 
     while (1)
     {
@@ -25,8 +28,14 @@ int main(void)
 
         if (key != 0)
         {
-            lcd_set_cursor(1, 5);   // ??? "Key: "
+            /* Display the pressed key */
+            lcd_set_cursor(1, 5);
             lcd_print_char(key);
+            
+            /* Flash red LED when key pressed */
+            led_red_flash(1);
         }
+        
+        DelayMs(100);  /* Debounce delay */
     }
 }
