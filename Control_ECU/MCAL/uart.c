@@ -4,31 +4,34 @@
 
 void UART_init(void)
 {
-    /* Enable clocks */
-    SYSCTL_RCGCUART_R |= (1 << 1);   // uart
-    SYSCTL_RCGCGPIO_R |= (1 << 1);   // GPIOB
-    while ((SYSCTL_PRGPIO_R & (1 << 1)) == 0);
+    /* Enable clocks for UART1 and GPIO Port B using TI defines */
+    SYSCTL_RCGCUART_R |= SYSCTL_RCGCUART_R1;    /* Enable UART1 clock */
+    SYSCTL_RCGCGPIO_R |= SYSCTL_RCGCGPIO_R1;    /* Enable GPIO Port B clock */
+    
+    /* Wait for GPIO Port B to be ready */
+    while ((SYSCTL_PRGPIO_R & SYSCTL_PRGPIO_R1) == 0);
 
-    /* Disable UART */
+    /* Disable UART1 during configuration */
     UART_CTL_R &= ~UART_CTL_UARTEN;
 
-    /* Baud rate: 9600
-     * BRD = 16e6 / (16 * 9600) = 104.166
+    /* Configure baud rate: 9600 bps with 16MHz system clock
+     * BRD = SYSTEM_CLOCK_HZ / (16 * UART_BAUD_RATE) = 16000000 / (16 * 9600) = 104.166
+     * IBRD = 104, FBRD = int(0.166 * 64 + 0.5) = 11
      */
-    UART_IBRD_R = 104;
-    UART_FBRD_R = 11;
+    UART_IBRD_R = UART_IBRD_9600;
+    UART_FBRD_R = UART_FBRD_9600;
 
-    /* 8-bit, no parity, 1 stop bit, FIFO Off */
-    UART_LCRH_R = UART_LCRH_WLEN_8 ;
+    /* Configure line control: 8-bit data, no parity, 1 stop bit, FIFOs disabled */
+    UART_LCRH_R = UART_LCRH_WLEN_8;
 
-    /* Enable UART, TX, RX */
+    /* Enable UART1, transmitter, and receiver */
     UART_CTL_R = UART_CTL_UARTEN | UART_CTL_RXE | UART_CTL_TXE;
 
-    /* GPIO configuration PB0, PB1 */
-    GPIO_PORTB_AFSEL_R |= 0x03;
-    GPIO_PORTB_PCTL_R  = (GPIO_PORTB_PCTL_R & ~0xFF) | 0x11;
-    GPIO_PORTB_DEN_R  |= 0x03;
-    GPIO_PORTB_AMSEL_R &= ~0x03;
+    /* Configure GPIO Port B pins PB0 (U1RX) and PB1 (U1TX) for UART alternate function */
+    GPIO_PORTB_AFSEL_R |= 0x03;                     /* Enable alternate function on PB0, PB1 */
+    GPIO_PORTB_PCTL_R = (GPIO_PORTB_PCTL_R & 0xFFFFFF00) | 0x00000011;  /* Configure PB0/PB1 as U1RX/U1TX */
+    GPIO_PORTB_DEN_R |= 0x03;                       /* Digital enable PB0, PB1 */
+    GPIO_PORTB_AMSEL_R &= ~0x03;                    /* Disable analog on PB0, PB1 */
 }
 
 /* =====================================================

@@ -3,6 +3,19 @@
 
 #include <stdint.h>
 
+/* ===== UART Configuration Constants =====
+ * Note: Bit field defines like SYSCTL_RCGCUART_R1, SYSCTL_RCGCGPIO_R1, etc.
+ * are already defined in tm4c123gh6pm.h
+ */
+#define UART_BAUD_RATE          9600
+#define SYSTEM_CLOCK_HZ         16000000
+
+/* Calculated baud rate divisors for 16MHz clock, 9600 baud
+ * BRD = SYSTEM_CLOCK_HZ / (16 * UART_BAUD_RATE) = 104.166
+ */
+#define UART_IBRD_9600          104     /* Integer part */
+#define UART_FBRD_9600          11      /* Fractional part: int(0.166 * 64 + 0.5) */
+
 /* ===== Protocol Commands ===== */
 #define SYS_CHECK_PASSWORD_EXISTS   'Q'
 #define SYS_SAVE_PASSWORD           'S'
